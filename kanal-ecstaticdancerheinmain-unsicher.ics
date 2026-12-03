@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gi-kalender//Gießen Termine//DE
+CALSCALE:GREGORIAN
+X-WR-CALDESC:Automatisch erzeugt. Kontakt und Opt-out: https://github.com/
+ theflow85/gi-kalender-feed/issues
+X-WR-CALNAME:Ecstatic Dance Rhein-Main (unsicher)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:WEILBURG ECSTATIC Tanz
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+DTSTAMP:20261203T171358Z
+UID:11d340045e7ddedc246a@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nTanzveranstaltung WEILBURG ECSTATIC in der Tanzhalle in Weilbur
+ g. Laut Post findet sie spontan statt und endet um 18:30 Uhr.\n\nQuelle: h
+ ttps://t.me/ecstaticdancerheinmain/956
+LOCATION:Tanzhalle\, Weilburg
+URL:https://t.me/ecstaticdancerheinmain/956
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance
+DTSTART;TZID=Europe/Berlin:20261121T200000
+DTSTAMP:20261203T171358Z
+UID:5029c103ab9d2956d248@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nOffene Tanzveranstaltung (Ecstatic Dance)\, spontan und für ne
+ ue Tanzende willkommen. Laut Post endet der Termin laut Angabe 'bis 19:50 
+ Uhr'\, was sich widerspricht.\n\nQuelle: https://t.me/ecstaticdancerheinma
+ in/964
+LOCATION:ECSTATIC MAINZ
+URL:https://t.me/ecstaticdancerheinmain/964
+END:VEVENT
+END:VCALENDAR

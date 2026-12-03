@@ -227,4 +227,17 @@ DESCRIPTION:Offenes Vorbereitungstreffen für den nächsten Aktionstag der
 LOCATION:Anschlussverwendung\, Grünberger Str. 22\, Gießen
 URL:https://t.me/linkeslebengi/684
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gemeinsame Fahrt nach Magdeburg (Protest gegen AfD-Wahl)
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261203T171358Z
+UID:4c59d2aa60071a37ea2f@gi-kalender
+CATEGORIES:Widersetzen Gießen,Politik
+DESCRIPTION:Gemeinsame Anreise nach Magdeburg am 08.12. Tickets gibt es in
+  der Buchhandlung Roter Stern\, solidarisches Preissystem: 10 €\, 20 €
+  oder 30 €.\n\nQuelle: https://t.me/widersetzengiessen/246
+LOCATION:Magdeburg
+URL:https://t.me/widersetzengiessen/246
+END:VEVENT
 END:VCALENDAR

@@ -64,4 +64,18 @@ DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
  lpost: https://t.me/linkeslebengi/684
 URL:https://t.me/linkeslebengi/684
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Busfahrt von Marburg nach Magdeburg
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261203T171358Z
+UID:6b8adfe46c63079f248d@gi-kalender
+CATEGORIES:Widersetzen Gießen,Politik
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nGemeinsame Busfahrt von Marburg nach Magdeburg. Tickets sind im
+  Roten Stern erhältlich.\n\nQuelle: https://t.me/widersetzengiessen/241\n
+ Sharepic im Originalpost: https://t.me/widersetzengiessen/241
+LOCATION:Marburg nach Magdeburg
+URL:https://t.me/widersetzengiessen/241
+END:VEVENT
 END:VCALENDAR

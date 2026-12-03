@@ -5,7 +5,7 @@
  <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
  <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
- <updated>2026-12-03T16:58:30Z</updated>
+ <updated>2026-12-03T17:13:58Z</updated>
  <author>
   <name>gi-kalender</name>
  </author>
@@ -207,5 +207,21 @@ Kanal: Kü-Ché
 Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:00, Thema: Spiel im Tanz, kein Vorwissen nötig), danach Live-Set von DJ Iwan und freies Tanzen. Spendenbasiert.
 
 Original-Post: https://t.me/kuechegiessen/1143 https://t.me/kuechegiessen/1157</content>
+ </entry>
+ <entry>
+  <title>Di 8.12., Uhrzeit offen: Gemeinsame Fahrt nach Magdeburg (Protest gegen AfD-Wahl)</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#4c59d2aa60071a37ea2f</id>
+  <published>2026-12-02T12:07:06Z</published>
+  <updated>2026-12-03T17:13:58Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#4c59d2aa60071a37ea2f" />
+  <link rel="related" href="https://t.me/widersetzengiessen/246" />
+  <category term="widersetzengiessen" label="Widersetzen Gießen" />
+  <content type="text">Di 8.12., Uhrzeit offen
+Ort: Magdeburg
+Kanal: Widersetzen Gießen
+
+Gemeinsame Anreise nach Magdeburg am 08.12. Tickets gibt es in der Buchhandlung Roter Stern, solidarisches Preissystem: 10 €, 20 € oder 30 €.
+
+Original-Post: https://t.me/widersetzengiessen/246</content>
  </entry>
 </feed>

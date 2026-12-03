@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gi-kalender//Gießen Termine//DE
+CALSCALE:GREGORIAN
+X-WR-CALDESC:Automatisch erzeugt. Kontakt und Opt-out: https://github.com/
+ theflow85/gi-kalender-feed/issues
+X-WR-CALNAME:Ecstatic Dance Rhein-Main
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Frankfurt
+DTSTART;TZID=Europe/Berlin:20261115T110000
+DTSTAMP:20261203T171358Z
+UID:ce2004cbf8033fe8a633@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Special Sunday Dance am Vormittag des Ecstatic 069 Tanzkollekt
+ ivs. Einlass ab 10:30 Uhr\, VVK-Tickets möglich\, Tageskasse vorhanden.\n
+ \nQuelle: https://t.me/ecstaticdancerheinmain/955\nSharepic im Originalpos
+ t: https://t.me/ecstaticdancerheinmain/955
+LOCATION:Haus der Volksarbeit (Haus B)\, Eschersheimer Anlage 21\, 60318 F
+ rankfurt/Main
+URL:https://t.me/ecstaticdancerheinmain/955
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Move Your Chakra - Embodied Dance (Kehl-Chakra/Voicework)
+DTSTART;TZID=Europe/Berlin:20261116T190000
+DTEND;TZID=Europe/Berlin:20261116T203000
+DTSTAMP:20261203T171358Z
+UID:5dab45dda6eeda589608@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation mit Schwerpunkt
+  Kehl-Chakra/Voicework. Kosten 20 EUR\, Anmeldung über den Link im Post.
+ \n\nQuelle: https://t.me/ecstaticdancerheinmain/957\nSharepic im Originalp
+ ost: https://t.me/ecstaticdancerheinmain/957
+LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
+URL:https://t.me/ecstaticdancerheinmain/957
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trance Tanz – Tanze Dich frei
+DTSTART;TZID=Europe/Berlin:20261117T183000
+DTEND;TZID=Europe/Berlin:20261117T210000
+DTSTAMP:20261203T171358Z
+UID:913fcc8d6eddbafe0897@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Trance Tanz zum Loslassen: Musik\, Bewegung und freies Tanzen 
+ ohne Choreografie. Anmeldung erforderlich\, weitere Informationen folgen n
+ ach der Anmeldung.\n\nQuelle: https://t.me/ecstaticdancerheinmain/959\nSha
+ repic im Originalpost: https://t.me/ecstaticdancerheinmain/959
+LOCATION:Praxis Berger Straße\, Bornheim
+URL:https://t.me/ecstaticdancerheinmain/959
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WEILBURG ECSTATIC - Tanz
+DTSTART;TZID=Europe/Berlin:20261122T183000
+DTEND;TZID=Europe/Berlin:20261122T210000
+DTSTAMP:20261203T171358Z
+UID:3599fe6ddf552e573a0e@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Offenes Tanzangebot\, spontan und ohne Anmeldung. Auch neue Te
+ ilnehmende sind willkommen.\n\nQuelle: https://t.me/ecstaticdancerheinmain
+ /965
+LOCATION:Tanzhalle in Weilburg
+URL:https://t.me/ecstaticdancerheinmain/965
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Villa Ecstatic Dance - 24-Stunden-Retreat
+DTSTART;TZID=Europe/Berlin:20261128T140000
+DTEND;TZID=Europe/Berlin:20261129T140000
+DTSTAMP:20261203T171358Z
+UID:5aff5f700918ed42bf4b@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:24-Stunden-Retreat mit Ecstatic Dance\, Kakao-Zeremonie\, Klan
+ greise mit Hypnose und Vagus Flow Massagekurs\, optional Rapé-Zeremonie. 
+ Gemeinsames Abendessen\, Übernachtung möglich. Anmeldung über einen Lin
+ k im Post.\n\nQuellen:\nhttps://t.me/ecstaticdancerheinmain/967\nhttps://t
+ .me/ecstaticdancerheinmain/962\nSharepic im Originalpost: https://t.me/ecs
+ taticdancerheinmain/967\nSharepic im Originalpost: https://t.me/ecstaticda
+ ncerheinmain/962
+LOCATION:Villa bei Bingen (Laubenheim/Nahe)
+URL:https://t.me/ecstaticdancerheinmain/967
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Giessen mit DJ Rio de la Luz
+DTSTART;TZID=Europe/Berlin:20261128T170000
+DTEND;TZID=Europe/Berlin:20261128T193000
+DTSTAMP:20261203T171358Z
+UID:3ee9a18833b5399a201e@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit DJ Rio de la Luz\, Einlass ab 16:30 Uhr\, E
+ intritt auf Spendenbasis. Mitbringen: leichte\, gemütliche Kleidung. Alle
+  Level willkommen.\n\nQuelle: https://t.me/ecstaticdancerheinmain/966\nSha
+ repic im Originalpost: https://t.me/ecstaticdancerheinmain/966
+LOCATION:ZiBB Gießen\, Hannah-Arendt-Straße 10
+URL:https://t.me/ecstaticdancerheinmain/966
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Frankfurt mit Singkreis Special
+DTSTART;TZID=Europe/Berlin:20261128T170000
+DTSTAMP:20261203T171358Z
+UID:4922e997c6b34987daf0@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Singkreis mit der Canta Canta Familia\, danach Ecstatic Dance 
+ mit aritea. Einlass Dance Only 18:15-18:45 Uhr. Kakao und Abendkasse für 
+ Spontane.\n\nQuelle: https://t.me/ecstaticdancerheinmain/969\nSharepic im 
+ Originalpost: https://t.me/ecstaticdancerheinmain/969
+LOCATION:Haus der Volksarbeit (Haus B)\, Escherseimer Anlage 21\, 60318 Fr
+ ankfurt/Main
+URL:https://t.me/ecstaticdancerheinmain/969
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Singkreis Special mit Canta Canta Familia (Ecstatic Dance Frankfur
+ t)
+DTSTART;TZID=Europe/Berlin:20261128T173000
+DTSTAMP:20261203T171358Z
+UID:1ef6d3dc27c3dff92e99@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Singkreis mit der Canta Canta Familia vor dem Ecstatic Dance. 
+ Einlass ab 17:00 Uhr.\n\nQuelle: https://t.me/ecstaticdancerheinmain/961\n
+ Sharepic im Originalpost: https://t.me/ecstaticdancerheinmain/961
+LOCATION:Haus der Volksarbeit (Haus B)\, Eschersheimer Anlage 21\, 60318 F
+ rankfurt/Main
+URL:https://t.me/ecstaticdancerheinmain/961
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance mit aritea
+DTSTART;TZID=Europe/Berlin:20261128T184500
+DTSTAMP:20261203T171358Z
+UID:a4b7a4f68ceeec6fa50f@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit DJ aritea\, begleitet von Gela & Olli mit S
+ chamanischer Traumzeit & Kristallklang. Kakao gibt es\; eigene Tasse mitbr
+ ingen. Einlass ab 18:15 Uhr.\n\nQuelle: https://t.me/ecstaticdancerheinmai
+ n/961\nSharepic im Originalpost: https://t.me/ecstaticdancerheinmain/961
+LOCATION:Haus der Volksarbeit (Haus B)\, Eschersheimer Anlage 21\, 60318 F
+ rankfurt/Main
+URL:https://t.me/ecstaticdancerheinmain/961
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic-Wave-Dance Mainz
+DTSTART;TZID=Europe/Berlin:20261128T200000
+DTSTAMP:20261203T171358Z
+UID:025384c3f67cb483403f@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic-Wave-Dance (Freemind Spirit) in der Tanzhalle in Main
+ z. Auch neue Tänzer sind willkommen.\n\nQuelle: https://t.me/ecstaticdanc
+ erheinmain/970
+LOCATION:Tanzhalle in Mainz
+URL:https://t.me/ecstaticdancerheinmain/970
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance mit Mijay Dee (youga)
+DTSTART;TZID=Europe/Berlin:20261204T180000
+DTEND;TZID=Europe/Berlin:20261204T220000
+DTSTAMP:20261203T171358Z
+UID:d919a6270663e64460f2@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit Live Set von Mijay Dee und Soundjourney mit
+  Shamanic Chris. Tanzen ohne Choreo\, handyfrei\, barfuß\, ohne Drogen un
+ d Alkohol. Tickets im Vorverkauf nach Selbsteinschätzung.\n\nQuelle: http
+ s://t.me/ecstaticdancerheinmain/975\nSharepic im Originalpost: https://t.m
+ e/ecstaticdancerheinmain/975
+LOCATION:youga\, Rheinstr. 99\, Darmstadt (cosyspace)
+URL:https://t.me/ecstaticdancerheinmain/975
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mainz Ecstatic Wave-Dance
+DTSTART;TZID=Europe/Berlin:20261205T200000
+DTEND;TZID=Europe/Berlin:20261205T224500
+DTSTAMP:20261203T171358Z
+UID:5c60a26afb35dc25e77e@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit Intentionsrunde\, freiem Tanz und Klangscha
+ len-Meditation. Einlass ab 19:45 Uhr\, Anmeldung per PN erbeten.\n\nQuelle
+ : https://t.me/ecstaticdancerheinmain/972\nSharepic im Originalpost: https
+ ://t.me/ecstaticdancerheinmain/972
+LOCATION:Tanzhalle Tanzsportzentrum im Bürgerhaus Lerchenberg\, Hebbelstr
+ . 2\, 55127 Mainz
+URL:https://t.me/ecstaticdancerheinmain/972
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mainz Ecstatic Wave-Dance
+DTSTART;TZID=Europe/Berlin:20261212T200000
+DTEND;TZID=Europe/Berlin:20261212T224500
+DTSTAMP:20261203T171358Z
+UID:2abc73bab4872b2ff417@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit Intentionsrunde\, freiem Tanz und Klangscha
+ len-Meditation. Einlass ab 19:45 Uhr\, Anmeldung per PN erbeten.\n\nQuelle
+ : https://t.me/ecstaticdancerheinmain/972\nSharepic im Originalpost: https
+ ://t.me/ecstaticdancerheinmain/972
+LOCATION:Tanzhalle Tanzsportzentrum im Bürgerhaus Lerchenberg\, Hebbelstr
+ . 2\, 55127 Mainz
+URL:https://t.me/ecstaticdancerheinmain/972
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Live Trance Dance & zeremonieller Cacao
+DTSTART;TZID=Europe/Berlin:20261213T160000
+DTSTAMP:20261203T171358Z
+UID:8ef71be897780d24d787@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Live Trance Dance mit anschließendem zeremoniellem Cacao. Der
+  Ort innerhalb Frankfurts ist im verlinkten Infotext angegeben.\n\nQuelle:
+  https://t.me/ecstaticdancerheinmain/971\nSharepic im Originalpost: https:
+ //t.me/ecstaticdancerheinmain/971
+LOCATION:Frankfurt
+URL:https://t.me/ecstaticdancerheinmain/971
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weilburg Ecstatic Wave-Dance (Freitanz)
+DTSTART;TZID=Europe/Berlin:20261213T183000
+DTEND;TZID=Europe/Berlin:20261213T210000
+DTSTAMP:20261203T171358Z
+UID:bc6e3c7553a10c4f84f5@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz als Paar mit Intentionsrunde\, Klangschalen-Medita
+ tion und Dankesrunde. Einlass 18:15 Uhr\, Wertschätzung 15 € Basis.\n\n
+ Quelle: https://t.me/ecstaticdancerheinmain/973\nSharepic im Originalpost:
+  https://t.me/ecstaticdancerheinmain/973
+LOCATION:TanzClub-Halle Blau-Orange Weilburg e.V.\, Am Erbstollen 4\, 3578
+ 1 Weilburg
+URL:https://t.me/ecstaticdancerheinmain/973
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Move Your Chakra - Embodied Dance
+DTSTART;TZID=Europe/Berlin:20261214T190000
+DTEND;TZID=Europe/Berlin:20261214T203000
+DTSTAMP:20261203T171358Z
+UID:25a06fab10857fbc17f9@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation. Kosten 20 EUR 
+ pro Termin\, Anmeldung über den Link im Post.\n\nQuelle: https://t.me/ecs
+ taticdancerheinmain/957\nSharepic im Originalpost: https://t.me/ecstaticda
+ ncerheinmain/957
+LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
+URL:https://t.me/ecstaticdancerheinmain/957
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mainz Ecstatic Wave-Dance
+DTSTART;TZID=Europe/Berlin:20261219T200000
+DTEND;TZID=Europe/Berlin:20261219T224500
+DTSTAMP:20261203T171358Z
+UID:440fae946dab8606ac1b@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit Intentionsrunde\, freiem Tanz und Klangscha
+ len-Meditation. Einlass ab 19:45 Uhr\, Anmeldung per PN erbeten.\n\nQuelle
+ : https://t.me/ecstaticdancerheinmain/972\nSharepic im Originalpost: https
+ ://t.me/ecstaticdancerheinmain/972
+LOCATION:Tanzhalle Tanzsportzentrum im Bürgerhaus Lerchenberg\, Hebbelstr
+ . 2\, 55127 Mainz
+URL:https://t.me/ecstaticdancerheinmain/972
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weilburg Ecstatic Wave-Dance (Freitanz)
+DTSTART;TZID=Europe/Berlin:20261220T183000
+DTEND;TZID=Europe/Berlin:20261220T210000
+DTSTAMP:20261203T171358Z
+UID:70887c71531b4049188a@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz als Paar mit Intentionsrunde\, Klangschalen-Medita
+ tion und Dankesrunde. Einlass 18:15 Uhr\, Wertschätzung 15 € Basis.\n\n
+ Quelle: https://t.me/ecstaticdancerheinmain/973\nSharepic im Originalpost:
+  https://t.me/ecstaticdancerheinmain/973
+LOCATION:TanzClub-Halle Blau-Orange Weilburg e.V.\, Am Erbstollen 4\, 3578
+ 1 Weilburg
+URL:https://t.me/ecstaticdancerheinmain/973
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Move Your Chakra - Embodied Dance
+DTSTART;TZID=Europe/Berlin:20261221T190000
+DTEND;TZID=Europe/Berlin:20261221T203000
+DTSTAMP:20261203T171358Z
+UID:4570080c54c128157bef@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation. Kosten 20 EUR 
+ pro Termin\, Anmeldung über den Link im Post.\n\nQuelle: https://t.me/ecs
+ taticdancerheinmain/957\nSharepic im Originalpost: https://t.me/ecstaticda
+ ncerheinmain/957
+LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
+URL:https://t.me/ecstaticdancerheinmain/957
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weilburg Ecstatic Wave-Dance (Freitanz)
+DTSTART;TZID=Europe/Berlin:20261227T183000
+DTEND;TZID=Europe/Berlin:20261227T210000
+DTSTAMP:20261203T171358Z
+UID:58936a8b6727db161b13@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz als Paar mit Intentionsrunde\, Klangschalen-Medita
+ tion und Dankesrunde. Einlass 18:15 Uhr\, Wertschätzung 15 € Basis.\n\n
+ Quelle: https://t.me/ecstaticdancerheinmain/973\nSharepic im Originalpost:
+  https://t.me/ecstaticdancerheinmain/973
+LOCATION:TanzClub-Halle Blau-Orange Weilburg e.V.\, Am Erbstollen 4\, 3578
+ 1 Weilburg
+URL:https://t.me/ecstaticdancerheinmain/973
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Move Your Chakra - Embodied Dance
+DTSTART;TZID=Europe/Berlin:20270104T190000
+DTEND;TZID=Europe/Berlin:20270104T203000
+DTSTAMP:20261203T171358Z
+UID:aba30b9681d7b6b7725a@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation. Kosten 20 EUR 
+ pro Termin\, Anmeldung über den Link im Post.\n\nQuelle: https://t.me/ecs
+ taticdancerheinmain/957\nSharepic im Originalpost: https://t.me/ecstaticda
+ ncerheinmain/957
+LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
+URL:https://t.me/ecstaticdancerheinmain/957
+END:VEVENT
+END:VCALENDAR

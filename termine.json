@@ -263,6 +263,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#9e03c7d0e29fe73ae868"
   },
   {
+   "id": "4c59d2aa60071a37ea2f",
+   "uid": "4c59d2aa60071a37ea2f@gi-kalender",
+   "titel": "Gemeinsame Fahrt nach Magdeburg (Protest gegen AfD-Wahl)",
+   "beginn": "2026-12-08",
+   "ende": null,
+   "ganztaegig": true,
+   "ort": "Magdeburg",
+   "beschreibung": "Gemeinsame Anreise nach Magdeburg am 08.12. Tickets gibt es in der Buchhandlung Roter Stern, solidarisches Preissystem: 10 €, 20 € oder 30 €.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/widersetzengiessen/246"
+   ],
+   "kanaele": [
+    {
+     "id": "widersetzengiessen",
+     "name": "Widersetzen Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#4c59d2aa60071a37ea2f"
+  },
+  {
    "id": "1da52ac4a2523bb14d85",
    "uid": "1da52ac4a2523bb14d85@gi-kalender",
    "titel": "Forró Tanzparty",

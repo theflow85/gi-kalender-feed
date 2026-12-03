@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gi-kalender//Gießen Termine//DE
+CALSCALE:GREGORIAN
+X-WR-CALDESC:Automatisch erzeugt. Kontakt und Opt-out: https://github.com/
+ theflow85/gi-kalender-feed/issues
+X-WR-CALNAME:Widersetzen Gießen
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Gemeinsame Fahrt nach Magdeburg (Protest gegen AfD-Wahl)
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261203T171358Z
+UID:4c59d2aa60071a37ea2f@gi-kalender
+CATEGORIES:Widersetzen Gießen,Politik
+DESCRIPTION:Gemeinsame Anreise nach Magdeburg am 08.12. Tickets gibt es in
+  der Buchhandlung Roter Stern\, solidarisches Preissystem: 10 €\, 20 €
+  oder 30 €.\n\nQuelle: https://t.me/widersetzengiessen/246
+LOCATION:Magdeburg
+URL:https://t.me/widersetzengiessen/246
+END:VEVENT
+END:VCALENDAR
