@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gi-kalender//Gießen Termine//DE
+CALSCALE:GREGORIAN
+X-WR-CALDESC:Automatisch erzeugt. Kontakt und Opt-out: https://github.com/
+ theflow85/gi-kalender-feed/issues
+X-WR-CALNAME:Gießen: Termine
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Mahnwache: Solidarität mit der jüdischen Gemeinde Gießen
+DTSTART;TZID=Europe/Berlin:20261118T170000
+DTEND;TZID=Europe/Berlin:20261118T180000
+DTSTAMP:20261203T145412Z
+UID:2ba9010a34f8dabd39b5@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:Mahnwache gegen Antisemitismus als Solidarität mit der jüdis
+ chen Gemeinde Gießen.\n\nQuelle: https://t.me/linkeslebengi/671\nSharepic
+  im Originalpost: https://t.me/linkeslebengi/671
+LOCATION:Gießen\, Kirchenplatz
+URL:https://t.me/linkeslebengi/671
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Demoschilder malen und vernetzen
+DTSTART;TZID=Europe/Berlin:20261118T173000
+DTSTAMP:20261203T145412Z
+UID:85079c6476f2703db986@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:Gemeinsames Malen von Demoschildern\, Plakaten und Bannern fü
+ r den Schulstreik und die GenZ Demo am Freitag. Veranstaltet von der Offen
+ en Anarchistischen Vernetzung und der Kunstklasse.\n\nQuelle: https://t.me
+ /linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi/6
+ 74
+LOCATION:Anschlussverwendung\, Grünbergerstr. 22
+URL:https://t.me/linkeslebengi/674
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Computer Sprechstunde
+DTSTART;TZID=Europe/Berlin:20261119T150000
+DTEND;TZID=Europe/Berlin:20261119T170000
+DTSTAMP:20261203T145412Z
+UID:c0b812d827ec103d7380@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
+ en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
+ .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
+ en/1142
+LOCATION:Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1142
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aktionsworkshop (Kreative und Direkte Aktionen)
+DTSTART;TZID=Europe/Berlin:20261119T180000
+DTSTAMP:20261203T145412Z
+UID:3b3fc75637a16d734da0@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:Workshop zu kreativen Formen von Protest und Direkter Aktion i
+ m Rahmen der Aktionswoche Gießen Regelt. Es geht um Aktionsplanung\, Erfo
+ lgsfaktoren und Rechte gegenüber Staat und Polizei.\n\nQuelle: https://t.
+ me/linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi
+ /674
+LOCATION:Pits Pinte\, Grünberger Straße 31
+URL:https://t.me/linkeslebengi/674
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vortrag »Volksgemeinschaft der Unfreien und Ungleichen«
+DTSTART;TZID=Europe/Berlin:20261119T190000
+DTSTAMP:20261203T145412Z
+UID:286d22c5f78ce5af4117@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:Einführender Vortrag der Gastprofessur für Kritische Gesells
+ chaftstheorie zu Funktion und Wesen von Nation und Nationalismus\, mit Tho
+ rsten Mense.\n\nQuelle: https://t.me/linkeslebengi/673
+LOCATION:AK44
+URL:https://t.me/linkeslebengi/673
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vortrag und Diskussion: Volksgemeinschaft der Unfreien und Ungleic
+ hen (Thorsten Mense)
+DTSTART;TZID=Europe/Berlin:20261119T190000
+DTSTAMP:20261203T145412Z
+UID:e539c3acf2133cb41b47@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:Vortrag und Diskussion mit Thorsten Mense im Rahmen der Gastpr
+ ofessur für Kritische Gesellschaftstheorie. Eintritt ab 18:30 Uhr.\n\nQue
+ lle: https://t.me/linkeslebengi/672\nSharepic im Originalpost: https://t.m
+ e/linkeslebengi/672
+LOCATION:AK44 Gießen
+URL:https://t.me/linkeslebengi/672
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Computer Sprechstunde
+DTSTART;TZID=Europe/Berlin:20261120T140000
+DTEND;TZID=Europe/Berlin:20261120T160000
+DTSTAMP:20261203T145412Z
+UID:1094b55b39856cc7f8e6@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
+ en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
+ .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
+ en/1142
+LOCATION:Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1142
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Forró Tanzparty
+DTSTART;TZID=Europe/Berlin:20261124T190000
+DTEND;TZID=Europe/Berlin:20261124T220000
+DTSTAMP:20261203T145412Z
+UID:ac5ebdbb84525520c210@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
+ ach freies Tanzen bis 22 Uhr. Kein Vorwissen und keine Tanzpartner*innen n
+ ötig.\n\nQuelle: https://t.me/kuechegiessen/1143\nSharepic im Originalpos
+ t: https://t.me/kuechegiessen/1143
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1143
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Antifaschistischer Lesekreis
+DTSTART;TZID=Europe/Berlin:20261125T160000
+DTEND;TZID=Europe/Berlin:20261125T180000
+DTSTAMP:20261203T145412Z
+UID:4c8adfcc8282ab69dbab@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:Antifaschistischer Lesekreis des Queer-feministischen Frauen/L
+ esben-referats.\n\nQuelle: https://t.me/linkeslebengi/676\nSharepic im Ori
+ ginalpost: https://t.me/linkeslebengi/676
+LOCATION:Goethestraße 55 (hinter Uni Hauptgebäude)
+URL:https://t.me/linkeslebengi/676
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Offenes Plenum Kü-Ché
+DTSTART;TZID=Europe/Berlin:20261125T173000
+DTSTAMP:20261203T145412Z
+UID:2256bab34b1e0eb54c95@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Offenes Plenum des Cafés auf Spendenbasis. Neue Interessierte
+  können das Team kennenlernen\, Projektideen einbringen\, Café-Schichten
+  übernehmen und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegie
+ ssen/1140\nSharepic im Originalpost: https://t.me/kuechegiessen/1140
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1140
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Computer Sprechstunde
+DTSTART;TZID=Europe/Berlin:20261127T140000
+DTEND;TZID=Europe/Berlin:20261127T160000
+DTSTAMP:20261203T145412Z
+UID:f22ff92981d5cd4911e3@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
+ en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
+ .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
+ en/1142
+LOCATION:Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1142
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Forró Tanzparty
+DTSTART;TZID=Europe/Berlin:20261208T190000
+DTEND;TZID=Europe/Berlin:20261208T220000
+DTSTAMP:20261203T145412Z
+UID:1da52ac4a2523bb14d85@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
+ ach freies Tanzen bis 22 Uhr. Kein Vorwissen und keine Tanzpartner*innen n
+ ötig.\n\nQuelle: https://t.me/kuechegiessen/1143\nSharepic im Originalpos
+ t: https://t.me/kuechegiessen/1143
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1143
+END:VEVENT
+END:VCALENDAR
