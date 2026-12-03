@@ -47,7 +47,9 @@ html:not(.js) .nur-js{display:none!important}
 h1{font-size:var(--fs-titel);line-height:1;font-weight:800;letter-spacing:-.03em;margin:var(--r2) 0 var(--r3)}
 .unterzeile{max-width:34rem;font-size:var(--fs-gross);line-height:1.35}
 .kopf .knopfzeile{margin-top:var(--r4)}
-.welle{display:block;width:104%;margin:var(--r3) -2% 0;height:4.5rem;transform:rotate(-1.2deg)}
+/* Linien dürfen über die Zeichenfläche hinaus; die Drehung hebt/senkt die Enden um ~1 % der
+   Breite, dafür oben und unten Platz lassen, damit .kopf (overflow:hidden) nichts abschneidet. */
+.welle{display:block;width:104%;margin:calc(var(--r3) + 1.2vw) -2% calc(.5rem + 1.2vw);height:4.5rem;transform:rotate(-1.2deg);overflow:visible}
 .welle path{fill:none;stroke-width:7;stroke-linecap:round;vector-effect:non-scaling-stroke}
 
 /* ---------- Knöpfe, Chips, Linien-Badge ---------- */
