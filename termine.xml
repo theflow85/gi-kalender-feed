@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+ <title>Gießen-Kalender: Neue Termine</title>
+ <subtitle>Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.</subtitle>
+ <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
+ <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
+ <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
+ <updated>2026-12-03T16:58:30Z</updated>
+ <author>
+  <name>gi-kalender</name>
+ </author>
+ <generator>gi-kalender</generator>
+ <entry>
+  <title>Sa 5.12., 14:00 Uhr: Wintermarkt Rumpelromantik</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#b38d21225834c23a4682</id>
+  <published>2026-12-03T16:42:14Z</published>
+  <updated>2026-12-03T16:58:30Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#b38d21225834c23a4682" />
+  <link rel="related" href="https://t.me/linkeslebengi/692" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Sa 5.12., 14:00 Uhr
+Ort: Kinoraumstern, Gießener Straße 16, 35423 Lich
+Kanal: Linkes Leben Gießen
+
+Wintermarkt von Rumpelromantik, unterstützt von der Pizzeria Anarchia mit veganer Pizza.
+
+Original-Post: https://t.me/linkeslebengi/692</content>
+ </entry>
+ <entry>
+  <title>Sa 5.12., 16:00 Uhr: Filmvorführung „Sternbrücke Forever“</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#9730167baf36c8be9df8</id>
+  <published>2026-12-03T16:42:14Z</published>
+  <updated>2026-12-03T16:58:30Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#9730167baf36c8be9df8" />
+  <link rel="related" href="https://t.me/linkeslebengi/692" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Sa 5.12., 16:00 Uhr
+Ort: Kino Traumstern, Gießener Straße 15, 35423 Lich
+Kanal: Linkes Leben Gießen
+
+Filmvorführung im Rahmen von Rumpelromantik meets Kino Traumstern.
+
+Original-Post: https://t.me/linkeslebengi/692</content>
+ </entry>
+ <entry>
+  <title>Sa 5.12., 18:00 Uhr: DJs im Kinosaal</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#735a50f90b8d111bc28d</id>
+  <published>2026-12-03T16:42:14Z</published>
+  <updated>2026-12-03T16:58:30Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#735a50f90b8d111bc28d" />
+  <link rel="related" href="https://t.me/linkeslebengi/692" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Sa 5.12., 18:00 Uhr
+Ort: Kino Traumstern, Gießener Straße 15, 35423 Lich
+Kanal: Linkes Leben Gießen
+
+DJs im Kinosaal, Busshuttle nach Gießen um 02:00 Uhr ab Lich.
+
+Original-Post: https://t.me/linkeslebengi/692</content>
+ </entry>
+ <entry>
+  <title>Do 3.12., 19:00 Uhr: Bündnistreffen Nein zur Bezahlkarte - Gießen solidarisch</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#d9c6b07f8c76fa5165be</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#d9c6b07f8c76fa5165be" />
+  <link rel="related" href="https://t.me/linkeslebengi/683" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Do 3.12., 19:00 Uhr
+Ort: Malort Eigenart, Grünberger Straße 115, Gießen
+Kanal: Linkes Leben Gießen
+
+Offenes Bündnistreffen des Bündnisses Nein zur Bezahlkarte - Gießen solidarisch, um die nächsten Aktionen gemeinsam zu planen.
+
+Original-Post: https://t.me/linkeslebengi/683</content>
+ </entry>
+ <entry>
+  <title>So 6.12., 18:00 Uhr: Freiheit heißt der letzte König (Revolutionäre Texte und Lieder)</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#bc1e16bb89f0e81004ef</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#bc1e16bb89f0e81004ef" />
+  <link rel="related" href="https://t.me/linkeslebengi/686" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">So 6.12., 18:00 Uhr
+Ort: Kleines Haus, Stadttheater Gießen
+Kanal: Linkes Leben Gießen
+
+Theaterabend mit revolutionären Texten und Liedern im Kleinen Haus des Stadttheaters Gießen.
+
+Original-Post: https://t.me/linkeslebengi/686</content>
+ </entry>
+ <entry>
+  <title>Fr 4.12., 15:00 Uhr: Frauencafé für geflüchtete Frauen</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261204" />
+  <link rel="related" href="https://t.me/linkeslebengi/680" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Fr 4.12., 15:00 Uhr
+Wiederkehrender Termin
+Ort: Zentrum von Gießen
+Kanal: Linkes Leben Gießen
+
+Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.
+
+Original-Post: https://t.me/linkeslebengi/680</content>
+ </entry>
+ <entry>
+  <title>Do 3.12., 15:00 Uhr: Kü-Ché: Veganer Gemüsereis und indisches Kichererbsencurry</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#9f9cc3c407acd9b75911</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#9f9cc3c407acd9b75911" />
+  <link rel="related" href="https://t.me/kuechegiessen/1156" />
+  <category term="kuechegiessen" label="Kü-Ché" />
+  <content type="text">Do 3.12., 15:00 Uhr
+Ort: Kü-Ché
+Kanal: Kü-Ché
+
+Essen in der Kü-Ché mit veganem Gemüsereis und indischem Kichererbsencurry. Besuch von 15 bis 19 Uhr möglich.
+
+Original-Post: https://t.me/kuechegiessen/1156</content>
+ </entry>
+ <entry>
+  <title>Mo 7.12., 17:30 Uhr: Vorbereitungstreffen Gen Z regelt</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#9e03c7d0e29fe73ae868</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#9e03c7d0e29fe73ae868" />
+  <link rel="related" href="https://t.me/linkeslebengi/684" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Mo 7.12., 17:30 Uhr
+Ort: Anschlussverwendung, Grünberger Str. 22, Gießen
+Kanal: Linkes Leben Gießen
+
+Offenes Vorbereitungstreffen für den nächsten Aktionstag der Gen Z regelt Bewegung. Es geht um Unterstützung der Proteste und lokale Arbeit. Alle Interessierten sind eingeladen.
+
+Original-Post: https://t.me/linkeslebengi/684</content>
+ </entry>
+ <entry>
+  <title>Fr 4.12., 18:00 Uhr: Bachata Workshop mit DJ Hawa</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#5a523358477d7e0f3503</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#5a523358477d7e0f3503" />
+  <link rel="related" href="https://t.me/kuechegiessen/1154" />
+  <link rel="related" href="https://t.me/kuechegiessen/1158" />
+  <category term="kuechegiessen" label="Kü-Ché" />
+  <content type="text">Fr 4.12., 18:00 Uhr
+Ort: Kü-Ché, Grünberger Str. 22, 35390 Giessen
+Kanal: Kü-Ché
+
+Bachata Workshop im Rahmen des Salsa/Bachata-Abends in der Kü-Ché. Eintritt auf Spendenbasis.
+
+Original-Post: https://t.me/kuechegiessen/1154 https://t.me/kuechegiessen/1158</content>
+ </entry>
+ <entry>
+  <title>Mi 9.12., 16:00 Uhr: Lesekreis: Faschismus in Geschichte und Gegenwart</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261209" />
+  <link rel="related" href="https://t.me/linkeslebengi/677" />
+  <link rel="related" href="https://t.me/linkeslebengi/676" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Mi 9.12., 16:00 Uhr
+Wiederkehrender Termin
+Ort: QFFR (queer feministisches Frauen-Referat), Goethestraße 55, hinter dem Unihauptgebäude
+Kanal: Linkes Leben Gießen
+
+Lesekreis des Referats für Politische Bildung zu faschistischen Bewegungen und autoritären Regierungen, im Wintersemester jeden zweiten und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschismus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehrenschild.
+
+Original-Post: https://t.me/linkeslebengi/677 https://t.me/linkeslebengi/676</content>
+ </entry>
+ <entry>
+  <title>Fr 4.12., 19:00 Uhr: Salsa/Bachata-Party mit DJ Hawa</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#1cca2c5b255a0e636613</id>
+  <published>2026-12-03T14:58:54Z</published>
+  <updated>2026-12-03T14:58:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#1cca2c5b255a0e636613" />
+  <link rel="related" href="https://t.me/kuechegiessen/1154" />
+  <link rel="related" href="https://t.me/kuechegiessen/1158" />
+  <category term="kuechegiessen" label="Kü-Ché" />
+  <content type="text">Fr 4.12., 19:00 Uhr
+Ort: Kü-Ché, Grünberger Str. 22, 35390 Giessen
+Kanal: Kü-Ché
+
+Salsa/Bachata-Party im offenen Wohnzimmer Kü-Ché, mit DJ Hawa. Eintritt auf Spendenbasis. Die letzte Salsaparty des Jahres.
+
+Original-Post: https://t.me/kuechegiessen/1154 https://t.me/kuechegiessen/1158</content>
+ </entry>
+ <entry>
+  <title>Di 8.12., 19:00 Uhr: Forró Tanzparty</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#1da52ac4a2523bb14d85</id>
+  <published>2026-12-03T14:54:12Z</published>
+  <updated>2026-12-03T14:54:12Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#1da52ac4a2523bb14d85" />
+  <link rel="related" href="https://t.me/kuechegiessen/1143" />
+  <link rel="related" href="https://t.me/kuechegiessen/1157" />
+  <category term="kuechegiessen" label="Kü-Ché" />
+  <content type="text">Di 8.12., 19:00 Uhr
+Ort: Kü-Ché, Grünberger Str. 22, 35390 Gießen
+Kanal: Kü-Ché
+
+Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:00, Thema: Spiel im Tanz, kein Vorwissen nötig), danach Live-Set von DJ Iwan und freies Tanzen. Spendenbasiert.
+
+Original-Post: https://t.me/kuechegiessen/1143 https://t.me/kuechegiessen/1157</content>
+ </entry>
+</feed>

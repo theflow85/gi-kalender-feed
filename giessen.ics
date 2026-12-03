@@ -138,31 +138,19 @@ LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1143
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Antifaschistischer Lesekreis
-DTSTART;TZID=Europe/Berlin:20261125T160000
-DTEND;TZID=Europe/Berlin:20261125T180000
-DTSTAMP:20261203T145412Z
-UID:4c8adfcc8282ab69dbab@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Antifaschistischer Lesekreis des Queer-feministischen Frauen/L
- esben-referats.\n\nQuelle: https://t.me/linkeslebengi/676\nSharepic im Ori
- ginalpost: https://t.me/linkeslebengi/676
-LOCATION:Goethestraße 55 (hinter Uni Hauptgebäude)
-URL:https://t.me/linkeslebengi/676
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lesekreis: Faschismus in Geschichte und Gegenwart
 DTSTART;TZID=Europe/Berlin:20261125T160000
 DTEND;TZID=Europe/Berlin:20261125T180000
 DTSTAMP:20261203T145854Z
-UID:cd22b37eb44bc600a158@gi-kalender
+UID:4c8adfcc8282ab69dbab@gi-kalender
 RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE
 CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Lesekreis des Referats für Politische Bildung zu faschistisch
  en Bewegungen und autoritären Regierungen\, im Wintersemester jeden zweit
  en und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschis
  mus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehr
- enschild.\n\nQuelle: https://t.me/linkeslebengi/677
+ enschild.\n\nQuellen:\nhttps://t.me/linkeslebengi/677\nhttps://t.me/linkes
+ lebengi/676\nSharepic im Originalpost: https://t.me/linkeslebengi/676
 LOCATION:QFFR (queer feministisches Frauen-Referat)\, Goethestraße 55\, h
  inter dem Unihauptgebäude
 URL:https://t.me/linkeslebengi/677
@@ -175,24 +163,12 @@ UID:2256bab34b1e0eb54c95@gi-kalender
 CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Offenes Plenum des Cafés auf Spendenbasis. Neue Interessierte
   können das Team kennenlernen\, Projektideen einbringen\, Café-Schichten
-  übernehmen und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegie
- ssen/1140\nSharepic im Originalpost: https://t.me/kuechegiessen/1140
+  übernehmen und Veranstaltungen planen.\n\nQuellen:\nhttps://t.me/kuecheg
+ iessen/1140\nhttps://t.me/kuechegiessen/1150\nSharepic im Originalpost: ht
+ tps://t.me/kuechegiessen/1140\nSharepic im Originalpost: https://t.me/kuec
+ hegiessen/1150
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1140
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Offenes Plenum im Kü-Ché
-DTSTART;TZID=Europe/Berlin:20261125T173000
-DTSTAMP:20261203T145854Z
-UID:77dc4593681f816d1e2f@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Offenes Plenum des Kü-Ché Cafés zum Kennenlernen. Man kann 
- eigene Projektideen einbringen\, Kuchen backen\, Café-Schichten übernehm
- en und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegiessen/1150
- \nSharepic im Originalpost: https://t.me/kuechegiessen/1150
-LOCATION:Kü-Ché Café auf Spendenbasis\, Grünberger Str. 22\, 35390 Gie
- ßen
-URL:https://t.me/kuechegiessen/1150
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chaostreff Gießen
@@ -216,23 +192,11 @@ CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Offener feministischer Stammtisch zur Betroffenenvernetzung\, 
  FLINTA* only\, für Menschen\, die patriarchale Gewalt und Diskriminierung
   in linken Räumen erfahren. Thema: Vernetzung und Austausch über Erfahru
- ngen und Empowerment.\n\nQuelle: https://t.me/linkeslebengi/678\nSharepic 
- im Originalpost: https://t.me/linkeslebengi/678
+ ngen und Empowerment.\n\nQuellen:\nhttps://t.me/linkeslebengi/678\nhttps:/
+ /t.me/linkeslebengi/679\nSharepic im Originalpost: https://t.me/linkeslebe
+ ngi/678
 LOCATION:Anschlussverwendung\, Grünbergerstr. 22\, Gießen
 URL:https://t.me/linkeslebengi/678
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Feministischer Stammtisch (FLINTA* only)
-DTSTART;TZID=Europe/Berlin:20261126T193000
-DTSTAMP:20261203T145854Z
-UID:89660f2d01b10de41f2b@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Vernetzung und Austauschrunde für Betroffene von patriarchale
- r Gewalt in linken Räumen. Nur für FLINTA* Personen\, mit Getränken und
-  Snacks. Der Raum ist nicht barrierefrei.\n\nQuelle: https://t.me/linkesle
- bengi/679
-LOCATION:Anschlussverwendung\, Grünberger Straße 22
-URL:https://t.me/linkeslebengi/679
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Computer Sprechstunde
@@ -359,6 +323,42 @@ LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Giessen
 URL:https://t.me/kuechegiessen/1154
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wintermarkt Rumpelromantik
+DTSTART;TZID=Europe/Berlin:20261205T140000
+DTSTAMP:20261203T165830Z
+UID:b38d21225834c23a4682@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Wintermarkt von Rumpelromantik\, unterstützt von der Pizzeria
+  Anarchia mit veganer Pizza.\n\nQuelle: https://t.me/linkeslebengi/692\nSh
+ arepic im Originalpost: https://t.me/linkeslebengi/692
+LOCATION:Kinoraumstern\, Gießener Straße 16\, 35423 Lich
+URL:https://t.me/linkeslebengi/692
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Filmvorführung „Sternbrücke Forever“
+DTSTART;TZID=Europe/Berlin:20261205T160000
+DTSTAMP:20261203T165830Z
+UID:9730167baf36c8be9df8@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Filmvorführung im Rahmen von Rumpelromantik meets Kino Traums
+ tern.\n\nQuelle: https://t.me/linkeslebengi/692\nSharepic im Originalpost:
+  https://t.me/linkeslebengi/692
+LOCATION:Kino Traumstern\, Gießener Straße 15\, 35423 Lich
+URL:https://t.me/linkeslebengi/692
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DJs im Kinosaal
+DTSTART;TZID=Europe/Berlin:20261205T180000
+DTSTAMP:20261203T165830Z
+UID:735a50f90b8d111bc28d@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:DJs im Kinosaal\, Busshuttle nach Gießen um 02:00 Uhr ab Lich
+ .\n\nQuelle: https://t.me/linkeslebengi/692\nSharepic im Originalpost: htt
+ ps://t.me/linkeslebengi/692
+LOCATION:Kino Traumstern\, Gießener Straße 15\, 35423 Lich
+URL:https://t.me/linkeslebengi/692
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Freiheit heißt der letzte König (Revolutionäre Texte und Lieder
  )
 DTSTART;TZID=Europe/Berlin:20261206T180000
@@ -391,25 +391,13 @@ DTEND;TZID=Europe/Berlin:20261208T220000
 DTSTAMP:20261203T145412Z
 UID:1da52ac4a2523bb14d85@gi-kalender
 CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
- ach freies Tanzen bis 22 Uhr. Kein Vorwissen und keine Tanzpartner*innen n
- ötig.\n\nQuelle: https://t.me/kuechegiessen/1143\nSharepic im Originalpos
- t: https://t.me/kuechegiessen/1143
-LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1143
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Forró Workshop und DJ Set (Jahresabschluss)
-DTSTART;TZID=Europe/Berlin:20261208T190000
-DTEND;TZID=Europe/Berlin:20261208T220000
-DTSTAMP:20261203T145854Z
-UID:90c7536c62ae41081711@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:
  00\, Thema: Spiel im Tanz\, kein Vorwissen nötig)\, danach Live-Set von D
- J Iwan und freies Tanzen. Spendenbasiert.\n\nQuelle: https://t.me/kuechegi
- essen/1157\nSharepic im Originalpost: https://t.me/kuechegiessen/1157
+ J Iwan und freies Tanzen. Spendenbasiert.\n\nQuellen:\nhttps://t.me/kueche
+ giessen/1143\nhttps://t.me/kuechegiessen/1157\nSharepic im Originalpost: h
+ ttps://t.me/kuechegiessen/1143\nSharepic im Originalpost: https://t.me/kue
+ chegiessen/1157
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1157
+URL:https://t.me/kuechegiessen/1143
 END:VEVENT
 END:VCALENDAR

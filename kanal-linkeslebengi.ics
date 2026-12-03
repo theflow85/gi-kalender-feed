@@ -81,31 +81,19 @@ LOCATION:AK44 Gießen
 URL:https://t.me/linkeslebengi/672
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Antifaschistischer Lesekreis
-DTSTART;TZID=Europe/Berlin:20261125T160000
-DTEND;TZID=Europe/Berlin:20261125T180000
-DTSTAMP:20261203T145412Z
-UID:4c8adfcc8282ab69dbab@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Antifaschistischer Lesekreis des Queer-feministischen Frauen/L
- esben-referats.\n\nQuelle: https://t.me/linkeslebengi/676\nSharepic im Ori
- ginalpost: https://t.me/linkeslebengi/676
-LOCATION:Goethestraße 55 (hinter Uni Hauptgebäude)
-URL:https://t.me/linkeslebengi/676
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lesekreis: Faschismus in Geschichte und Gegenwart
 DTSTART;TZID=Europe/Berlin:20261125T160000
 DTEND;TZID=Europe/Berlin:20261125T180000
 DTSTAMP:20261203T145854Z
-UID:cd22b37eb44bc600a158@gi-kalender
+UID:4c8adfcc8282ab69dbab@gi-kalender
 RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE
 CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Lesekreis des Referats für Politische Bildung zu faschistisch
  en Bewegungen und autoritären Regierungen\, im Wintersemester jeden zweit
  en und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschis
  mus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehr
- enschild.\n\nQuelle: https://t.me/linkeslebengi/677
+ enschild.\n\nQuellen:\nhttps://t.me/linkeslebengi/677\nhttps://t.me/linkes
+ lebengi/676\nSharepic im Originalpost: https://t.me/linkeslebengi/676
 LOCATION:QFFR (queer feministisches Frauen-Referat)\, Goethestraße 55\, h
  inter dem Unihauptgebäude
 URL:https://t.me/linkeslebengi/677
@@ -119,23 +107,11 @@ CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Offener feministischer Stammtisch zur Betroffenenvernetzung\, 
  FLINTA* only\, für Menschen\, die patriarchale Gewalt und Diskriminierung
   in linken Räumen erfahren. Thema: Vernetzung und Austausch über Erfahru
- ngen und Empowerment.\n\nQuelle: https://t.me/linkeslebengi/678\nSharepic 
- im Originalpost: https://t.me/linkeslebengi/678
+ ngen und Empowerment.\n\nQuellen:\nhttps://t.me/linkeslebengi/678\nhttps:/
+ /t.me/linkeslebengi/679\nSharepic im Originalpost: https://t.me/linkeslebe
+ ngi/678
 LOCATION:Anschlussverwendung\, Grünbergerstr. 22\, Gießen
 URL:https://t.me/linkeslebengi/678
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Feministischer Stammtisch (FLINTA* only)
-DTSTART;TZID=Europe/Berlin:20261126T193000
-DTSTAMP:20261203T145854Z
-UID:89660f2d01b10de41f2b@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Vernetzung und Austauschrunde für Betroffene von patriarchale
- r Gewalt in linken Räumen. Nur für FLINTA* Personen\, mit Getränken und
-  Snacks. Der Raum ist nicht barrierefrei.\n\nQuelle: https://t.me/linkesle
- bengi/679
-LOCATION:Anschlussverwendung\, Grünberger Straße 22
-URL:https://t.me/linkeslebengi/679
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Frauencafé für geflüchtete Frauen
@@ -188,6 +164,42 @@ DESCRIPTION:Offenes Bündnistreffen des Bündnisses Nein zur Bezahlkarte -
  .me/linkeslebengi/683
 LOCATION:Malort Eigenart\, Grünberger Straße 115\, Gießen
 URL:https://t.me/linkeslebengi/683
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wintermarkt Rumpelromantik
+DTSTART;TZID=Europe/Berlin:20261205T140000
+DTSTAMP:20261203T165830Z
+UID:b38d21225834c23a4682@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Wintermarkt von Rumpelromantik\, unterstützt von der Pizzeria
+  Anarchia mit veganer Pizza.\n\nQuelle: https://t.me/linkeslebengi/692\nSh
+ arepic im Originalpost: https://t.me/linkeslebengi/692
+LOCATION:Kinoraumstern\, Gießener Straße 16\, 35423 Lich
+URL:https://t.me/linkeslebengi/692
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Filmvorführung „Sternbrücke Forever“
+DTSTART;TZID=Europe/Berlin:20261205T160000
+DTSTAMP:20261203T165830Z
+UID:9730167baf36c8be9df8@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Filmvorführung im Rahmen von Rumpelromantik meets Kino Traums
+ tern.\n\nQuelle: https://t.me/linkeslebengi/692\nSharepic im Originalpost:
+  https://t.me/linkeslebengi/692
+LOCATION:Kino Traumstern\, Gießener Straße 15\, 35423 Lich
+URL:https://t.me/linkeslebengi/692
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DJs im Kinosaal
+DTSTART;TZID=Europe/Berlin:20261205T180000
+DTSTAMP:20261203T165830Z
+UID:735a50f90b8d111bc28d@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:DJs im Kinosaal\, Busshuttle nach Gießen um 02:00 Uhr ab Lich
+ .\n\nQuelle: https://t.me/linkeslebengi/692\nSharepic im Originalpost: htt
+ ps://t.me/linkeslebengi/692
+LOCATION:Kino Traumstern\, Gießener Straße 15\, 35423 Lich
+URL:https://t.me/linkeslebengi/692
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Freiheit heißt der letzte König (Revolutionäre Texte und Lieder

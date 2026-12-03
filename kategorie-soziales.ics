@@ -78,24 +78,12 @@ UID:2256bab34b1e0eb54c95@gi-kalender
 CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Offenes Plenum des Cafés auf Spendenbasis. Neue Interessierte
   können das Team kennenlernen\, Projektideen einbringen\, Café-Schichten
-  übernehmen und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegie
- ssen/1140\nSharepic im Originalpost: https://t.me/kuechegiessen/1140
+  übernehmen und Veranstaltungen planen.\n\nQuellen:\nhttps://t.me/kuecheg
+ iessen/1140\nhttps://t.me/kuechegiessen/1150\nSharepic im Originalpost: ht
+ tps://t.me/kuechegiessen/1140\nSharepic im Originalpost: https://t.me/kuec
+ hegiessen/1150
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1140
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Offenes Plenum im Kü-Ché
-DTSTART;TZID=Europe/Berlin:20261125T173000
-DTSTAMP:20261203T145854Z
-UID:77dc4593681f816d1e2f@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Offenes Plenum des Kü-Ché Cafés zum Kennenlernen. Man kann 
- eigene Projektideen einbringen\, Kuchen backen\, Café-Schichten übernehm
- en und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegiessen/1150
- \nSharepic im Originalpost: https://t.me/kuechegiessen/1150
-LOCATION:Kü-Ché Café auf Spendenbasis\, Grünberger Str. 22\, 35390 Gie
- ßen
-URL:https://t.me/kuechegiessen/1150
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Computer Sprechstunde
@@ -162,25 +150,13 @@ DTEND;TZID=Europe/Berlin:20261208T220000
 DTSTAMP:20261203T145412Z
 UID:1da52ac4a2523bb14d85@gi-kalender
 CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
- ach freies Tanzen bis 22 Uhr. Kein Vorwissen und keine Tanzpartner*innen n
- ötig.\n\nQuelle: https://t.me/kuechegiessen/1143\nSharepic im Originalpos
- t: https://t.me/kuechegiessen/1143
-LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1143
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Forró Workshop und DJ Set (Jahresabschluss)
-DTSTART;TZID=Europe/Berlin:20261208T190000
-DTEND;TZID=Europe/Berlin:20261208T220000
-DTSTAMP:20261203T145854Z
-UID:90c7536c62ae41081711@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:
  00\, Thema: Spiel im Tanz\, kein Vorwissen nötig)\, danach Live-Set von D
- J Iwan und freies Tanzen. Spendenbasiert.\n\nQuelle: https://t.me/kuechegi
- essen/1157\nSharepic im Originalpost: https://t.me/kuechegiessen/1157
+ J Iwan und freies Tanzen. Spendenbasiert.\n\nQuellen:\nhttps://t.me/kueche
+ giessen/1143\nhttps://t.me/kuechegiessen/1157\nSharepic im Originalpost: h
+ ttps://t.me/kuechegiessen/1143\nSharepic im Originalpost: https://t.me/kue
+ chegiessen/1157
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1157
+URL:https://t.me/kuechegiessen/1143
 END:VEVENT
 END:VCALENDAR
