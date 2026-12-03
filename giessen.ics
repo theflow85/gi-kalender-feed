@@ -30,7 +30,7 @@ SUMMARY:Chaostreff Gießen
 DTSTART;TZID=Europe/Berlin:20261111T190000
 DTSTAMP:20261203T145854Z
 UID:b69a628a91a4a27f07eb@gi-kalender
-CATEGORIES:ccc_giessen,Sonstiges
+CATEGORIES:CCC Gießen,Kultur
 DESCRIPTION:Treffen des Chaostreffs Gießen mit den Themen Technik\, Netzw
  erke\, Security\, KI und Open Source.\n\nQuelle: https://t.me/ccc_giessen/
  63\nSharepic im Originalpost: https://t.me/ccc_giessen/63
@@ -43,7 +43,7 @@ DTSTART;TZID=Europe/Berlin:20261118T170000
 DTEND;TZID=Europe/Berlin:20261118T180000
 DTSTAMP:20261203T145412Z
 UID:2ba9010a34f8dabd39b5@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Mahnwache gegen Antisemitismus als Solidarität mit der jüdis
  chen Gemeinde Gießen.\n\nQuelle: https://t.me/linkeslebengi/671\nSharepic
   im Originalpost: https://t.me/linkeslebengi/671
@@ -55,7 +55,7 @@ SUMMARY:Demoschilder malen und vernetzen
 DTSTART;TZID=Europe/Berlin:20261118T173000
 DTSTAMP:20261203T145412Z
 UID:85079c6476f2703db986@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Gemeinsames Malen von Demoschildern\, Plakaten und Bannern fü
  r den Schulstreik und die GenZ Demo am Freitag. Veranstaltet von der Offen
  en Anarchistischen Vernetzung und der Kunstklasse.\n\nQuelle: https://t.me
@@ -69,7 +69,7 @@ SUMMARY:Chaostreff Gießen
 DTSTART;TZID=Europe/Berlin:20261118T190000
 DTSTAMP:20261203T145854Z
 UID:b3a78e3e8992dd073bea@gi-kalender
-CATEGORIES:ccc_giessen,Sonstiges
+CATEGORIES:CCC Gießen,Kultur
 DESCRIPTION:Treffen des Chaostreffs Gießen im Jhrings. Themen laut Bild: 
  Technik\, Netzwerke\, Security\, KI\, Open Source.\n\nQuelle: https://t.me
  /ccc_giessen/64\nSharepic im Originalpost: https://t.me/ccc_giessen/64
@@ -82,7 +82,7 @@ DTSTART;TZID=Europe/Berlin:20261119T150000
 DTEND;TZID=Europe/Berlin:20261119T170000
 DTSTAMP:20261203T145412Z
 UID:c0b812d827ec103d7380@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
  en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
  .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
@@ -95,7 +95,7 @@ SUMMARY:Aktionsworkshop (Kreative und Direkte Aktionen)
 DTSTART;TZID=Europe/Berlin:20261119T180000
 DTSTAMP:20261203T145412Z
 UID:3b3fc75637a16d734da0@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Workshop zu kreativen Formen von Protest und Direkter Aktion i
  m Rahmen der Aktionswoche Gießen Regelt. Es geht um Aktionsplanung\, Erfo
  lgsfaktoren und Rechte gegenüber Staat und Polizei.\n\nQuelle: https://t.
@@ -105,28 +105,16 @@ LOCATION:Pits Pinte\, Grünberger Straße 31
 URL:https://t.me/linkeslebengi/674
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vortrag »Volksgemeinschaft der Unfreien und Ungleichen«
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTSTAMP:20261203T145412Z
-UID:286d22c5f78ce5af4117@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
-DESCRIPTION:Einführender Vortrag der Gastprofessur für Kritische Gesells
- chaftstheorie zu Funktion und Wesen von Nation und Nationalismus\, mit Tho
- rsten Mense.\n\nQuelle: https://t.me/linkeslebengi/673
-LOCATION:AK44
-URL:https://t.me/linkeslebengi/673
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Vortrag und Diskussion: Volksgemeinschaft der Unfreien und Ungleic
  hen (Thorsten Mense)
 DTSTART;TZID=Europe/Berlin:20261119T190000
 DTSTAMP:20261203T145412Z
 UID:e539c3acf2133cb41b47@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
-DESCRIPTION:Vortrag und Diskussion mit Thorsten Mense im Rahmen der Gastpr
- ofessur für Kritische Gesellschaftstheorie. Eintritt ab 18:30 Uhr.\n\nQue
- lle: https://t.me/linkeslebengi/672\nSharepic im Originalpost: https://t.m
- e/linkeslebengi/672
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Einführender Vortrag der Gastprofessur für Kritische Gesells
+ chaftstheorie zu Funktion und Wesen von Nation und Nationalismus\, mit Tho
+ rsten Mense.\n\nQuellen:\nhttps://t.me/linkeslebengi/672\nhttps://t.me/lin
+ keslebengi/673\nSharepic im Originalpost: https://t.me/linkeslebengi/672
 LOCATION:AK44 Gießen
 URL:https://t.me/linkeslebengi/672
 END:VEVENT
@@ -136,7 +124,7 @@ DTSTART;TZID=Europe/Berlin:20261120T140000
 DTEND;TZID=Europe/Berlin:20261120T160000
 DTSTAMP:20261203T145412Z
 UID:1094b55b39856cc7f8e6@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
  en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuellen:\nhttps:/
  /t.me/kuechegiessen/1142\nhttps://t.me/kuechegiessen/1146\nSharepic im Ori
@@ -146,31 +134,18 @@ LOCATION:Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1142
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Forró Tanzparty mit Einstiegsworkshop
-DTSTART;TZID=Europe/Berlin:20261124T190000
-DTEND;TZID=Europe/Berlin:20261124T220000
-DTSTAMP:20261203T145854Z
-UID:2d3efd29f9e19a56b41c@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
-DESCRIPTION:Forró-Tanzabend (brasilianischer Paartanz) mit einstündigem 
- Einstiegsworkshop um 19 Uhr und anschließendem freien Tanzen. Ohne festen
-  Tanzpartner möglich\, Eintritt auf Spendenbasis.\n\nQuelle: https://t.me
- /kuechegiessen/1148\nSharepic im Originalpost: https://t.me/kuechegiessen/
- 1148
-LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1148
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Forró Tanzparty
 DTSTART;TZID=Europe/Berlin:20261124T190000
 DTEND;TZID=Europe/Berlin:20261124T220000
 DTSTAMP:20261203T145412Z
 UID:ac5ebdbb84525520c210@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
-DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
- ach freies Tanzen bis 22 Uhr. Kein Vorwissen und keine Tanzpartner*innen n
- ötig.\n\nQuelle: https://t.me/kuechegiessen/1143\nSharepic im Originalpos
- t: https://t.me/kuechegiessen/1143
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:Forró-Tanzabend (brasilianischer Paartanz) mit einstündigem 
+ Einstiegsworkshop um 19 Uhr und anschließendem freien Tanzen. Ohne festen
+  Tanzpartner möglich\, Eintritt auf Spendenbasis.\n\nQuellen:\nhttps://t.
+ me/kuechegiessen/1143\nhttps://t.me/kuechegiessen/1148\nSharepic im Origin
+ alpost: https://t.me/kuechegiessen/1143\nSharepic im Originalpost: https:/
+ /t.me/kuechegiessen/1148
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1143
 END:VEVENT
@@ -180,7 +155,7 @@ DTSTART;TZID=Europe/Berlin:20261125T160000
 DTEND;TZID=Europe/Berlin:20261125T180000
 DTSTAMP:20261203T145412Z
 UID:4c8adfcc8282ab69dbab@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Antifaschistischer Lesekreis des Queer-feministischen Frauen/L
  esben-referats.\n\nQuelle: https://t.me/linkeslebengi/676\nSharepic im Ori
  ginalpost: https://t.me/linkeslebengi/676
@@ -194,7 +169,7 @@ DTEND;TZID=Europe/Berlin:20261125T180000
 DTSTAMP:20261203T145854Z
 UID:cd22b37eb44bc600a158@gi-kalender
 RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Lesekreis des Referats für Politische Bildung zu faschistisch
  en Bewegungen und autoritären Regierungen\, im Wintersemester jeden zweit
  en und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschis
@@ -209,7 +184,7 @@ SUMMARY:Offenes Plenum Kü-Ché
 DTSTART;TZID=Europe/Berlin:20261125T173000
 DTSTAMP:20261203T145412Z
 UID:2256bab34b1e0eb54c95@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Offenes Plenum des Cafés auf Spendenbasis. Neue Interessierte
   können das Team kennenlernen\, Projektideen einbringen\, Café-Schichten
   übernehmen und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegie
@@ -222,7 +197,7 @@ SUMMARY:Offenes Plenum im Kü-Ché
 DTSTART;TZID=Europe/Berlin:20261125T173000
 DTSTAMP:20261203T145854Z
 UID:77dc4593681f816d1e2f@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Offenes Plenum des Kü-Ché Cafés zum Kennenlernen. Man kann 
  eigene Projektideen einbringen\, Kuchen backen\, Café-Schichten übernehm
  en und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegiessen/1150
@@ -236,7 +211,7 @@ SUMMARY:Chaostreff Gießen
 DTSTART;TZID=Europe/Berlin:20261125T190000
 DTSTAMP:20261203T145854Z
 UID:7d00d9098f4f0e047775@gi-kalender
-CATEGORIES:ccc_giessen,Sonstiges
+CATEGORIES:CCC Gießen,Kultur
 DESCRIPTION:Treffen des Chaostreffs Gießen (giessen.ccc.de) zu Themen wie
   Technik\, Netzwerke\, Security\, KI\, Datenschutz und Open Source.\n\nQue
  lle: https://t.me/ccc_giessen/66\nSharepic im Originalpost: https://t.me/c
@@ -249,7 +224,7 @@ SUMMARY:Betroffenenvernetzung (offener feministischer Stammtisch)
 DTSTART;TZID=Europe/Berlin:20261126T193000
 DTSTAMP:20261203T145854Z
 UID:37c443a4795065fc0253@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Offener feministischer Stammtisch zur Betroffenenvernetzung\, 
  FLINTA* only\, für Menschen\, die patriarchale Gewalt und Diskriminierung
   in linken Räumen erfahren. Thema: Vernetzung und Austausch über Erfahru
@@ -263,7 +238,7 @@ SUMMARY:Feministischer Stammtisch (FLINTA* only)
 DTSTART;TZID=Europe/Berlin:20261126T193000
 DTSTAMP:20261203T145854Z
 UID:89660f2d01b10de41f2b@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Vernetzung und Austauschrunde für Betroffene von patriarchale
  r Gewalt in linken Räumen. Nur für FLINTA* Personen\, mit Getränken und
   Snacks. Der Raum ist nicht barrierefrei.\n\nQuelle: https://t.me/linkesle
@@ -277,7 +252,7 @@ DTSTART;TZID=Europe/Berlin:20261127T140000
 DTEND;TZID=Europe/Berlin:20261127T160000
 DTSTAMP:20261203T145412Z
 UID:f22ff92981d5cd4911e3@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
  en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuellen:\nhttps:/
  /t.me/kuechegiessen/1142\nhttps://t.me/kuechegiessen/1146\nSharepic im Ori
@@ -293,7 +268,7 @@ DTEND;TZID=Europe/Berlin:20261127T170000
 DTSTAMP:20261203T145854Z
 UID:aae72621532927a90aa0@gi-kalender
 RRULE:FREQ=WEEKLY;BYDAY=FR
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Café für geflüchtete Frauen und Kinder\, getragen von Ehren
  amtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.\n\nQu
  elle: https://t.me/linkeslebengi/680
@@ -305,7 +280,7 @@ SUMMARY:Girls will be girls - ein feministischer Liederabend
 DTSTART;TZID=Europe/Berlin:20261127T200000
 DTSTAMP:20261203T145854Z
 UID:46de8894ceebb3b3011d@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Feministischer Liederabend im Stadttheater Gießen. Weitere In
  formationen auf der Website des Stadttheaters.\n\nQuelle: https://t.me/lin
  keslebengi/681
@@ -317,7 +292,7 @@ SUMMARY:Offene Anarchistische Vernetzung (OAV)
 DTSTART;TZID=Europe/Berlin:20261202T173000
 DTSTAMP:20261203T145854Z
 UID:e7884c6ad55b29bd020f@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Treffen der Offenen Anarchistischen Vernetzung zu revolutionä
  ren Protestbewegungen und den 'Gen Z regelt'-Protesten. Tee\, Kaffee und v
  egane Snacks gibt es vor Ort.\n\nQuelle: https://t.me/linkeslebengi/682\nS
@@ -330,7 +305,7 @@ SUMMARY:Chaostreff Gießen
 DTSTART;TZID=Europe/Berlin:20261202T190000
 DTSTAMP:20261203T145854Z
 UID:0c00f8b5b44ff27fae67@gi-kalender
-CATEGORIES:ccc_giessen,Sonstiges
+CATEGORIES:CCC Gießen,Kultur
 DESCRIPTION:Monatlicher Austausch der Chaostreff-Gruppe zu Technik\, Kultu
  r und Nerdthemen. Themen sind unter anderem die neuen Räume des MudByte e
  .V.\, die neue Community Platform und die ersten spielbaren Versionen von 
@@ -345,7 +320,7 @@ DTSTART;TZID=Europe/Berlin:20261203T150000
 DTEND;TZID=Europe/Berlin:20261203T190000
 DTSTAMP:20261203T145854Z
 UID:9f9cc3c407acd9b75911@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Essen in der Kü-Ché mit veganem Gemüsereis und indischem Ki
  chererbsencurry. Besuch von 15 bis 19 Uhr möglich.\n\nQuelle: https://t.m
  e/kuechegiessen/1156
@@ -357,7 +332,7 @@ SUMMARY:Bündnistreffen Nein zur Bezahlkarte - Gießen solidarisch
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTSTAMP:20261203T145854Z
 UID:d9c6b07f8c76fa5165be@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Offenes Bündnistreffen des Bündnisses Nein zur Bezahlkarte -
   Gießen solidarisch\, um die nächsten Aktionen gemeinsam zu planen.\n\nQ
  uelle: https://t.me/linkeslebengi/683\nSharepic im Originalpost: https://t
@@ -371,25 +346,14 @@ DTSTART;TZID=Europe/Berlin:20261204T180000
 DTEND;TZID=Europe/Berlin:20261204T190000
 DTSTAMP:20261203T145854Z
 UID:5a523358477d7e0f3503@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
-DESCRIPTION:Bachata Workshop im offenen Wohnzimmer Kü-Ché\, mit DJ Hawa.
-  Eintritt auf Spendenbasis.\n\nQuelle: https://t.me/kuechegiessen/1154\nSh
- arepic im Originalpost: https://t.me/kuechegiessen/1154
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:Bachata Workshop im Rahmen des Salsa/Bachata-Abends in der Kü
+ -Ché. Eintritt auf Spendenbasis.\n\nQuellen:\nhttps://t.me/kuechegiessen/
+ 1154\nhttps://t.me/kuechegiessen/1158\nSharepic im Originalpost: https://t
+ .me/kuechegiessen/1154\nSharepic im Originalpost: https://t.me/kuechegiess
+ en/1158
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Giessen
 URL:https://t.me/kuechegiessen/1154
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Salsa/Bachata Bachata Workshop mit DJ Hawa
-DTSTART;TZID=Europe/Berlin:20261204T180000
-DTEND;TZID=Europe/Berlin:20261204T190000
-DTSTAMP:20261203T145854Z
-UID:d831d87692b416152d79@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
-DESCRIPTION:Bachata Workshop im Rahmen des Salsa/Bachata-Abends in der Kü
- -Ché. Eintritt auf Spendenbasis.\n\nQuelle: https://t.me/kuechegiessen/11
- 58\nSharepic im Originalpost: https://t.me/kuechegiessen/1158
-LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1158
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Salsa/Bachata-Party mit DJ Hawa
@@ -397,7 +361,7 @@ DTSTART;TZID=Europe/Berlin:20261204T190000
 DTEND;TZID=Europe/Berlin:20261204T220000
 DTSTAMP:20261203T145854Z
 UID:1cca2c5b255a0e636613@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Salsa/Bachata-Party im offenen Wohnzimmer Kü-Ché\, mit DJ Ha
  wa. Eintritt auf Spendenbasis. Die letzte Salsaparty des Jahres.\n\nQuelle
  n:\nhttps://t.me/kuechegiessen/1154\nhttps://t.me/kuechegiessen/1158\nShar
@@ -412,7 +376,7 @@ SUMMARY:Freiheit heißt der letzte König (Revolutionäre Texte und Lieder
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTSTAMP:20261203T145854Z
 UID:bc1e16bb89f0e81004ef@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Theaterabend mit revolutionären Texten und Liedern im Kleinen
   Haus des Stadttheaters Gießen.\n\nQuelle: https://t.me/linkeslebengi/686
  \nSharepic im Originalpost: https://t.me/linkeslebengi/686
@@ -424,7 +388,7 @@ SUMMARY:Vorbereitungstreffen Gen Z regelt
 DTSTART;TZID=Europe/Berlin:20261207T173000
 DTSTAMP:20261203T145854Z
 UID:9e03c7d0e29fe73ae868@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Sonstiges
+CATEGORIES:Linkes Leben Gießen,Politik
 DESCRIPTION:Offenes Vorbereitungstreffen für den nächsten Aktionstag der
   Gen Z regelt Bewegung. Es geht um Unterstützung der Proteste und lokale 
  Arbeit. Alle Interessierten sind eingeladen.\n\nQuelle: https://t.me/linke
@@ -438,7 +402,7 @@ DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T220000
 DTSTAMP:20261203T145412Z
 UID:1da52ac4a2523bb14d85@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
  ach freies Tanzen bis 22 Uhr. Kein Vorwissen und keine Tanzpartner*innen n
  ötig.\n\nQuelle: https://t.me/kuechegiessen/1143\nSharepic im Originalpos
@@ -452,7 +416,7 @@ DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T220000
 DTSTAMP:20261203T145854Z
 UID:90c7536c62ae41081711@gi-kalender
-CATEGORIES:kuechegiessen,Sonstiges
+CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:
  00\, Thema: Spiel im Tanz\, kein Vorwissen nötig)\, danach Live-Set von D
  J Iwan und freies Tanzen. Spendenbasiert.\n\nQuelle: https://t.me/kuechegi

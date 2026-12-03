@@ -1,0 +1,218 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gi-kalender//Gießen Termine//DE
+CALSCALE:GREGORIAN
+X-WR-CALDESC:Automatisch erzeugt. Kontakt und Opt-out: https://github.com/
+ theflow85/gi-kalender-feed/issues
+X-WR-CALNAME:Gießen: Politik
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZNAME:CEST
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZNAME:CET
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Mahnwache: Solidarität mit der jüdischen Gemeinde Gießen
+DTSTART;TZID=Europe/Berlin:20261118T170000
+DTEND;TZID=Europe/Berlin:20261118T180000
+DTSTAMP:20261203T145412Z
+UID:2ba9010a34f8dabd39b5@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Mahnwache gegen Antisemitismus als Solidarität mit der jüdis
+ chen Gemeinde Gießen.\n\nQuelle: https://t.me/linkeslebengi/671\nSharepic
+  im Originalpost: https://t.me/linkeslebengi/671
+LOCATION:Gießen\, Kirchenplatz
+URL:https://t.me/linkeslebengi/671
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Demoschilder malen und vernetzen
+DTSTART;TZID=Europe/Berlin:20261118T173000
+DTSTAMP:20261203T145412Z
+UID:85079c6476f2703db986@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Gemeinsames Malen von Demoschildern\, Plakaten und Bannern fü
+ r den Schulstreik und die GenZ Demo am Freitag. Veranstaltet von der Offen
+ en Anarchistischen Vernetzung und der Kunstklasse.\n\nQuelle: https://t.me
+ /linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi/6
+ 74
+LOCATION:Anschlussverwendung\, Grünbergerstr. 22
+URL:https://t.me/linkeslebengi/674
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aktionsworkshop (Kreative und Direkte Aktionen)
+DTSTART;TZID=Europe/Berlin:20261119T180000
+DTSTAMP:20261203T145412Z
+UID:3b3fc75637a16d734da0@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Workshop zu kreativen Formen von Protest und Direkter Aktion i
+ m Rahmen der Aktionswoche Gießen Regelt. Es geht um Aktionsplanung\, Erfo
+ lgsfaktoren und Rechte gegenüber Staat und Polizei.\n\nQuelle: https://t.
+ me/linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi
+ /674
+LOCATION:Pits Pinte\, Grünberger Straße 31
+URL:https://t.me/linkeslebengi/674
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vortrag und Diskussion: Volksgemeinschaft der Unfreien und Ungleic
+ hen (Thorsten Mense)
+DTSTART;TZID=Europe/Berlin:20261119T190000
+DTSTAMP:20261203T145412Z
+UID:e539c3acf2133cb41b47@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Einführender Vortrag der Gastprofessur für Kritische Gesells
+ chaftstheorie zu Funktion und Wesen von Nation und Nationalismus\, mit Tho
+ rsten Mense.\n\nQuellen:\nhttps://t.me/linkeslebengi/672\nhttps://t.me/lin
+ keslebengi/673\nSharepic im Originalpost: https://t.me/linkeslebengi/672
+LOCATION:AK44 Gießen
+URL:https://t.me/linkeslebengi/672
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Antifaschistischer Lesekreis
+DTSTART;TZID=Europe/Berlin:20261125T160000
+DTEND;TZID=Europe/Berlin:20261125T180000
+DTSTAMP:20261203T145412Z
+UID:4c8adfcc8282ab69dbab@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Antifaschistischer Lesekreis des Queer-feministischen Frauen/L
+ esben-referats.\n\nQuelle: https://t.me/linkeslebengi/676\nSharepic im Ori
+ ginalpost: https://t.me/linkeslebengi/676
+LOCATION:Goethestraße 55 (hinter Uni Hauptgebäude)
+URL:https://t.me/linkeslebengi/676
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lesekreis: Faschismus in Geschichte und Gegenwart
+DTSTART;TZID=Europe/Berlin:20261125T160000
+DTEND;TZID=Europe/Berlin:20261125T180000
+DTSTAMP:20261203T145854Z
+UID:cd22b37eb44bc600a158@gi-kalender
+RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Lesekreis des Referats für Politische Bildung zu faschistisch
+ en Bewegungen und autoritären Regierungen\, im Wintersemester jeden zweit
+ en und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschis
+ mus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehr
+ enschild.\n\nQuelle: https://t.me/linkeslebengi/677
+LOCATION:QFFR (queer feministisches Frauen-Referat)\, Goethestraße 55\, h
+ inter dem Unihauptgebäude
+URL:https://t.me/linkeslebengi/677
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Betroffenenvernetzung (offener feministischer Stammtisch)
+DTSTART;TZID=Europe/Berlin:20261126T193000
+DTSTAMP:20261203T145854Z
+UID:37c443a4795065fc0253@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Offener feministischer Stammtisch zur Betroffenenvernetzung\, 
+ FLINTA* only\, für Menschen\, die patriarchale Gewalt und Diskriminierung
+  in linken Räumen erfahren. Thema: Vernetzung und Austausch über Erfahru
+ ngen und Empowerment.\n\nQuelle: https://t.me/linkeslebengi/678\nSharepic 
+ im Originalpost: https://t.me/linkeslebengi/678
+LOCATION:Anschlussverwendung\, Grünbergerstr. 22\, Gießen
+URL:https://t.me/linkeslebengi/678
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Feministischer Stammtisch (FLINTA* only)
+DTSTART;TZID=Europe/Berlin:20261126T193000
+DTSTAMP:20261203T145854Z
+UID:89660f2d01b10de41f2b@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Vernetzung und Austauschrunde für Betroffene von patriarchale
+ r Gewalt in linken Räumen. Nur für FLINTA* Personen\, mit Getränken und
+  Snacks. Der Raum ist nicht barrierefrei.\n\nQuelle: https://t.me/linkesle
+ bengi/679
+LOCATION:Anschlussverwendung\, Grünberger Straße 22
+URL:https://t.me/linkeslebengi/679
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Frauencafé für geflüchtete Frauen
+DTSTART;TZID=Europe/Berlin:20261127T150000
+DTEND;TZID=Europe/Berlin:20261127T170000
+DTSTAMP:20261203T145854Z
+UID:aae72621532927a90aa0@gi-kalender
+RRULE:FREQ=WEEKLY;BYDAY=FR
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Café für geflüchtete Frauen und Kinder\, getragen von Ehren
+ amtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.\n\nQu
+ elle: https://t.me/linkeslebengi/680
+LOCATION:Zentrum von Gießen
+URL:https://t.me/linkeslebengi/680
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Girls will be girls - ein feministischer Liederabend
+DTSTART;TZID=Europe/Berlin:20261127T200000
+DTSTAMP:20261203T145854Z
+UID:46de8894ceebb3b3011d@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Feministischer Liederabend im Stadttheater Gießen. Weitere In
+ formationen auf der Website des Stadttheaters.\n\nQuelle: https://t.me/lin
+ keslebengi/681
+LOCATION:Kleines Haus (neben dem Kino) des Stadttheaters Gießen
+URL:https://t.me/linkeslebengi/681
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Offene Anarchistische Vernetzung (OAV)
+DTSTART;TZID=Europe/Berlin:20261202T173000
+DTSTAMP:20261203T145854Z
+UID:e7884c6ad55b29bd020f@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Treffen der Offenen Anarchistischen Vernetzung zu revolutionä
+ ren Protestbewegungen und den 'Gen Z regelt'-Protesten. Tee\, Kaffee und v
+ egane Snacks gibt es vor Ort.\n\nQuelle: https://t.me/linkeslebengi/682\nS
+ harepic im Originalpost: https://t.me/linkeslebengi/682
+LOCATION:Anschlussverwendung\, Grünberger Straße 22
+URL:https://t.me/linkeslebengi/682
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bündnistreffen Nein zur Bezahlkarte - Gießen solidarisch
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTSTAMP:20261203T145854Z
+UID:d9c6b07f8c76fa5165be@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Offenes Bündnistreffen des Bündnisses Nein zur Bezahlkarte -
+  Gießen solidarisch\, um die nächsten Aktionen gemeinsam zu planen.\n\nQ
+ uelle: https://t.me/linkeslebengi/683\nSharepic im Originalpost: https://t
+ .me/linkeslebengi/683
+LOCATION:Malort Eigenart\, Grünberger Straße 115\, Gießen
+URL:https://t.me/linkeslebengi/683
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Freiheit heißt der letzte König (Revolutionäre Texte und Lieder
+ )
+DTSTART;TZID=Europe/Berlin:20261206T180000
+DTSTAMP:20261203T145854Z
+UID:bc1e16bb89f0e81004ef@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Theaterabend mit revolutionären Texten und Liedern im Kleinen
+  Haus des Stadttheaters Gießen.\n\nQuelle: https://t.me/linkeslebengi/686
+ \nSharepic im Originalpost: https://t.me/linkeslebengi/686
+LOCATION:Kleines Haus\, Stadttheater Gießen
+URL:https://t.me/linkeslebengi/686
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vorbereitungstreffen Gen Z regelt
+DTSTART;TZID=Europe/Berlin:20261207T173000
+DTSTAMP:20261203T145854Z
+UID:9e03c7d0e29fe73ae868@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Offenes Vorbereitungstreffen für den nächsten Aktionstag der
+  Gen Z regelt Bewegung. Es geht um Unterstützung der Proteste und lokale 
+ Arbeit. Alle Interessierten sind eingeladen.\n\nQuelle: https://t.me/linke
+ slebengi/684\nSharepic im Originalpost: https://t.me/linkeslebengi/684
+LOCATION:Anschlussverwendung\, Grünberger Str. 22\, Gießen
+URL:https://t.me/linkeslebengi/684
+END:VEVENT
+END:VCALENDAR
