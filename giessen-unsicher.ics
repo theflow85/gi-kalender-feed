@@ -25,4 +25,43 @@ TZOFFSETFROM:+0200
 TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Treffen im Jhrings
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+DTSTAMP:20261203T145854Z
+UID:31be162aed5566325c39@gi-kalender
+CATEGORIES:ccc_giessen,Sonstiges
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nDie Gruppe ist heute im Jhrings\, Interessierte können spontan
+  dazukommen.\n\nQuelle: https://t.me/ccc_giessen/62
+LOCATION:Jhrings
+URL:https://t.me/ccc_giessen/62
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Veganes Angebot mit Marmorkuchen\, Cookies und Eintopf
+DTSTART;TZID=Europe/Berlin:20261127T100000
+DTEND;TZID=Europe/Berlin:20261127T190000
+DTSTAMP:20261203T145854Z
+UID:99b5e6c0e4025877bf39@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
+ _nicht_bestaetigt.\n\nVeganes Angebot mit Marmorkuchen\, Cookies\, Linsen/
+ Tofu-Eintopf und Kaffee-Spezialitäten. Vorbeikommen bis 19 Uhr möglich.
+ \n\nQuelle: https://t.me/kuechegiessen/1153
+URL:https://t.me/kuechegiessen/1153
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zentraler Protesttag Gen Z regelt
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+DTSTAMP:20261203T145854Z
+UID:2d365a954712ed4f5719@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Sonstiges
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
+ _nicht_bestaetigt.\n\nZentraler Protesttag der Gen Z regelt Bewegung (Save
+  the Date).\n\nQuelle: https://t.me/linkeslebengi/684\nSharepic im Origina
+ lpost: https://t.me/linkeslebengi/684
+URL:https://t.me/linkeslebengi/684
+END:VEVENT
 END:VCALENDAR

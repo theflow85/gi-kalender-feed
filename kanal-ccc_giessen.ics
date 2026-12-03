@@ -25,4 +25,55 @@ TZOFFSETFROM:+0200
 TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Chaostreff Gießen
+DTSTART;TZID=Europe/Berlin:20261111T190000
+DTSTAMP:20261203T145854Z
+UID:b69a628a91a4a27f07eb@gi-kalender
+CATEGORIES:ccc_giessen,Sonstiges
+DESCRIPTION:Treffen des Chaostreffs Gießen mit den Themen Technik\, Netzw
+ erke\, Security\, KI und Open Source.\n\nQuelle: https://t.me/ccc_giessen/
+ 63\nSharepic im Originalpost: https://t.me/ccc_giessen/63
+LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
+URL:https://t.me/ccc_giessen/63
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chaostreff Gießen
+DTSTART;TZID=Europe/Berlin:20261118T190000
+DTSTAMP:20261203T145854Z
+UID:b3a78e3e8992dd073bea@gi-kalender
+CATEGORIES:ccc_giessen,Sonstiges
+DESCRIPTION:Treffen des Chaostreffs Gießen im Jhrings. Themen laut Bild: 
+ Technik\, Netzwerke\, Security\, KI\, Open Source.\n\nQuelle: https://t.me
+ /ccc_giessen/64\nSharepic im Originalpost: https://t.me/ccc_giessen/64
+LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
+URL:https://t.me/ccc_giessen/64
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chaostreff Gießen
+DTSTART;TZID=Europe/Berlin:20261125T190000
+DTSTAMP:20261203T145854Z
+UID:7d00d9098f4f0e047775@gi-kalender
+CATEGORIES:ccc_giessen,Sonstiges
+DESCRIPTION:Treffen des Chaostreffs Gießen (giessen.ccc.de) zu Themen wie
+  Technik\, Netzwerke\, Security\, KI\, Datenschutz und Open Source.\n\nQue
+ lle: https://t.me/ccc_giessen/66\nSharepic im Originalpost: https://t.me/c
+ cc_giessen/66
+LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
+URL:https://t.me/ccc_giessen/66
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chaostreff Gießen
+DTSTART;TZID=Europe/Berlin:20261202T190000
+DTSTAMP:20261203T145854Z
+UID:0c00f8b5b44ff27fae67@gi-kalender
+CATEGORIES:ccc_giessen,Sonstiges
+DESCRIPTION:Monatlicher Austausch der Chaostreff-Gruppe zu Technik\, Kultu
+ r und Nerdthemen. Themen sind unter anderem die neuen Räume des MudByte e
+ .V.\, die neue Community Platform und die ersten spielbaren Versionen von 
+ GTA 6 auf dem PC.\n\nQuelle: https://t.me/ccc_giessen/67\nSharepic im Orig
+ inalpost: https://t.me/ccc_giessen/67
+LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
+URL:https://t.me/ccc_giessen/67
+END:VEVENT
 END:VCALENDAR

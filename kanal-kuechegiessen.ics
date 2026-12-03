@@ -47,11 +47,27 @@ DTSTAMP:20261203T145412Z
 UID:1094b55b39856cc7f8e6@gi-kalender
 CATEGORIES:kuechegiessen,Sonstiges
 DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
- en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
- .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
- en/1142
+ en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuellen:\nhttps:/
+ /t.me/kuechegiessen/1142\nhttps://t.me/kuechegiessen/1146\nSharepic im Ori
+ ginalpost: https://t.me/kuechegiessen/1142\nSharepic im Originalpost: http
+ s://t.me/kuechegiessen/1146
 LOCATION:Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1142
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Forró Tanzparty mit Einstiegsworkshop
+DTSTART;TZID=Europe/Berlin:20261124T190000
+DTEND;TZID=Europe/Berlin:20261124T220000
+DTSTAMP:20261203T145854Z
+UID:2d3efd29f9e19a56b41c@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Forró-Tanzabend (brasilianischer Paartanz) mit einstündigem 
+ Einstiegsworkshop um 19 Uhr und anschließendem freien Tanzen. Ohne festen
+  Tanzpartner möglich\, Eintritt auf Spendenbasis.\n\nQuelle: https://t.me
+ /kuechegiessen/1148\nSharepic im Originalpost: https://t.me/kuechegiessen/
+ 1148
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1148
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Forró Tanzparty
@@ -81,6 +97,20 @@ LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1140
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offenes Plenum im Kü-Ché
+DTSTART;TZID=Europe/Berlin:20261125T173000
+DTSTAMP:20261203T145854Z
+UID:77dc4593681f816d1e2f@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Offenes Plenum des Kü-Ché Cafés zum Kennenlernen. Man kann 
+ eigene Projektideen einbringen\, Kuchen backen\, Café-Schichten übernehm
+ en und Veranstaltungen planen.\n\nQuelle: https://t.me/kuechegiessen/1150
+ \nSharepic im Originalpost: https://t.me/kuechegiessen/1150
+LOCATION:Kü-Ché Café auf Spendenbasis\, Grünberger Str. 22\, 35390 Gie
+ ßen
+URL:https://t.me/kuechegiessen/1150
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Computer Sprechstunde
 DTSTART;TZID=Europe/Berlin:20261127T140000
 DTEND;TZID=Europe/Berlin:20261127T160000
@@ -88,11 +118,66 @@ DTSTAMP:20261203T145412Z
 UID:f22ff92981d5cd4911e3@gi-kalender
 CATEGORIES:kuechegiessen,Sonstiges
 DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
- en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
- .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
- en/1142
+ en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuellen:\nhttps:/
+ /t.me/kuechegiessen/1142\nhttps://t.me/kuechegiessen/1146\nSharepic im Ori
+ ginalpost: https://t.me/kuechegiessen/1142\nSharepic im Originalpost: http
+ s://t.me/kuechegiessen/1146
 LOCATION:Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1142
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kü-Ché: Veganer Gemüsereis und indisches Kichererbsencurry
+DTSTART;TZID=Europe/Berlin:20261203T150000
+DTEND;TZID=Europe/Berlin:20261203T190000
+DTSTAMP:20261203T145854Z
+UID:9f9cc3c407acd9b75911@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Essen in der Kü-Ché mit veganem Gemüsereis und indischem Ki
+ chererbsencurry. Besuch von 15 bis 19 Uhr möglich.\n\nQuelle: https://t.m
+ e/kuechegiessen/1156
+LOCATION:Kü-Ché
+URL:https://t.me/kuechegiessen/1156
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bachata Workshop mit DJ Hawa
+DTSTART;TZID=Europe/Berlin:20261204T180000
+DTEND;TZID=Europe/Berlin:20261204T190000
+DTSTAMP:20261203T145854Z
+UID:5a523358477d7e0f3503@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Bachata Workshop im offenen Wohnzimmer Kü-Ché\, mit DJ Hawa.
+  Eintritt auf Spendenbasis.\n\nQuelle: https://t.me/kuechegiessen/1154\nSh
+ arepic im Originalpost: https://t.me/kuechegiessen/1154
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Giessen
+URL:https://t.me/kuechegiessen/1154
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Salsa/Bachata Bachata Workshop mit DJ Hawa
+DTSTART;TZID=Europe/Berlin:20261204T180000
+DTEND;TZID=Europe/Berlin:20261204T190000
+DTSTAMP:20261203T145854Z
+UID:d831d87692b416152d79@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Bachata Workshop im Rahmen des Salsa/Bachata-Abends in der Kü
+ -Ché. Eintritt auf Spendenbasis.\n\nQuelle: https://t.me/kuechegiessen/11
+ 58\nSharepic im Originalpost: https://t.me/kuechegiessen/1158
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1158
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Salsa/Bachata-Party mit DJ Hawa
+DTSTART;TZID=Europe/Berlin:20261204T190000
+DTEND;TZID=Europe/Berlin:20261204T220000
+DTSTAMP:20261203T145854Z
+UID:1cca2c5b255a0e636613@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Salsa/Bachata-Party im offenen Wohnzimmer Kü-Ché\, mit DJ Ha
+ wa. Eintritt auf Spendenbasis. Die letzte Salsaparty des Jahres.\n\nQuelle
+ n:\nhttps://t.me/kuechegiessen/1154\nhttps://t.me/kuechegiessen/1158\nShar
+ epic im Originalpost: https://t.me/kuechegiessen/1154\nSharepic im Origina
+ lpost: https://t.me/kuechegiessen/1158
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Giessen
+URL:https://t.me/kuechegiessen/1154
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Forró Tanzparty
@@ -107,5 +192,19 @@ DESCRIPTION:Forró-Tanzparty mit Einstiegsworkshop von 19 bis 20 Uhr\, dan
  t: https://t.me/kuechegiessen/1143
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1143
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Forró Workshop und DJ Set (Jahresabschluss)
+DTSTART;TZID=Europe/Berlin:20261208T190000
+DTEND;TZID=Europe/Berlin:20261208T220000
+DTSTAMP:20261203T145854Z
+UID:90c7536c62ae41081711@gi-kalender
+CATEGORIES:kuechegiessen,Sonstiges
+DESCRIPTION:Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:
+ 00\, Thema: Spiel im Tanz\, kein Vorwissen nötig)\, danach Live-Set von D
+ J Iwan und freies Tanzen. Spendenbasiert.\n\nQuelle: https://t.me/kuechegi
+ essen/1157\nSharepic im Originalpost: https://t.me/kuechegiessen/1157
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1157
 END:VEVENT
 END:VCALENDAR
