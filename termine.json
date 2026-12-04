@@ -1,65 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-03",
-  "bis": "2027-02-01"
+  "von": "2026-12-04",
+  "bis": "2027-02-02"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "9f9cc3c407acd9b75911",
-   "uid": "9f9cc3c407acd9b75911@gi-kalender",
-   "titel": "Kü-Ché: Veganer Gemüsereis und indisches Kichererbsencurry",
-   "beginn": "2026-12-03T15:00:00+01:00",
-   "ende": "2026-12-03T19:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Kü-Ché",
-   "beschreibung": "Essen in der Kü-Ché mit veganem Gemüsereis und indischem Kichererbsencurry. Besuch von 15 bis 19 Uhr möglich.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/kuechegiessen/1156"
-   ],
-   "kanaele": [
-    {
-     "id": "kuechegiessen",
-     "name": "Kü-Ché",
-     "kategorie": "Soziales"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#9f9cc3c407acd9b75911"
-  },
-  {
-   "id": "d9c6b07f8c76fa5165be",
-   "uid": "d9c6b07f8c76fa5165be@gi-kalender",
-   "titel": "Bündnistreffen Nein zur Bezahlkarte - Gießen solidarisch",
-   "beginn": "2026-12-03T19:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Malort Eigenart, Grünberger Straße 115, Gießen",
-   "beschreibung": "Offenes Bündnistreffen des Bündnisses Nein zur Bezahlkarte - Gießen solidarisch, um die nächsten Aktionen gemeinsam zu planen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/683"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#d9c6b07f8c76fa5165be"
-  },
   {
    "id": "aae72621532927a90aa0-20261204",
    "uid": "aae72621532927a90aa0@gi-kalender",
@@ -93,14 +43,15 @@
    "ende": "2026-12-04T19:00:00+01:00",
    "ganztaegig": false,
    "ort": "Kü-Ché, Grünberger Str. 22, 35390 Giessen",
-   "beschreibung": "Bachata Workshop im Rahmen des Salsa/Bachata-Abends in der Kü-Ché. Eintritt auf Spendenbasis.",
+   "beschreibung": "Bachata Workshop mit DJ Hawa im Rahmen des Salsa/Bachata-Abends im Kü-Ché. Eintritt auf Spendenbasis.",
    "status": "findet_statt",
    "absage_quelle": null,
    "wiederkehrend": false,
    "rrule": null,
    "quellen": [
     "https://t.me/kuechegiessen/1154",
-    "https://t.me/kuechegiessen/1158"
+    "https://t.me/kuechegiessen/1158",
+    "https://t.me/kuechegiessen/1160"
    ],
    "kanaele": [
     {
@@ -126,7 +77,8 @@
    "rrule": null,
    "quellen": [
     "https://t.me/kuechegiessen/1154",
-    "https://t.me/kuechegiessen/1158"
+    "https://t.me/kuechegiessen/1158",
+    "https://t.me/kuechegiessen/1160"
    ],
    "kanaele": [
     {
@@ -211,6 +163,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#735a50f90b8d111bc28d"
+  },
+  {
+   "id": "7f35f4433dd776320e1d",
+   "uid": "7f35f4433dd776320e1d@gi-kalender",
+   "titel": "Info-Spaziergang Reiskirchen Norden (geplante Gewerbegebiete)",
+   "beginn": "2026-12-06T14:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Bahnhof Reiskirchen (an der Holzbrücke)",
+   "beschreibung": "Sonntagsspaziergang der Initiative \"Sanieren statt planieren\" zu den geplanten Gewerbegebieten im Norden von Reiskirchen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/693"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#7f35f4433dd776320e1d"
   },
   {
    "id": "bc1e16bb89f0e81004ef",
@@ -340,6 +317,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261209"
   },
   {
+   "id": "123a06454fbcb3848c48",
+   "uid": "123a06454fbcb3848c48@gi-kalender",
+   "titel": "Lagerfeuerabend \"Weihnachtsedition\"",
+   "beginn": "2026-12-10T19:00:00+01:00",
+   "ende": "2026-12-10T22:00:00+01:00",
+   "ganztaegig": false,
+   "ort": "Kü-Ché, Grünberger Str. 22, 35390 Gießen",
+   "beschreibung": "Gemeinsamer Lagerfeuerabend mit Singen und Musizieren, diesmal mit Weihnachtsliedern im Mix. Mitgebrachte Instrumente und Stimmen sind willkommen, Perfektion ist nicht nötig.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/kuechegiessen/1162"
+   ],
+   "kanaele": [
+    {
+     "id": "kuechegiessen",
+     "name": "Kü-Ché",
+     "kategorie": "Soziales"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#123a06454fbcb3848c48"
+  },
+  {
    "id": "aae72621532927a90aa0-20261211",
    "uid": "aae72621532927a90aa0@gi-kalender",
    "titel": "Frauencafé für geflüchtete Frauen",
@@ -464,6 +466,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270101"
+  },
+  {
+   "id": "02fab7679ccadf9360f1",
+   "uid": "02fab7679ccadf9360f1@gi-kalender",
+   "titel": "Info-Spaziergang Reiskirchen Süden (Nonn, B49-Trasse)",
+   "beginn": "2027-01-03T14:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Bahnhof Reiskirchen (an der Holzbrücke)",
+   "beschreibung": "Sonntagsspaziergang der Initiative \"Sanieren statt planieren\" in Reiskirchens Süden um den Nonn zur B49-Trasse.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/693"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#02fab7679ccadf9360f1"
   },
   {
    "id": "aae72621532927a90aa0-20270108",

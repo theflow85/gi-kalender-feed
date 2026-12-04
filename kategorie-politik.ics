@@ -202,6 +202,19 @@ LOCATION:Kino Traumstern\, Gießener Straße 15\, 35423 Lich
 URL:https://t.me/linkeslebengi/692
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Info-Spaziergang Reiskirchen Norden (geplante Gewerbegebiete)
+DTSTART;TZID=Europe/Berlin:20261206T140000
+DTSTAMP:20261204T144907Z
+UID:7f35f4433dd776320e1d@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Sonntagsspaziergang der Initiative "Sanieren statt planieren" 
+ zu den geplanten Gewerbegebieten im Norden von Reiskirchen.\n\nQuelle: htt
+ ps://t.me/linkeslebengi/693\nSharepic im Originalpost: https://t.me/linkes
+ lebengi/693
+LOCATION:Bahnhof Reiskirchen (an der Holzbrücke)
+URL:https://t.me/linkeslebengi/693
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Freiheit heißt der letzte König (Revolutionäre Texte und Lieder
  )
 DTSTART;TZID=Europe/Berlin:20261206T180000
@@ -239,5 +252,18 @@ DESCRIPTION:Gemeinsame Anreise nach Magdeburg am 08.12. Tickets gibt es in
   oder 30 €.\n\nQuelle: https://t.me/widersetzengiessen/246
 LOCATION:Magdeburg
 URL:https://t.me/widersetzengiessen/246
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
+DTSTART;TZID=Europe/Berlin:20270103T140000
+DTSTAMP:20261204T144907Z
+UID:02fab7679ccadf9360f1@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Sonntagsspaziergang der Initiative "Sanieren statt planieren" 
+ in Reiskirchens Süden um den Nonn zur B49-Trasse.\n\nQuelle: https://t.me
+ /linkeslebengi/693\nSharepic im Originalpost: https://t.me/linkeslebengi/6
+ 93
+LOCATION:Bahnhof Reiskirchen (an der Holzbrücke)
+URL:https://t.me/linkeslebengi/693
 END:VEVENT
 END:VCALENDAR

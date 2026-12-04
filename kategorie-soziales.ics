@@ -120,11 +120,12 @@ DTEND;TZID=Europe/Berlin:20261204T190000
 DTSTAMP:20261203T145854Z
 UID:5a523358477d7e0f3503@gi-kalender
 CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Bachata Workshop im Rahmen des Salsa/Bachata-Abends in der Kü
- -Ché. Eintritt auf Spendenbasis.\n\nQuellen:\nhttps://t.me/kuechegiessen/
- 1154\nhttps://t.me/kuechegiessen/1158\nSharepic im Originalpost: https://t
- .me/kuechegiessen/1154\nSharepic im Originalpost: https://t.me/kuechegiess
- en/1158
+DESCRIPTION:Bachata Workshop mit DJ Hawa im Rahmen des Salsa/Bachata-Abend
+ s im Kü-Ché. Eintritt auf Spendenbasis.\n\nQuellen:\nhttps://t.me/kueche
+ giessen/1154\nhttps://t.me/kuechegiessen/1158\nhttps://t.me/kuechegiessen/
+ 1160\nSharepic im Originalpost: https://t.me/kuechegiessen/1154\nSharepic 
+ im Originalpost: https://t.me/kuechegiessen/1158\nSharepic im Originalpost
+ : https://t.me/kuechegiessen/1160
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Giessen
 URL:https://t.me/kuechegiessen/1154
 END:VEVENT
@@ -137,9 +138,10 @@ UID:1cca2c5b255a0e636613@gi-kalender
 CATEGORIES:Kü-Ché,Soziales
 DESCRIPTION:Salsa/Bachata-Party im offenen Wohnzimmer Kü-Ché\, mit DJ Ha
  wa. Eintritt auf Spendenbasis. Die letzte Salsaparty des Jahres.\n\nQuelle
- n:\nhttps://t.me/kuechegiessen/1154\nhttps://t.me/kuechegiessen/1158\nShar
- epic im Originalpost: https://t.me/kuechegiessen/1154\nSharepic im Origina
- lpost: https://t.me/kuechegiessen/1158
+ n:\nhttps://t.me/kuechegiessen/1154\nhttps://t.me/kuechegiessen/1158\nhttp
+ s://t.me/kuechegiessen/1160\nSharepic im Originalpost: https://t.me/kueche
+ giessen/1154\nSharepic im Originalpost: https://t.me/kuechegiessen/1158\nS
+ harepic im Originalpost: https://t.me/kuechegiessen/1160
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Giessen
 URL:https://t.me/kuechegiessen/1154
 END:VEVENT
@@ -158,5 +160,19 @@ DESCRIPTION:Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:
  chegiessen/1157
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1143
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lagerfeuerabend "Weihnachtsedition"
+DTSTART;TZID=Europe/Berlin:20261210T190000
+DTEND;TZID=Europe/Berlin:20261210T220000
+DTSTAMP:20261204T144907Z
+UID:123a06454fbcb3848c48@gi-kalender
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:Gemeinsamer Lagerfeuerabend mit Singen und Musizieren\, diesma
+ l mit Weihnachtsliedern im Mix. Mitgebrachte Instrumente und Stimmen sind 
+ willkommen\, Perfektion ist nicht nötig.\n\nQuelle: https://t.me/kuechegi
+ essen/1162\nSharepic im Originalpost: https://t.me/kuechegiessen/1162
+LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/kuechegiessen/1162
 END:VEVENT
 END:VCALENDAR
