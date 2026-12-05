@@ -26,19 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Treffen im Jhrings
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-DTSTAMP:20261203T145854Z
-UID:31be162aed5566325c39@gi-kalender
-CATEGORIES:CCC Gießen,Kultur
-DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
- aetigt.\n\nDie Gruppe ist heute im Jhrings\, Interessierte können spontan
-  dazukommen.\n\nQuelle: https://t.me/ccc_giessen/62
-LOCATION:Jhrings
-URL:https://t.me/ccc_giessen/62
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Veganes Angebot mit Marmorkuchen\, Cookies und Eintopf
 DTSTART;TZID=Europe/Berlin:20261127T100000
 DTEND;TZID=Europe/Berlin:20261127T190000
@@ -50,6 +37,20 @@ DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
  Tofu-Eintopf und Kaffee-Spezialitäten. Vorbeikommen bis 19 Uhr möglich.
  \n\nQuelle: https://t.me/kuechegiessen/1153
 URL:https://t.me/kuechegiessen/1153
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Popup-Stand der Kü-Ché im Makerspace
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261205T153542Z
+UID:c88743f6e1f66ef9c335@gi-kalender
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nDie Kü-Ché ist mit einem Popup-Stand zu Gast und verkauft Kuc
+ hen\, solange der Vorrat reicht.\n\nQuelle: https://t.me/kuechegiessen/116
+ 3\nSharepic im Originalpost: https://t.me/kuechegiessen/1163
+LOCATION:Makerspace Gießen\, Walltorstraße
+URL:https://t.me/kuechegiessen/1163
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zentraler Protesttag Gen Z regelt

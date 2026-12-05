@@ -443,6 +443,20 @@ LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1162
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Anarchistische Vernetzung (OAV) Gießen
+DTSTART;TZID=Europe/Berlin:20261216T173000
+DTSTAMP:20261205T153542Z
+UID:131b899491526349b59a@gi-kalender
+RRULE:FREQ=MONTHLY;BYDAY=1WE,3WE,5WE
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Offenes Treffen zum Austauschen und Diskutieren über Aktionen
+ \, politische Themen und Alltag\, ohne feste Agenda.\n\nQuelle: https://t.
+ me/linkeslebengi/695\nSharepic im Originalpost: https://t.me/linkeslebengi
+ /695
+LOCATION:Anschlussverwendung
+URL:https://t.me/linkeslebengi/695
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
 DTSTART;TZID=Europe/Berlin:20270103T140000
 DTSTAMP:20261204T144907Z

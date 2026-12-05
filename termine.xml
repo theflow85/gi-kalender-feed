@@ -5,11 +5,28 @@
  <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
  <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
- <updated>2026-12-04T14:49:07Z</updated>
+ <updated>2026-12-05T15:35:42Z</updated>
  <author>
   <name>gi-kalender</name>
  </author>
  <generator>gi-kalender</generator>
+ <entry>
+  <title>Mi 16.12., 17:30 Uhr: Offene Anarchistische Vernetzung (OAV) Gießen</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a</id>
+  <published>2026-12-05T09:04:43Z</published>
+  <updated>2026-12-05T15:35:42Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261216" />
+  <link rel="related" href="https://t.me/linkeslebengi/695" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Mi 16.12., 17:30 Uhr
+Wiederkehrender Termin
+Ort: Anschlussverwendung
+Kanal: Linkes Leben Gießen
+
+Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.
+
+Original-Post: https://t.me/linkeslebengi/695</content>
+ </entry>
  <entry>
   <title>Do 10.12., 19:00 Uhr: Lagerfeuerabend "Weihnachtsedition"</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#123a06454fbcb3848c48</id>
@@ -123,14 +140,14 @@ Theaterabend mit revolutionären Texten und Liedern im Kleinen Haus des Stadtthe
 Original-Post: https://t.me/linkeslebengi/686</content>
  </entry>
  <entry>
-  <title>Fr 4.12., 15:00 Uhr: Frauencafé für geflüchtete Frauen</title>
+  <title>Fr 11.12., 15:00 Uhr: Frauencafé für geflüchtete Frauen</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0</id>
   <published>2026-12-03T14:58:54Z</published>
   <updated>2026-12-03T14:58:54Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261204" />
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261211" />
   <link rel="related" href="https://t.me/linkeslebengi/680" />
   <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Fr 4.12., 15:00 Uhr
+  <content type="text">Fr 11.12., 15:00 Uhr
 Wiederkehrender Termin
 Ort: Zentrum von Gießen
 Kanal: Linkes Leben Gießen
@@ -156,24 +173,6 @@ Offenes Vorbereitungstreffen für den nächsten Aktionstag der Gen Z regelt Bewe
 Original-Post: https://t.me/linkeslebengi/684</content>
  </entry>
  <entry>
-  <title>Fr 4.12., 18:00 Uhr: Bachata Workshop mit DJ Hawa</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#5a523358477d7e0f3503</id>
-  <published>2026-12-03T14:58:54Z</published>
-  <updated>2026-12-03T14:58:54Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#5a523358477d7e0f3503" />
-  <link rel="related" href="https://t.me/kuechegiessen/1154" />
-  <link rel="related" href="https://t.me/kuechegiessen/1158" />
-  <link rel="related" href="https://t.me/kuechegiessen/1160" />
-  <category term="kuechegiessen" label="Kü-Ché" />
-  <content type="text">Fr 4.12., 18:00 Uhr
-Ort: Kü-Ché, Grünberger Str. 22, 35390 Giessen
-Kanal: Kü-Ché
-
-Bachata Workshop mit DJ Hawa im Rahmen des Salsa/Bachata-Abends im Kü-Ché. Eintritt auf Spendenbasis.
-
-Original-Post: https://t.me/kuechegiessen/1154 https://t.me/kuechegiessen/1158 https://t.me/kuechegiessen/1160</content>
- </entry>
- <entry>
   <title>Mi 9.12., 16:00 Uhr: Lesekreis: Faschismus in Geschichte und Gegenwart</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab</id>
   <published>2026-12-03T14:58:54Z</published>
@@ -190,24 +189,6 @@ Kanal: Linkes Leben Gießen
 Lesekreis des Referats für Politische Bildung zu faschistischen Bewegungen und autoritären Regierungen, im Wintersemester jeden zweiten und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschismus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehrenschild.
 
 Original-Post: https://t.me/linkeslebengi/677 https://t.me/linkeslebengi/676</content>
- </entry>
- <entry>
-  <title>Fr 4.12., 19:00 Uhr: Salsa/Bachata-Party mit DJ Hawa</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#1cca2c5b255a0e636613</id>
-  <published>2026-12-03T14:58:54Z</published>
-  <updated>2026-12-03T14:58:54Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#1cca2c5b255a0e636613" />
-  <link rel="related" href="https://t.me/kuechegiessen/1154" />
-  <link rel="related" href="https://t.me/kuechegiessen/1158" />
-  <link rel="related" href="https://t.me/kuechegiessen/1160" />
-  <category term="kuechegiessen" label="Kü-Ché" />
-  <content type="text">Fr 4.12., 19:00 Uhr
-Ort: Kü-Ché, Grünberger Str. 22, 35390 Giessen
-Kanal: Kü-Ché
-
-Salsa/Bachata-Party im offenen Wohnzimmer Kü-Ché, mit DJ Hawa. Eintritt auf Spendenbasis. Die letzte Salsaparty des Jahres.
-
-Original-Post: https://t.me/kuechegiessen/1154 https://t.me/kuechegiessen/1158 https://t.me/kuechegiessen/1160</content>
  </entry>
  <entry>
   <title>Di 8.12., 19:00 Uhr: Forró Tanzparty</title>

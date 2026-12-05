@@ -1,94 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-04",
-  "bis": "2027-02-02"
+  "von": "2026-12-05",
+  "bis": "2027-02-03"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "aae72621532927a90aa0-20261204",
-   "uid": "aae72621532927a90aa0@gi-kalender",
-   "titel": "Frauencafé für geflüchtete Frauen",
-   "beginn": "2026-12-04T15:00:00+01:00",
-   "ende": "2026-12-04T17:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Zentrum von Gießen",
-   "beschreibung": "Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": true,
-   "rrule": "FREQ=WEEKLY;BYDAY=FR",
-   "quellen": [
-    "https://t.me/linkeslebengi/680"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261204"
-  },
-  {
-   "id": "5a523358477d7e0f3503",
-   "uid": "5a523358477d7e0f3503@gi-kalender",
-   "titel": "Bachata Workshop mit DJ Hawa",
-   "beginn": "2026-12-04T18:00:00+01:00",
-   "ende": "2026-12-04T19:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Kü-Ché, Grünberger Str. 22, 35390 Giessen",
-   "beschreibung": "Bachata Workshop mit DJ Hawa im Rahmen des Salsa/Bachata-Abends im Kü-Ché. Eintritt auf Spendenbasis.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/kuechegiessen/1154",
-    "https://t.me/kuechegiessen/1158",
-    "https://t.me/kuechegiessen/1160"
-   ],
-   "kanaele": [
-    {
-     "id": "kuechegiessen",
-     "name": "Kü-Ché",
-     "kategorie": "Soziales"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#5a523358477d7e0f3503"
-  },
-  {
-   "id": "1cca2c5b255a0e636613",
-   "uid": "1cca2c5b255a0e636613@gi-kalender",
-   "titel": "Salsa/Bachata-Party mit DJ Hawa",
-   "beginn": "2026-12-04T19:00:00+01:00",
-   "ende": "2026-12-04T22:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Kü-Ché, Grünberger Str. 22, 35390 Giessen",
-   "beschreibung": "Salsa/Bachata-Party im offenen Wohnzimmer Kü-Ché, mit DJ Hawa. Eintritt auf Spendenbasis. Die letzte Salsaparty des Jahres.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/kuechegiessen/1154",
-    "https://t.me/kuechegiessen/1158",
-    "https://t.me/kuechegiessen/1160"
-   ],
-   "kanaele": [
-    {
-     "id": "kuechegiessen",
-     "name": "Kü-Ché",
-     "kategorie": "Soziales"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#1cca2c5b255a0e636613"
-  },
   {
    "id": "b38d21225834c23a4682",
    "uid": "b38d21225834c23a4682@gi-kalender",
@@ -367,6 +288,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261211"
   },
   {
+   "id": "131b899491526349b59a-20261216",
+   "uid": "131b899491526349b59a@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
+   "beginn": "2026-12-16T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung",
+   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/695"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261216"
+  },
+  {
    "id": "aae72621532927a90aa0-20261218",
    "uid": "aae72621532927a90aa0@gi-kalender",
    "titel": "Frauencafé für geflüchtete Frauen",
@@ -443,6 +389,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261225"
   },
   {
+   "id": "131b899491526349b59a-20261230",
+   "uid": "131b899491526349b59a@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
+   "beginn": "2026-12-30T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung",
+   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/695"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261230"
+  },
+  {
    "id": "aae72621532927a90aa0-20270101",
    "uid": "aae72621532927a90aa0@gi-kalender",
    "titel": "Frauencafé für geflüchtete Frauen",
@@ -491,6 +462,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#02fab7679ccadf9360f1"
+  },
+  {
+   "id": "131b899491526349b59a-20270106",
+   "uid": "131b899491526349b59a@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
+   "beginn": "2027-01-06T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung",
+   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/695"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270106"
   },
   {
    "id": "aae72621532927a90aa0-20270108",
@@ -569,6 +565,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270115"
   },
   {
+   "id": "131b899491526349b59a-20270120",
+   "uid": "131b899491526349b59a@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
+   "beginn": "2027-01-20T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung",
+   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/695"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270120"
+  },
+  {
    "id": "aae72621532927a90aa0-20270122",
    "uid": "aae72621532927a90aa0@gi-kalender",
    "titel": "Frauencafé für geflüchtete Frauen",
@@ -643,6 +664,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270129"
+  },
+  {
+   "id": "131b899491526349b59a-20270203",
+   "uid": "131b899491526349b59a@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
+   "beginn": "2027-02-03T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung",
+   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/695"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270203"
   }
  ]
 }
