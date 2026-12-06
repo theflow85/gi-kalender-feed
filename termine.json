@@ -1,90 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-05",
-  "bis": "2027-02-03"
+  "von": "2026-12-06",
+  "bis": "2027-02-04"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "b38d21225834c23a4682",
-   "uid": "b38d21225834c23a4682@gi-kalender",
-   "titel": "Wintermarkt Rumpelromantik",
-   "beginn": "2026-12-05T14:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Kinoraumstern, Gießener Straße 16, 35423 Lich",
-   "beschreibung": "Wintermarkt von Rumpelromantik, unterstützt von der Pizzeria Anarchia mit veganer Pizza.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/692"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#b38d21225834c23a4682"
-  },
-  {
-   "id": "9730167baf36c8be9df8",
-   "uid": "9730167baf36c8be9df8@gi-kalender",
-   "titel": "Filmvorführung „Sternbrücke Forever“",
-   "beginn": "2026-12-05T16:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Kino Traumstern, Gießener Straße 15, 35423 Lich",
-   "beschreibung": "Filmvorführung im Rahmen von Rumpelromantik meets Kino Traumstern.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/692"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#9730167baf36c8be9df8"
-  },
-  {
-   "id": "735a50f90b8d111bc28d",
-   "uid": "735a50f90b8d111bc28d@gi-kalender",
-   "titel": "DJs im Kinosaal",
-   "beginn": "2026-12-05T18:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Kino Traumstern, Gießener Straße 15, 35423 Lich",
-   "beschreibung": "DJs im Kinosaal, Busshuttle nach Gießen um 02:00 Uhr ab Lich.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/692"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#735a50f90b8d111bc28d"
-  },
   {
    "id": "7f35f4433dd776320e1d",
    "uid": "7f35f4433dd776320e1d@gi-kalender",
