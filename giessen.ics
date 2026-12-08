@@ -429,6 +429,20 @@ LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1143
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Antifaschistischer Lesekreis
+DTSTART;TZID=Europe/Berlin:20261209T160000
+DTEND;TZID=Europe/Berlin:20261209T180000
+DTSTAMP:20261208T062740Z
+UID:8d3a091da0563f4daadb@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Antifaschistischer Lesekreis des Queer-feministischen Frauenre
+ ferats.\n\nQuelle: https://t.me/linkeslebengi/698\nSharepic im Originalpos
+ t: https://t.me/linkeslebengi/698
+LOCATION:Goethestraße 55 (hinter Uni Hauptgebäude)\, Queer-feministische
+ s Frauenreferat
+URL:https://t.me/linkeslebengi/698
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lagerfeuerabend "Weihnachtsedition"
 DTSTART;TZID=Europe/Berlin:20261210T190000
 DTEND;TZID=Europe/Berlin:20261210T220000

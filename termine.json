@@ -1,90 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-06",
+ "stand": "2026-12-08",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-06",
-  "bis": "2027-02-04"
+  "von": "2026-12-08",
+  "bis": "2027-02-06"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "7f35f4433dd776320e1d",
-   "uid": "7f35f4433dd776320e1d@gi-kalender",
-   "titel": "Info-Spaziergang Reiskirchen Norden (geplante Gewerbegebiete)",
-   "beginn": "2026-12-06T14:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Bahnhof Reiskirchen (an der Holzbrücke)",
-   "beschreibung": "Sonntagsspaziergang der Initiative \"Sanieren statt planieren\" zu den geplanten Gewerbegebieten im Norden von Reiskirchen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/693"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#7f35f4433dd776320e1d"
-  },
-  {
-   "id": "bc1e16bb89f0e81004ef",
-   "uid": "bc1e16bb89f0e81004ef@gi-kalender",
-   "titel": "Freiheit heißt der letzte König (Revolutionäre Texte und Lieder)",
-   "beginn": "2026-12-06T18:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Kleines Haus, Stadttheater Gießen",
-   "beschreibung": "Theaterabend mit revolutionären Texten und Liedern im Kleinen Haus des Stadttheaters Gießen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/686"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#bc1e16bb89f0e81004ef"
-  },
-  {
-   "id": "9e03c7d0e29fe73ae868",
-   "uid": "9e03c7d0e29fe73ae868@gi-kalender",
-   "titel": "Vorbereitungstreffen Gen Z regelt",
-   "beginn": "2026-12-07T17:30:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Anschlussverwendung, Grünberger Str. 22, Gießen",
-   "beschreibung": "Offenes Vorbereitungstreffen für den nächsten Aktionstag der Gen Z regelt Bewegung. Es geht um Unterstützung der Proteste und lokale Arbeit. Alle Interessierten sind eingeladen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/684"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#9e03c7d0e29fe73ae868"
-  },
   {
    "id": "4c59d2aa60071a37ea2f",
    "uid": "4c59d2aa60071a37ea2f@gi-kalender",
@@ -161,6 +86,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261209"
+  },
+  {
+   "id": "8d3a091da0563f4daadb",
+   "uid": "8d3a091da0563f4daadb@gi-kalender",
+   "titel": "Antifaschistischer Lesekreis",
+   "beginn": "2026-12-09T16:00:00+01:00",
+   "ende": "2026-12-09T18:00:00+01:00",
+   "ganztaegig": false,
+   "ort": "Goethestraße 55 (hinter Uni Hauptgebäude), Queer-feministisches Frauenreferat",
+   "beschreibung": "Antifaschistischer Lesekreis des Queer-feministischen Frauenreferats.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/698"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#8d3a091da0563f4daadb"
   },
   {
    "id": "123a06454fbcb3848c48",
@@ -614,6 +564,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270203"
+  },
+  {
+   "id": "aae72621532927a90aa0-20270205",
+   "uid": "aae72621532927a90aa0@gi-kalender",
+   "titel": "Frauencafé für geflüchtete Frauen",
+   "beginn": "2027-02-05T15:00:00+01:00",
+   "ende": "2027-02-05T17:00:00+01:00",
+   "ganztaegig": false,
+   "ort": "Zentrum von Gießen",
+   "beschreibung": "Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=WEEKLY;BYDAY=FR",
+   "quellen": [
+    "https://t.me/linkeslebengi/680"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270205"
   }
  ]
 }
