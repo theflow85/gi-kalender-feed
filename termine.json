@@ -188,6 +188,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261216"
   },
   {
+   "id": "359e35ea77d7534f600f",
+   "uid": "359e35ea77d7534f600f@gi-kalender",
+   "titel": "Queere Kämpfe & Gewerkschaft – FLINTA*-Only-Filmabend",
+   "beginn": "2026-12-16T18:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung, Grünberger Str. 22, 35390 Gießen",
+   "beschreibung": "Kostenloser FLINTA*-Only-Filmabend mit anschließendem Austausch über queere und gewerkschaftliche Kämpfe, veranstaltet von Junge GEW Gießen, GEW Studis Hessen, CSD Gießen und DGB-Jugend Mittelhessen. Eintritt frei.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/700"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#359e35ea77d7534f600f"
+  },
+  {
    "id": "aae72621532927a90aa0-20261218",
    "uid": "aae72621532927a90aa0@gi-kalender",
    "titel": "Frauencafé für geflüchtete Frauen",

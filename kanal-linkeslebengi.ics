@@ -269,6 +269,20 @@ LOCATION:Anschlussverwendung
 URL:https://t.me/linkeslebengi/695
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Queere Kämpfe & Gewerkschaft – FLINTA*-Only-Filmabend
+DTSTART;TZID=Europe/Berlin:20261216T180000
+DTSTAMP:20261208T193030Z
+UID:359e35ea77d7534f600f@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Kostenloser FLINTA*-Only-Filmabend mit anschließendem Austaus
+ ch über queere und gewerkschaftliche Kämpfe\, veranstaltet von Junge GEW
+  Gießen\, GEW Studis Hessen\, CSD Gießen und DGB-Jugend Mittelhessen. Ei
+ ntritt frei.\n\nQuelle: https://t.me/linkeslebengi/700\nSharepic im Origin
+ alpost: https://t.me/linkeslebengi/700
+LOCATION:Anschlussverwendung\, Grünberger Str. 22\, 35390 Gießen
+URL:https://t.me/linkeslebengi/700
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
 DTSTART;TZID=Europe/Berlin:20270103T140000
 DTSTAMP:20261204T144907Z
