@@ -62,6 +62,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#8d3a091da0563f4daadb"
   },
   {
+   "id": "569836182778fdc28ff5",
+   "uid": "569836182778fdc28ff5@gi-kalender",
+   "titel": "Chaostreff Gießen",
+   "beginn": "2026-12-09T19:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Jhrings, Ludwigstraße 10, 35390 Gießen",
+   "beschreibung": "Offenes Treffen des Chaostreffs Gießen mit Themen zu Technik und IT-Sicherheit: Neuigkeiten vom MudByte e.V., RSA 2048, Cyberangriff auf IONOS. Raum für eigene Themen und Fragen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/ccc_giessen/68"
+   ],
+   "kanaele": [
+    {
+     "id": "ccc_giessen",
+     "name": "CCC Gießen",
+     "kategorie": "Kultur"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#569836182778fdc28ff5"
+  },
+  {
    "id": "123a06454fbcb3848c48",
    "uid": "123a06454fbcb3848c48@gi-kalender",
    "titel": "Lagerfeuerabend \"Weihnachtsedition\"",

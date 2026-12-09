@@ -443,6 +443,19 @@ LOCATION:Goethestraße 55 (hinter Uni Hauptgebäude)\, Queer-feministische
 URL:https://t.me/linkeslebengi/698
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Chaostreff Gießen
+DTSTART;TZID=Europe/Berlin:20261209T190000
+DTSTAMP:20261209T205408Z
+UID:569836182778fdc28ff5@gi-kalender
+CATEGORIES:CCC Gießen,Kultur
+DESCRIPTION:Offenes Treffen des Chaostreffs Gießen mit Themen zu Technik 
+ und IT-Sicherheit: Neuigkeiten vom MudByte e.V.\, RSA 2048\, Cyberangriff 
+ auf IONOS. Raum für eigene Themen und Fragen.\n\nQuelle: https://t.me/ccc
+ _giessen/68\nSharepic im Originalpost: https://t.me/ccc_giessen/68
+LOCATION:Jhrings\, Ludwigstraße 10\, 35390 Gießen
+URL:https://t.me/ccc_giessen/68
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lagerfeuerabend "Weihnachtsedition"
 DTSTART;TZID=Europe/Berlin:20261210T190000
 DTEND;TZID=Europe/Berlin:20261210T220000
