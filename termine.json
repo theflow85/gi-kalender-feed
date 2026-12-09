@@ -1,66 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-08",
-  "bis": "2027-02-06"
+  "von": "2026-12-09",
+  "bis": "2027-02-07"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "4c59d2aa60071a37ea2f",
-   "uid": "4c59d2aa60071a37ea2f@gi-kalender",
-   "titel": "Gemeinsame Fahrt nach Magdeburg (Protest gegen AfD-Wahl)",
-   "beginn": "2026-12-08",
-   "ende": null,
-   "ganztaegig": true,
-   "ort": "Magdeburg",
-   "beschreibung": "Gemeinsame Anreise nach Magdeburg am 08.12. Tickets gibt es in der Buchhandlung Roter Stern, solidarisches Preissystem: 10 €, 20 € oder 30 €.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/widersetzengiessen/246"
-   ],
-   "kanaele": [
-    {
-     "id": "widersetzengiessen",
-     "name": "Widersetzen Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#4c59d2aa60071a37ea2f"
-  },
-  {
-   "id": "1da52ac4a2523bb14d85",
-   "uid": "1da52ac4a2523bb14d85@gi-kalender",
-   "titel": "Forró Tanzparty",
-   "beginn": "2026-12-08T19:00:00+01:00",
-   "ende": "2026-12-08T22:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Kü-Ché, Grünberger Str. 22, 35390 Gießen",
-   "beschreibung": "Forró-Einstiegsworkshop mit Iwan aus Karlsruhe (19:00 bis 20:00, Thema: Spiel im Tanz, kein Vorwissen nötig), danach Live-Set von DJ Iwan und freies Tanzen. Spendenbasiert.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/kuechegiessen/1143",
-    "https://t.me/kuechegiessen/1157"
-   ],
-   "kanaele": [
-    {
-     "id": "kuechegiessen",
-     "name": "Kü-Ché",
-     "kategorie": "Soziales"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#1da52ac4a2523bb14d85"
-  },
   {
    "id": "4c8adfcc8282ab69dbab-20261209",
    "uid": "4c8adfcc8282ab69dbab@gi-kalender",
