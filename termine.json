@@ -1,91 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-09",
-  "bis": "2027-02-07"
+  "von": "2026-12-10",
+  "bis": "2027-02-08"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "4c8adfcc8282ab69dbab-20261209",
-   "uid": "4c8adfcc8282ab69dbab@gi-kalender",
-   "titel": "Lesekreis: Faschismus in Geschichte und Gegenwart",
-   "beginn": "2026-12-09T16:00:00+01:00",
-   "ende": "2026-12-09T18:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "QFFR (queer feministisches Frauen-Referat), Goethestraße 55, hinter dem Unihauptgebäude",
-   "beschreibung": "Lesekreis des Referats für Politische Bildung zu faschistischen Bewegungen und autoritären Regierungen, im Wintersemester jeden zweiten und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschismus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehrenschild.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": true,
-   "rrule": "FREQ=MONTHLY;BYDAY=2WE,4WE",
-   "quellen": [
-    "https://t.me/linkeslebengi/677",
-    "https://t.me/linkeslebengi/676"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261209"
-  },
-  {
-   "id": "8d3a091da0563f4daadb",
-   "uid": "8d3a091da0563f4daadb@gi-kalender",
-   "titel": "Antifaschistischer Lesekreis",
-   "beginn": "2026-12-09T16:00:00+01:00",
-   "ende": "2026-12-09T18:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Goethestraße 55 (hinter Uni Hauptgebäude), Queer-feministisches Frauenreferat",
-   "beschreibung": "Antifaschistischer Lesekreis des Queer-feministischen Frauenreferats.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/698"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#8d3a091da0563f4daadb"
-  },
-  {
-   "id": "569836182778fdc28ff5",
-   "uid": "569836182778fdc28ff5@gi-kalender",
-   "titel": "Chaostreff Gießen",
-   "beginn": "2026-12-09T19:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Jhrings, Ludwigstraße 10, 35390 Gießen",
-   "beschreibung": "Offenes Treffen des Chaostreffs Gießen mit Themen zu Technik und IT-Sicherheit: Neuigkeiten vom MudByte e.V., RSA 2048, Cyberangriff auf IONOS. Raum für eigene Themen und Fragen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/ccc_giessen/68"
-   ],
-   "kanaele": [
-    {
-     "id": "ccc_giessen",
-     "name": "CCC Gießen",
-     "kategorie": "Kultur"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#569836182778fdc28ff5"
-  },
   {
    "id": "123a06454fbcb3848c48",
    "uid": "123a06454fbcb3848c48@gi-kalender",
@@ -100,7 +24,8 @@
    "wiederkehrend": false,
    "rrule": null,
    "quellen": [
-    "https://t.me/kuechegiessen/1162"
+    "https://t.me/kuechegiessen/1162",
+    "https://t.me/kuechegiessen/1164"
    ],
    "kanaele": [
     {
@@ -135,6 +60,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261211"
+  },
+  {
+   "id": "487ac0e2e72199c2530a",
+   "uid": "487ac0e2e72199c2530a@gi-kalender",
+   "titel": "Podiumsgespräch: Ehrenamtliches Engagement von Migrant:innen in Gießen",
+   "beginn": "2026-12-11T17:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Hermann-Levi-Saal im Rathaus, Berliner Platz, Gießen",
+   "beschreibung": "Podiumsgespräch des Ausländerbeirats Gießen zum ehrenamtlichen Engagement von Migrant:innen. Im Anschluss Getränkeempfang sowie Musik.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/702"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#487ac0e2e72199c2530a"
   },
   {
    "id": "131b899491526349b59a-20261216",

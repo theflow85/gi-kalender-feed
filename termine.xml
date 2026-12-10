@@ -5,26 +5,26 @@
  <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
  <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
- <updated>2026-12-09T20:54:08Z</updated>
+ <updated>2026-12-10T22:37:54Z</updated>
  <author>
   <name>gi-kalender</name>
  </author>
  <generator>gi-kalender</generator>
  <entry>
-  <title>Mi 9.12., 19:00 Uhr: Chaostreff Gießen</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#569836182778fdc28ff5</id>
-  <published>2026-12-09T13:13:00Z</published>
-  <updated>2026-12-09T20:54:08Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#569836182778fdc28ff5" />
-  <link rel="related" href="https://t.me/ccc_giessen/68" />
-  <category term="ccc_giessen" label="CCC Gießen" />
-  <content type="text">Mi 9.12., 19:00 Uhr
-Ort: Jhrings, Ludwigstraße 10, 35390 Gießen
-Kanal: CCC Gießen
+  <title>Fr 11.12., 17:00 Uhr: Podiumsgespräch: Ehrenamtliches Engagement von Migrant:innen in Gießen</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#487ac0e2e72199c2530a</id>
+  <published>2026-12-10T09:33:56Z</published>
+  <updated>2026-12-10T22:37:54Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#487ac0e2e72199c2530a" />
+  <link rel="related" href="https://t.me/linkeslebengi/702" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Fr 11.12., 17:00 Uhr
+Ort: Hermann-Levi-Saal im Rathaus, Berliner Platz, Gießen
+Kanal: Linkes Leben Gießen
 
-Offenes Treffen des Chaostreffs Gießen mit Themen zu Technik und IT-Sicherheit: Neuigkeiten vom MudByte e.V., RSA 2048, Cyberangriff auf IONOS. Raum für eigene Themen und Fragen.
+Podiumsgespräch des Ausländerbeirats Gießen zum ehrenamtlichen Engagement von Migrant:innen. Im Anschluss Getränkeempfang sowie Musik.
 
-Original-Post: https://t.me/ccc_giessen/68</content>
+Original-Post: https://t.me/linkeslebengi/702</content>
  </entry>
  <entry>
   <title>Mi 16.12., 18:00 Uhr: Queere Kämpfe &amp; Gewerkschaft – FLINTA*-Only-Filmabend</title>
@@ -41,22 +41,6 @@ Kanal: Linkes Leben Gießen
 Kostenloser FLINTA*-Only-Filmabend mit anschließendem Austausch über queere und gewerkschaftliche Kämpfe, veranstaltet von Junge GEW Gießen, GEW Studis Hessen, CSD Gießen und DGB-Jugend Mittelhessen. Eintritt frei.
 
 Original-Post: https://t.me/linkeslebengi/700</content>
- </entry>
- <entry>
-  <title>Mi 9.12., 16:00 Uhr: Antifaschistischer Lesekreis</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#8d3a091da0563f4daadb</id>
-  <published>2026-12-07T11:00:49Z</published>
-  <updated>2026-12-08T06:27:40Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#8d3a091da0563f4daadb" />
-  <link rel="related" href="https://t.me/linkeslebengi/698" />
-  <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Mi 9.12., 16:00 Uhr
-Ort: Goethestraße 55 (hinter Uni Hauptgebäude), Queer-feministisches Frauenreferat
-Kanal: Linkes Leben Gießen
-
-Antifaschistischer Lesekreis des Queer-feministischen Frauenreferats.
-
-Original-Post: https://t.me/linkeslebengi/698</content>
  </entry>
  <entry>
   <title>Mi 16.12., 17:30 Uhr: Offene Anarchistische Vernetzung (OAV) Gießen</title>
@@ -82,6 +66,7 @@ Original-Post: https://t.me/linkeslebengi/695</content>
   <updated>2026-12-04T14:49:07Z</updated>
   <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#123a06454fbcb3848c48" />
   <link rel="related" href="https://t.me/kuechegiessen/1162" />
+  <link rel="related" href="https://t.me/kuechegiessen/1164" />
   <category term="kuechegiessen" label="Kü-Ché" />
   <content type="text">Do 10.12., 19:00 Uhr
 Ort: Kü-Ché, Grünberger Str. 22, 35390 Gießen
@@ -89,7 +74,7 @@ Kanal: Kü-Ché
 
 Gemeinsamer Lagerfeuerabend mit Singen und Musizieren, diesmal mit Weihnachtsliedern im Mix. Mitgebrachte Instrumente und Stimmen sind willkommen, Perfektion ist nicht nötig.
 
-Original-Post: https://t.me/kuechegiessen/1162</content>
+Original-Post: https://t.me/kuechegiessen/1162 https://t.me/kuechegiessen/1164</content>
  </entry>
  <entry>
   <title>So 3.1., 14:00 Uhr: Info-Spaziergang Reiskirchen Süden (Nonn, B49-Trasse)</title>
@@ -125,15 +110,15 @@ Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interess
 Original-Post: https://t.me/linkeslebengi/680</content>
  </entry>
  <entry>
-  <title>Mi 9.12., 16:00 Uhr: Lesekreis: Faschismus in Geschichte und Gegenwart</title>
+  <title>Mi 23.12., 16:00 Uhr: Lesekreis: Faschismus in Geschichte und Gegenwart</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab</id>
   <published>2026-12-03T14:58:54Z</published>
   <updated>2026-12-03T14:58:54Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261209" />
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261223" />
   <link rel="related" href="https://t.me/linkeslebengi/677" />
   <link rel="related" href="https://t.me/linkeslebengi/676" />
   <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Mi 9.12., 16:00 Uhr
+  <content type="text">Mi 23.12., 16:00 Uhr
 Wiederkehrender Termin
 Ort: QFFR (queer feministisches Frauen-Referat), Goethestraße 55, hinter dem Unihauptgebäude
 Kanal: Linkes Leben Gießen

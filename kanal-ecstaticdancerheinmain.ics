@@ -218,9 +218,10 @@ DTSTAMP:20261203T171358Z
 UID:8ef71be897780d24d787@gi-kalender
 CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
 DESCRIPTION:Live Trance Dance mit anschließendem zeremoniellem Cacao. Der
-  Ort innerhalb Frankfurts ist im verlinkten Infotext angegeben.\n\nQuelle:
-  https://t.me/ecstaticdancerheinmain/971\nSharepic im Originalpost: https:
- //t.me/ecstaticdancerheinmain/971
+  Ort innerhalb Frankfurts ist im verlinkten Infotext angegeben.\n\nQuellen
+ :\nhttps://t.me/ecstaticdancerheinmain/971\nhttps://t.me/ecstaticdancerhei
+ nmain/979\nSharepic im Originalpost: https://t.me/ecstaticdancerheinmain/9
+ 71\nSharepic im Originalpost: https://t.me/ecstaticdancerheinmain/979
 LOCATION:Frankfurt
 URL:https://t.me/ecstaticdancerheinmain/971
 END:VEVENT
@@ -269,6 +270,19 @@ DESCRIPTION:Ecstatic Dance mit Intentionsrunde\, freiem Tanz und Klangscha
 LOCATION:Tanzhalle Tanzsportzentrum im Bürgerhaus Lerchenberg\, Hebbelstr
  . 2\, 55127 Mainz
 URL:https://t.me/ecstaticdancerheinmain/972
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Advents Special Darmstadt
+DTSTART;TZID=Europe/Berlin:20261220T160000
+DTSTAMP:20261210T223754Z
+UID:e8914d643f99c4d59493@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance Advents Special mit Live-DJ-Set von missShantiP
+ anthi und Guitar Sound Journey von Omaris. Vorverkauf 12\,- bis 25\,-\, Ab
+ endkasse +2\,-.\n\nQuelle: https://t.me/ecstaticdancerheinmain/980\nSharep
+ ic im Originalpost: https://t.me/ecstaticdancerheinmain/980
+LOCATION:Centralstation Darmstadt\, Im Caree 1\, Darmstadt
+URL:https://t.me/ecstaticdancerheinmain/980
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Weilburg Ecstatic Wave-Dance (Freitanz)

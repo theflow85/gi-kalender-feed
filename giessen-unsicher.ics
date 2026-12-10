@@ -53,6 +53,18 @@ LOCATION:Makerspace Gießen\, Walltorstraße
 URL:https://t.me/kuechegiessen/1163
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Café-Öffnung
+DTSTART;TZID=Europe/Berlin:20261210T150000
+DTEND;TZID=Europe/Berlin:20261210T190000
+DTSTAMP:20261210T223754Z
+UID:72939a4634a758b3dff2@gi-kalender
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
+ _nicht_bestaetigt.\n\nDas Café ist heute von 15 bis 19 Uhr geöffnet.\n\n
+ Quelle: https://t.me/kuechegiessen/1164
+URL:https://t.me/kuechegiessen/1164
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Zentraler Protesttag Gen Z regelt
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
