@@ -65,19 +65,6 @@ DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
 URL:https://t.me/kuechegiessen/1164
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zentraler Protesttag Gen Z regelt
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DTSTAMP:20261203T145854Z
-UID:2d365a954712ed4f5719@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, kein_ort\, eskalation
- _nicht_bestaetigt.\n\nZentraler Protesttag der Gen Z regelt Bewegung (Save
-  the Date).\n\nQuelle: https://t.me/linkeslebengi/684\nSharepic im Origina
- lpost: https://t.me/linkeslebengi/684
-URL:https://t.me/linkeslebengi/684
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Busfahrt von Marburg nach Magdeburg
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216

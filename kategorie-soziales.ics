@@ -176,4 +176,17 @@ DESCRIPTION:Gemeinsamer Lagerfeuerabend mit Singen und Musizieren\, diesma
 LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1162
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Veganes Café in der Kü-Ché
+DTSTART;TZID=Europe/Berlin:20261211T100000
+DTEND;TZID=Europe/Berlin:20261211T190000
+DTSTAMP:20261211T232638Z
+UID:cbb52c8dcebd3ae8c9c9@gi-kalender
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:Veganes Café mit Spekulatius-Schoko-Kirsch-Schnitten auf Spen
+ denbasis.\n\nQuelle: https://t.me/kuechegiessen/1166\nSharepic im Original
+ post: https://t.me/kuechegiessen/1166
+LOCATION:Kü-Ché
+URL:https://t.me/kuechegiessen/1166
+END:VEVENT
 END:VCALENDAR

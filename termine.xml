@@ -5,26 +5,75 @@
  <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
  <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
- <updated>2026-12-10T22:37:54Z</updated>
+ <updated>2026-12-11T23:26:38Z</updated>
  <author>
   <name>gi-kalender</name>
  </author>
  <generator>gi-kalender</generator>
  <entry>
-  <title>Fr 11.12., 17:00 Uhr: Podiumsgespräch: Ehrenamtliches Engagement von Migrant:innen in Gießen</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#487ac0e2e72199c2530a</id>
-  <published>2026-12-10T09:33:56Z</published>
-  <updated>2026-12-10T22:37:54Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#487ac0e2e72199c2530a" />
-  <link rel="related" href="https://t.me/linkeslebengi/702" />
+  <title>So 13.12., 14:45 Uhr: Gemeinsame Anreise von Gießen nach Frankfurt (13.12.)</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#84885c148061ce3df924</id>
+  <published>2026-12-11T23:09:26Z</published>
+  <updated>2026-12-11T23:26:38Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#84885c148061ce3df924" />
+  <link rel="related" href="https://t.me/linkeslebengi/707" />
   <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Fr 11.12., 17:00 Uhr
-Ort: Hermann-Levi-Saal im Rathaus, Berliner Platz, Gießen
+  <content type="text">So 13.12., 14:45 Uhr
+Ort: Gießen, Bahnhofsvorplatz (RE 30, Gleis 3)
 Kanal: Linkes Leben Gießen
 
-Podiumsgespräch des Ausländerbeirats Gießen zum ehrenamtlichen Engagement von Migrant:innen. Im Anschluss Getränkeempfang sowie Musik.
+Treffpunkt für die gemeinsame Anreise von Gießen zur Demo am 13.12. nach Frankfurt.
 
-Original-Post: https://t.me/linkeslebengi/702</content>
+Original-Post: https://t.me/linkeslebengi/707</content>
+ </entry>
+ <entry>
+  <title>So 13.12., 16:00 Uhr: Demo gegen Polizeigewalt (13.12.)</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#34bf7bb754a8121ce87e</id>
+  <published>2026-12-11T23:09:26Z</published>
+  <updated>2026-12-11T23:26:38Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#34bf7bb754a8121ce87e" />
+  <link rel="related" href="https://t.me/linkeslebengi/707" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">So 13.12., 16:00 Uhr
+Ort: Frankfurt am Main, Kaisertor (gegenüber FFM HBF)
+Kanal: Linkes Leben Gießen
+
+Demonstration gegen Polizeigewalt, rassistische Polizeikontrollen, das neue Polizeigesetz und die Polizei als rassistisch, queerfeindlich und sexistisch geprägte Institution.
+
+Original-Post: https://t.me/linkeslebengi/707</content>
+ </entry>
+ <entry>
+  <title>Sa 12.12., 12:00 Uhr: #GenZRegelt Demo und Aktionstag</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#2d365a954712ed4f5719</id>
+  <published>2026-12-11T13:26:54Z</published>
+  <updated>2026-12-11T23:26:38Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#2d365a954712ed4f5719" />
+  <link rel="related" href="https://t.me/linkeslebengi/706" />
+  <link rel="related" href="https://t.me/linkeslebengi/684" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Sa 12.12., 12:00 Uhr
+Ort: Berliner Platz, Gießen
+Kanal: Linkes Leben Gießen
+
+Demo vom Berliner Platz zum Bahnhof, danach ggf. gemeinsame Anreise nach Frankfurt (laut Sharepic 13:22 Uhr). Protest gegen Kürzungen im Sozialbereich, Bildungsabbau, Kriege und Klimakatastrophe.
+
+Original-Post: https://t.me/linkeslebengi/706 https://t.me/linkeslebengi/684</content>
+ </entry>
+ <entry>
+  <title>Do 17.12., 19:30 Uhr: Offener feministischer Stammtisch: Schnacken und Kekse</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#7aa93099f697deec9166</id>
+  <published>2026-12-11T10:04:28Z</published>
+  <updated>2026-12-11T23:26:38Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#7aa93099f697deec9166" />
+  <link rel="related" href="https://t.me/linkeslebengi/705" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Do 17.12., 19:30 Uhr
+Ort: Anschlussverwendung, Grünberger Straße 22
+Kanal: Linkes Leben Gießen
+
+Offener feministischer Stammtisch mit Kekse essen, Basteln und Austausch. Der Stammtisch ist offen für alle. Der Raum ist nicht barrierefrei.
+
+Original-Post: https://t.me/linkeslebengi/705</content>
  </entry>
  <entry>
   <title>Mi 16.12., 18:00 Uhr: Queere Kämpfe &amp; Gewerkschaft – FLINTA*-Only-Filmabend</title>
@@ -60,23 +109,6 @@ Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Theme
 Original-Post: https://t.me/linkeslebengi/695</content>
  </entry>
  <entry>
-  <title>Do 10.12., 19:00 Uhr: Lagerfeuerabend "Weihnachtsedition"</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#123a06454fbcb3848c48</id>
-  <published>2026-12-04T13:56:11Z</published>
-  <updated>2026-12-04T14:49:07Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#123a06454fbcb3848c48" />
-  <link rel="related" href="https://t.me/kuechegiessen/1162" />
-  <link rel="related" href="https://t.me/kuechegiessen/1164" />
-  <category term="kuechegiessen" label="Kü-Ché" />
-  <content type="text">Do 10.12., 19:00 Uhr
-Ort: Kü-Ché, Grünberger Str. 22, 35390 Gießen
-Kanal: Kü-Ché
-
-Gemeinsamer Lagerfeuerabend mit Singen und Musizieren, diesmal mit Weihnachtsliedern im Mix. Mitgebrachte Instrumente und Stimmen sind willkommen, Perfektion ist nicht nötig.
-
-Original-Post: https://t.me/kuechegiessen/1162 https://t.me/kuechegiessen/1164</content>
- </entry>
- <entry>
   <title>So 3.1., 14:00 Uhr: Info-Spaziergang Reiskirchen Süden (Nonn, B49-Trasse)</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#02fab7679ccadf9360f1</id>
   <published>2026-12-04T11:04:33Z</published>
@@ -93,14 +125,14 @@ Sonntagsspaziergang der Initiative "Sanieren statt planieren" in Reiskirchens S�
 Original-Post: https://t.me/linkeslebengi/693</content>
  </entry>
  <entry>
-  <title>Fr 11.12., 15:00 Uhr: Frauencafé für geflüchtete Frauen</title>
+  <title>Fr 18.12., 15:00 Uhr: Frauencafé für geflüchtete Frauen</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0</id>
   <published>2026-12-03T14:58:54Z</published>
   <updated>2026-12-03T14:58:54Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261211" />
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261218" />
   <link rel="related" href="https://t.me/linkeslebengi/680" />
   <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Fr 11.12., 15:00 Uhr
+  <content type="text">Fr 18.12., 15:00 Uhr
 Wiederkehrender Termin
 Ort: Zentrum von Gießen
 Kanal: Linkes Leben Gießen

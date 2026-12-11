@@ -471,6 +471,19 @@ LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/kuechegiessen/1162
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Veganes Café in der Kü-Ché
+DTSTART;TZID=Europe/Berlin:20261211T100000
+DTEND;TZID=Europe/Berlin:20261211T190000
+DTSTAMP:20261211T232638Z
+UID:cbb52c8dcebd3ae8c9c9@gi-kalender
+CATEGORIES:Kü-Ché,Soziales
+DESCRIPTION:Veganes Café mit Spekulatius-Schoko-Kirsch-Schnitten auf Spen
+ denbasis.\n\nQuelle: https://t.me/kuechegiessen/1166\nSharepic im Original
+ post: https://t.me/kuechegiessen/1166
+LOCATION:Kü-Ché
+URL:https://t.me/kuechegiessen/1166
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Podiumsgespräch: Ehrenamtliches Engagement von Migrant:innen in G
  ießen
 DTSTART;TZID=Europe/Berlin:20261211T170000
@@ -483,6 +496,46 @@ DESCRIPTION:Podiumsgespräch des Ausländerbeirats Gießen zum ehrenamtlic
  tps://t.me/linkeslebengi/702
 LOCATION:Hermann-Levi-Saal im Rathaus\, Berliner Platz\, Gießen
 URL:https://t.me/linkeslebengi/702
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:#GenZRegelt Demo und Aktionstag
+DTSTART;TZID=Europe/Berlin:20261212T120000
+DTSTAMP:20261211T232638Z
+UID:2d365a954712ed4f5719@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Demo vom Berliner Platz zum Bahnhof\, danach ggf. gemeinsame A
+ nreise nach Frankfurt (laut Sharepic 13:22 Uhr). Protest gegen Kürzungen 
+ im Sozialbereich\, Bildungsabbau\, Kriege und Klimakatastrophe.\n\nQuellen
+ :\nhttps://t.me/linkeslebengi/706\nhttps://t.me/linkeslebengi/684\nSharepi
+ c im Originalpost: https://t.me/linkeslebengi/706\nSharepic im Originalpos
+ t: https://t.me/linkeslebengi/684
+LOCATION:Berliner Platz\, Gießen
+URL:https://t.me/linkeslebengi/706
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gemeinsame Anreise von Gießen nach Frankfurt (13.12.)
+DTSTART;TZID=Europe/Berlin:20261213T144500
+DTSTAMP:20261211T232638Z
+UID:84885c148061ce3df924@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Treffpunkt für die gemeinsame Anreise von Gießen zur Demo am
+  13.12. nach Frankfurt.\n\nQuelle: https://t.me/linkeslebengi/707\nSharepi
+ c im Originalpost: https://t.me/linkeslebengi/707
+LOCATION:Gießen\, Bahnhofsvorplatz (RE 30\, Gleis 3)
+URL:https://t.me/linkeslebengi/707
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Demo gegen Polizeigewalt (13.12.)
+DTSTART;TZID=Europe/Berlin:20261213T160000
+DTSTAMP:20261211T232638Z
+UID:34bf7bb754a8121ce87e@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Demonstration gegen Polizeigewalt\, rassistische Polizeikontro
+ llen\, das neue Polizeigesetz und die Polizei als rassistisch\, queerfeind
+ lich und sexistisch geprägte Institution.\n\nQuelle: https://t.me/linkesl
+ ebengi/707\nSharepic im Originalpost: https://t.me/linkeslebengi/707
+LOCATION:Frankfurt am Main\, Kaisertor (gegenüber FFM HBF)
+URL:https://t.me/linkeslebengi/707
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Offene Anarchistische Vernetzung (OAV) Gießen
@@ -511,6 +564,19 @@ DESCRIPTION:Kostenloser FLINTA*-Only-Filmabend mit anschließendem Austaus
  alpost: https://t.me/linkeslebengi/700
 LOCATION:Anschlussverwendung\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/linkeslebengi/700
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Offener feministischer Stammtisch: Schnacken und Kekse
+DTSTART;TZID=Europe/Berlin:20261217T193000
+DTSTAMP:20261211T232638Z
+UID:7aa93099f697deec9166@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Offener feministischer Stammtisch mit Kekse essen\, Basteln un
+ d Austausch. Der Stammtisch ist offen für alle. Der Raum ist nicht barrie
+ refrei.\n\nQuelle: https://t.me/linkeslebengi/705\nSharepic im Originalpos
+ t: https://t.me/linkeslebengi/705
+LOCATION:Anschlussverwendung\, Grünberger Straße 22
+URL:https://t.me/linkeslebengi/705
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)

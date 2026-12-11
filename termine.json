@@ -1,81 +1,31 @@
 {
  "schema": 1,
- "stand": "2026-12-10",
+ "stand": "2026-12-12",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-10",
-  "bis": "2027-02-08"
+  "von": "2026-12-12",
+  "bis": "2027-02-10"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
   {
-   "id": "123a06454fbcb3848c48",
-   "uid": "123a06454fbcb3848c48@gi-kalender",
-   "titel": "Lagerfeuerabend \"Weihnachtsedition\"",
-   "beginn": "2026-12-10T19:00:00+01:00",
-   "ende": "2026-12-10T22:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Kü-Ché, Grünberger Str. 22, 35390 Gießen",
-   "beschreibung": "Gemeinsamer Lagerfeuerabend mit Singen und Musizieren, diesmal mit Weihnachtsliedern im Mix. Mitgebrachte Instrumente und Stimmen sind willkommen, Perfektion ist nicht nötig.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/kuechegiessen/1162",
-    "https://t.me/kuechegiessen/1164"
-   ],
-   "kanaele": [
-    {
-     "id": "kuechegiessen",
-     "name": "Kü-Ché",
-     "kategorie": "Soziales"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#123a06454fbcb3848c48"
-  },
-  {
-   "id": "aae72621532927a90aa0-20261211",
-   "uid": "aae72621532927a90aa0@gi-kalender",
-   "titel": "Frauencafé für geflüchtete Frauen",
-   "beginn": "2026-12-11T15:00:00+01:00",
-   "ende": "2026-12-11T17:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "Zentrum von Gießen",
-   "beschreibung": "Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": true,
-   "rrule": "FREQ=WEEKLY;BYDAY=FR",
-   "quellen": [
-    "https://t.me/linkeslebengi/680"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20261211"
-  },
-  {
-   "id": "487ac0e2e72199c2530a",
-   "uid": "487ac0e2e72199c2530a@gi-kalender",
-   "titel": "Podiumsgespräch: Ehrenamtliches Engagement von Migrant:innen in Gießen",
-   "beginn": "2026-12-11T17:00:00+01:00",
+   "id": "2d365a954712ed4f5719",
+   "uid": "2d365a954712ed4f5719@gi-kalender",
+   "titel": "#GenZRegelt Demo und Aktionstag",
+   "beginn": "2026-12-12T12:00:00+01:00",
    "ende": null,
    "ganztaegig": false,
-   "ort": "Hermann-Levi-Saal im Rathaus, Berliner Platz, Gießen",
-   "beschreibung": "Podiumsgespräch des Ausländerbeirats Gießen zum ehrenamtlichen Engagement von Migrant:innen. Im Anschluss Getränkeempfang sowie Musik.",
+   "ort": "Berliner Platz, Gießen",
+   "beschreibung": "Demo vom Berliner Platz zum Bahnhof, danach ggf. gemeinsame Anreise nach Frankfurt (laut Sharepic 13:22 Uhr). Protest gegen Kürzungen im Sozialbereich, Bildungsabbau, Kriege und Klimakatastrophe.",
    "status": "findet_statt",
    "absage_quelle": null,
    "wiederkehrend": false,
    "rrule": null,
    "quellen": [
-    "https://t.me/linkeslebengi/702"
+    "https://t.me/linkeslebengi/706",
+    "https://t.me/linkeslebengi/684"
    ],
    "kanaele": [
     {
@@ -84,7 +34,57 @@
      "kategorie": "Politik"
     }
    ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#487ac0e2e72199c2530a"
+   "url": "https://theflow85.github.io/gi-kalender-feed/#2d365a954712ed4f5719"
+  },
+  {
+   "id": "84885c148061ce3df924",
+   "uid": "84885c148061ce3df924@gi-kalender",
+   "titel": "Gemeinsame Anreise von Gießen nach Frankfurt (13.12.)",
+   "beginn": "2026-12-13T14:45:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Gießen, Bahnhofsvorplatz (RE 30, Gleis 3)",
+   "beschreibung": "Treffpunkt für die gemeinsame Anreise von Gießen zur Demo am 13.12. nach Frankfurt.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/707"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#84885c148061ce3df924"
+  },
+  {
+   "id": "34bf7bb754a8121ce87e",
+   "uid": "34bf7bb754a8121ce87e@gi-kalender",
+   "titel": "Demo gegen Polizeigewalt (13.12.)",
+   "beginn": "2026-12-13T16:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Frankfurt am Main, Kaisertor (gegenüber FFM HBF)",
+   "beschreibung": "Demonstration gegen Polizeigewalt, rassistische Polizeikontrollen, das neue Polizeigesetz und die Polizei als rassistisch, queerfeindlich und sexistisch geprägte Institution.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/707"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#34bf7bb754a8121ce87e"
   },
   {
    "id": "131b899491526349b59a-20261216",
@@ -135,6 +135,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#359e35ea77d7534f600f"
+  },
+  {
+   "id": "7aa93099f697deec9166",
+   "uid": "7aa93099f697deec9166@gi-kalender",
+   "titel": "Offener feministischer Stammtisch: Schnacken und Kekse",
+   "beginn": "2026-12-17T19:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung, Grünberger Straße 22",
+   "beschreibung": "Offener feministischer Stammtisch mit Kekse essen, Basteln und Austausch. Der Stammtisch ist offen für alle. Der Raum ist nicht barrierefrei.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/705"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#7aa93099f697deec9166"
   },
   {
    "id": "aae72621532927a90aa0-20261218",
@@ -538,6 +563,32 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270205"
+  },
+  {
+   "id": "4c8adfcc8282ab69dbab-20270210",
+   "uid": "4c8adfcc8282ab69dbab@gi-kalender",
+   "titel": "Lesekreis: Faschismus in Geschichte und Gegenwart",
+   "beginn": "2027-02-10T16:00:00+01:00",
+   "ende": "2027-02-10T18:00:00+01:00",
+   "ganztaegig": false,
+   "ort": "QFFR (queer feministisches Frauen-Referat), Goethestraße 55, hinter dem Unihauptgebäude",
+   "beschreibung": "Lesekreis des Referats für Politische Bildung zu faschistischen Bewegungen und autoritären Regierungen, im Wintersemester jeden zweiten und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschismus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehrenschild.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=2WE,4WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/677",
+    "https://t.me/linkeslebengi/676"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20270210"
   }
  ]
 }
