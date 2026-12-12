@@ -53,4 +53,19 @@ DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
 LOCATION:ECSTATIC MAINZ
 URL:https://t.me/ecstaticdancerheinmain/964
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ECSTATIC Mainz: Sperrnächte Special
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+DTSTAMP:20261212T220716Z
+UID:b1d94efbb1d0dd98b98f@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nTanzveranstaltung „Sperrnächte Special“ von ECSTATIC Mainz
+ \, bei der man sich frei tanzen und das Leben feiern kann. Neue Menschen s
+ ind willkommen. Weitere Infos unter www.gabriel.jetzt.\n\nQuelle: https://
+ t.me/ecstaticdancerheinmain/981
+LOCATION:ECSTATIC Mainz
+URL:https://t.me/ecstaticdancerheinmain/981
+END:VEVENT
 END:VCALENDAR
