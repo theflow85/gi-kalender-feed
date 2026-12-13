@@ -1,41 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-12",
+ "stand": "2026-12-13",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-12",
-  "bis": "2027-02-10"
+  "von": "2026-12-13",
+  "bis": "2027-02-11"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "2d365a954712ed4f5719",
-   "uid": "2d365a954712ed4f5719@gi-kalender",
-   "titel": "#GenZRegelt Demo und Aktionstag",
-   "beginn": "2026-12-12T12:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Berliner Platz, Gießen",
-   "beschreibung": "Demo vom Berliner Platz zum Bahnhof, danach ggf. gemeinsame Anreise nach Frankfurt (laut Sharepic 13:22 Uhr). Protest gegen Kürzungen im Sozialbereich, Bildungsabbau, Kriege und Klimakatastrophe.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/706",
-    "https://t.me/linkeslebengi/684"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#2d365a954712ed4f5719"
-  },
   {
    "id": "84885c148061ce3df924",
    "uid": "84885c148061ce3df924@gi-kalender",

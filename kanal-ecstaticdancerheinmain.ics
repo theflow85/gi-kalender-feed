@@ -232,10 +232,11 @@ DTEND;TZID=Europe/Berlin:20261213T210000
 DTSTAMP:20261203T171358Z
 UID:bc6e3c7553a10c4f84f5@gi-kalender
 CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:Freier Tanz als Paar mit Intentionsrunde\, Klangschalen-Medita
- tion und Dankesrunde. Einlass 18:15 Uhr\, Wertschätzung 15 € Basis.\n\n
- Quelle: https://t.me/ecstaticdancerheinmain/973\nSharepic im Originalpost:
-  https://t.me/ecstaticdancerheinmain/973
+DESCRIPTION:Tanzveranstaltung 'Sperrnächte Special' der Ecstatic Weilburg
+ . Auch neue Tänzer sind willkommen\, Einstieg laut Post bis 18:30 Uhr mö
+ glich.\n\nQuellen:\nhttps://t.me/ecstaticdancerheinmain/973\nhttps://t.me/
+ ecstaticdancerheinmain/982\nSharepic im Originalpost: https://t.me/ecstati
+ cdancerheinmain/973
 LOCATION:TanzClub-Halle Blau-Orange Weilburg e.V.\, Am Erbstollen 4\, 3578
  1 Weilburg
 URL:https://t.me/ecstaticdancerheinmain/973
@@ -255,6 +256,21 @@ DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation mit Schwerpunkt
  nmain/977
 LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
 URL:https://t.me/ecstaticdancerheinmain/957
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:X-tatic Rave Night - Wake Up Your Mind
+DTSTART;TZID=Europe/Berlin:20261218T180000
+DTEND;TZID=Europe/Berlin:20261219T010000
+DTSTAMP:20261213T213027Z
+UID:8d99780ef3f86b56cfab@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Fusion aus Ecstatic Dance\, Rave-Kultur und Bewusstseinsforsch
+ ung mit Workshops\, Sing- und Breathwork-Angeboten und Musik (Psytrance\, 
+ Shamanic Downtempo\, Nordic Folk\, Techno). Einlass 18:00 bis 19:00 Uhr\, 
+ Anmeldung erforderlich.\n\nQuelle: https://t.me/ecstaticdancerheinmain/983
+ \nSharepic im Originalpost: https://t.me/ecstaticdancerheinmain/983
+LOCATION:SAALBAU Frankfurt Südbahnhof
+URL:https://t.me/ecstaticdancerheinmain/983
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mainz Ecstatic Wave-Dance
