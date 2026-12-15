@@ -1,65 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-13",
-  "bis": "2027-02-11"
+  "von": "2026-12-15",
+  "bis": "2027-02-13"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "84885c148061ce3df924",
-   "uid": "84885c148061ce3df924@gi-kalender",
-   "titel": "Gemeinsame Anreise von Gießen nach Frankfurt (13.12.)",
-   "beginn": "2026-12-13T14:45:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Gießen, Bahnhofsvorplatz (RE 30, Gleis 3)",
-   "beschreibung": "Treffpunkt für die gemeinsame Anreise von Gießen zur Demo am 13.12. nach Frankfurt.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/707"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#84885c148061ce3df924"
-  },
-  {
-   "id": "34bf7bb754a8121ce87e",
-   "uid": "34bf7bb754a8121ce87e@gi-kalender",
-   "titel": "Demo gegen Polizeigewalt (13.12.)",
-   "beginn": "2026-12-13T16:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Frankfurt am Main, Kaisertor (gegenüber FFM HBF)",
-   "beschreibung": "Demonstration gegen Polizeigewalt, rassistische Polizeikontrollen, das neue Polizeigesetz und die Polizei als rassistisch, queerfeindlich und sexistisch geprägte Institution.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/707"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#34bf7bb754a8121ce87e"
-  },
   {
    "id": "131b899491526349b59a-20261216",
    "uid": "131b899491526349b59a@gi-kalender",
@@ -563,6 +513,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20270210"
+  },
+  {
+   "id": "aae72621532927a90aa0-20270212",
+   "uid": "aae72621532927a90aa0@gi-kalender",
+   "titel": "Frauencafé für geflüchtete Frauen",
+   "beginn": "2027-02-12T15:00:00+01:00",
+   "ende": "2027-02-12T17:00:00+01:00",
+   "ganztaegig": false,
+   "ort": "Zentrum von Gießen",
+   "beschreibung": "Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=WEEKLY;BYDAY=FR",
+   "quellen": [
+    "https://t.me/linkeslebengi/680"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270212"
   }
  ]
 }
