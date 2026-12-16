@@ -26,20 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Ecstatic Dance Frankfurt
-DTSTART;TZID=Europe/Berlin:20261115T110000
-DTSTAMP:20261203T171358Z
-UID:ce2004cbf8033fe8a633@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:Special Sunday Dance am Vormittag des Ecstatic 069 Tanzkollekt
- ivs. Einlass ab 10:30 Uhr\, VVK-Tickets möglich\, Tageskasse vorhanden.\n
- \nQuelle: https://t.me/ecstaticdancerheinmain/955\nSharepic im Originalpos
- t: https://t.me/ecstaticdancerheinmain/955
-LOCATION:Haus der Volksarbeit (Haus B)\, Eschersheimer Anlage 21\, 60318 F
- rankfurt/Main
-URL:https://t.me/ecstaticdancerheinmain/955
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Move Your Chakra - Embodied Dance (Kehl-Chakra/Voicework)
 DTSTART;TZID=Europe/Berlin:20261116T190000
 DTEND;TZID=Europe/Berlin:20261116T203000

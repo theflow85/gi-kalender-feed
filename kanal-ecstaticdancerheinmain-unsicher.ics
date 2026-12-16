@@ -26,20 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:WEILBURG ECSTATIC Tanz
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-DTSTAMP:20261203T171358Z
-UID:11d340045e7ddedc246a@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
- aetigt.\n\nTanzveranstaltung WEILBURG ECSTATIC in der Tanzhalle in Weilbur
- g. Laut Post findet sie spontan statt und endet um 18:30 Uhr.\n\nQuelle: h
- ttps://t.me/ecstaticdancerheinmain/956
-LOCATION:Tanzhalle\, Weilburg
-URL:https://t.me/ecstaticdancerheinmain/956
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance
 DTSTART;TZID=Europe/Berlin:20261121T200000
 DTSTAMP:20261203T171358Z

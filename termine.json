@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-15",
-  "bis": "2027-02-13"
+  "von": "2026-12-16",
+  "bis": "2027-02-14"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
@@ -36,6 +36,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261216"
   },
   {
+   "id": "d365bf82edb7796bd3f9",
+   "uid": "d365bf82edb7796bd3f9@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV)",
+   "beginn": "2026-12-16T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Alte Malerei, Im Hinterhof zwischen Nahrungsberg 2 und 4",
+   "beschreibung": "Treffen der Offenen Anarchistischen Vernetzung, diesmal in der Alten Malerei statt am üblichen Ort. Alle sind willkommen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/717"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#d365bf82edb7796bd3f9"
+  },
+  {
    "id": "359e35ea77d7534f600f",
    "uid": "359e35ea77d7534f600f@gi-kalender",
    "titel": "Queere Kämpfe & Gewerkschaft – FLINTA*-Only-Filmabend",
@@ -59,6 +84,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#359e35ea77d7534f600f"
+  },
+  {
+   "id": "329b2bbc09d023e10359",
+   "uid": "329b2bbc09d023e10359@gi-kalender",
+   "titel": "Chaostreff Gießen",
+   "beginn": "2026-12-16T19:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Jhrings, Ludwigstraße 10, Gießen",
+   "beschreibung": "Treffen des Chaostreffs Gießen mit Themen rund um Digitales, eigene Projekte und Neuigkeiten aus dem Hackspace. Alle Interessierten sind willkommen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/ccc_giessen/69"
+   ],
+   "kanaele": [
+    {
+     "id": "ccc_giessen",
+     "name": "CCC Gießen",
+     "kategorie": "Kultur"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#329b2bbc09d023e10359"
   },
   {
    "id": "7aa93099f697deec9166",

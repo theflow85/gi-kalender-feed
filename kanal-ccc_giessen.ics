@@ -77,4 +77,17 @@ DESCRIPTION:Offenes Treffen des Chaostreffs Gießen mit Themen zu Technik
 LOCATION:Jhrings\, Ludwigstraße 10\, 35390 Gießen
 URL:https://t.me/ccc_giessen/68
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chaostreff Gießen
+DTSTART;TZID=Europe/Berlin:20261216T190000
+DTSTAMP:20261216T021831Z
+UID:329b2bbc09d023e10359@gi-kalender
+CATEGORIES:CCC Gießen,Kultur
+DESCRIPTION:Treffen des Chaostreffs Gießen mit Themen rund um Digitales\,
+  eigene Projekte und Neuigkeiten aus dem Hackspace. Alle Interessierten si
+ nd willkommen.\n\nQuelle: https://t.me/ccc_giessen/69\nSharepic im Origina
+ lpost: https://t.me/ccc_giessen/69
+LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
+URL:https://t.me/ccc_giessen/69
+END:VEVENT
 END:VCALENDAR

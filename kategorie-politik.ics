@@ -336,6 +336,19 @@ LOCATION:Anschlussverwendung
 URL:https://t.me/linkeslebengi/695
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Anarchistische Vernetzung (OAV)
+DTSTART;TZID=Europe/Berlin:20261216T173000
+DTSTAMP:20261216T021831Z
+UID:d365bf82edb7796bd3f9@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Treffen der Offenen Anarchistischen Vernetzung\, diesmal in de
+ r Alten Malerei statt am üblichen Ort. Alle sind willkommen.\n\nQuelle: h
+ ttps://t.me/linkeslebengi/717\nSharepic im Originalpost: https://t.me/link
+ eslebengi/717
+LOCATION:Alte Malerei\, Im Hinterhof zwischen Nahrungsberg 2 und 4
+URL:https://t.me/linkeslebengi/717
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Queere Kämpfe & Gewerkschaft – FLINTA*-Only-Filmabend
 DTSTART;TZID=Europe/Berlin:20261216T180000
 DTSTAMP:20261208T193030Z
