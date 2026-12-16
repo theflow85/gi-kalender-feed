@@ -259,6 +259,33 @@ LOCATION:SAALBAU Frankfurt Südbahnhof
 URL:https://t.me/ecstaticdancerheinmain/983
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Breathwork & Cacao Ritual
+DTSTART;TZID=Europe/Berlin:20261219T140000
+DTSTAMP:20261216T171229Z
+UID:60fa5ab01b6d3e8d2248@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Breathwork & Cacao Ritual am Nachmittag\, vor dem Shamanic Tra
+ nce Dance am selben Ort. Kombi-Preis für beide Termine.\n\nQuelle: https:
+ //t.me/ecstaticdancerheinmain/984\nSharepic im Originalpost: https://t.me/
+ ecstaticdancerheinmain/984
+LOCATION:‚youga‘-Studio\, Darmstadt
+URL:https://t.me/ecstaticdancerheinmain/984
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shamanic Trance Dance mit rituellem Kakao
+DTSTART;TZID=Europe/Berlin:20261219T193000
+DTEND;TZID=Europe/Berlin:20261219T230000
+DTSTAMP:20261216T171229Z
+UID:53c99cdbafd4d30beb64@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Shamanic Trance Dance mit ritualem Kakao. Kombi-Preis zusammen
+  mit dem Breathwork & Cacao Ritual am Nachmittag möglich.\n\nQuelle: http
+ s://t.me/ecstaticdancerheinmain/984\nSharepic im Originalpost: https://t.m
+ e/ecstaticdancerheinmain/984
+LOCATION:‚youga‘-Studio\, Darmstadt
+URL:https://t.me/ecstaticdancerheinmain/984
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mainz Ecstatic Wave-Dance
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T224500
