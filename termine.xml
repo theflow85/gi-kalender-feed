@@ -5,43 +5,11 @@
  <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
  <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
- <updated>2026-12-16T02:18:31Z</updated>
+ <updated>2026-12-11T23:26:38Z</updated>
  <author>
   <name>gi-kalender</name>
  </author>
  <generator>gi-kalender</generator>
- <entry>
-  <title>Mi 16.12., 19:00 Uhr: Chaostreff Gießen</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#329b2bbc09d023e10359</id>
-  <published>2026-12-15T21:00:46Z</published>
-  <updated>2026-12-16T02:18:31Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#329b2bbc09d023e10359" />
-  <link rel="related" href="https://t.me/ccc_giessen/69" />
-  <category term="ccc_giessen" label="CCC Gießen" />
-  <content type="text">Mi 16.12., 19:00 Uhr
-Ort: Jhrings, Ludwigstraße 10, Gießen
-Kanal: CCC Gießen
-
-Treffen des Chaostreffs Gießen mit Themen rund um Digitales, eigene Projekte und Neuigkeiten aus dem Hackspace. Alle Interessierten sind willkommen.
-
-Original-Post: https://t.me/ccc_giessen/69</content>
- </entry>
- <entry>
-  <title>Mi 16.12., 17:30 Uhr: Offene Anarchistische Vernetzung (OAV)</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#d365bf82edb7796bd3f9</id>
-  <published>2026-12-15T16:29:17Z</published>
-  <updated>2026-12-16T02:18:31Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#d365bf82edb7796bd3f9" />
-  <link rel="related" href="https://t.me/linkeslebengi/717" />
-  <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Mi 16.12., 17:30 Uhr
-Ort: Alte Malerei, Im Hinterhof zwischen Nahrungsberg 2 und 4
-Kanal: Linkes Leben Gießen
-
-Treffen der Offenen Anarchistischen Vernetzung, diesmal in der Alten Malerei statt am üblichen Ort. Alle sind willkommen.
-
-Original-Post: https://t.me/linkeslebengi/717</content>
- </entry>
  <entry>
   <title>Do 17.12., 19:30 Uhr: Offener feministischer Stammtisch: Schnacken und Kekse</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#7aa93099f697deec9166</id>
@@ -59,30 +27,14 @@ Offener feministischer Stammtisch mit Kekse essen, Basteln und Austausch. Der St
 Original-Post: https://t.me/linkeslebengi/705</content>
  </entry>
  <entry>
-  <title>Mi 16.12., 18:00 Uhr: Queere Kämpfe &amp; Gewerkschaft – FLINTA*-Only-Filmabend</title>
-  <id>https://theflow85.github.io/gi-kalender-feed/#359e35ea77d7534f600f</id>
-  <published>2026-12-08T11:27:08Z</published>
-  <updated>2026-12-08T19:30:30Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#359e35ea77d7534f600f" />
-  <link rel="related" href="https://t.me/linkeslebengi/700" />
-  <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Mi 16.12., 18:00 Uhr
-Ort: Anschlussverwendung, Grünberger Str. 22, 35390 Gießen
-Kanal: Linkes Leben Gießen
-
-Kostenloser FLINTA*-Only-Filmabend mit anschließendem Austausch über queere und gewerkschaftliche Kämpfe, veranstaltet von Junge GEW Gießen, GEW Studis Hessen, CSD Gießen und DGB-Jugend Mittelhessen. Eintritt frei.
-
-Original-Post: https://t.me/linkeslebengi/700</content>
- </entry>
- <entry>
-  <title>Mi 16.12., 17:30 Uhr: Offene Anarchistische Vernetzung (OAV) Gießen</title>
+  <title>Mi 30.12., 17:30 Uhr: Offene Anarchistische Vernetzung (OAV) Gießen</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a</id>
   <published>2026-12-05T09:04:43Z</published>
   <updated>2026-12-05T15:35:42Z</updated>
-  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261216" />
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261230" />
   <link rel="related" href="https://t.me/linkeslebengi/695" />
   <category term="linkeslebengi" label="Linkes Leben Gießen" />
-  <content type="text">Mi 16.12., 17:30 Uhr
+  <content type="text">Mi 30.12., 17:30 Uhr
 Wiederkehrender Termin
 Ort: Anschlussverwendung
 Kanal: Linkes Leben Gießen

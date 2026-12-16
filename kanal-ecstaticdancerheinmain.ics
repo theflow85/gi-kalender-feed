@@ -26,20 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Move Your Chakra - Embodied Dance (Kehl-Chakra/Voicework)
-DTSTART;TZID=Europe/Berlin:20261116T190000
-DTEND;TZID=Europe/Berlin:20261116T203000
-DTSTAMP:20261203T171358Z
-UID:5dab45dda6eeda589608@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation mit Schwerpunkt
-  Kehl-Chakra/Voicework. Kosten 20 EUR\, Anmeldung über den Link im Post.
- \n\nQuelle: https://t.me/ecstaticdancerheinmain/957\nSharepic im Originalp
- ost: https://t.me/ecstaticdancerheinmain/957
-LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
-URL:https://t.me/ecstaticdancerheinmain/957
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Trance Tanz – Tanze Dich frei
 DTSTART;TZID=Europe/Berlin:20261117T183000
 DTEND;TZID=Europe/Berlin:20261117T210000
