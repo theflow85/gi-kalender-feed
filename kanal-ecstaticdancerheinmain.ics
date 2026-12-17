@@ -273,6 +273,19 @@ LOCATION:ZiBB Gießen\, Hannah-Arendt-Straße 10
 URL:https://t.me/ecstaticdancerheinmain/985
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance (letzter Dance 2026)
+DTSTART;TZID=Europe/Berlin:20261219T190000
+DTSTAMP:20261217T182553Z
+UID:b32d32a45b5d42fe154c@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit missShantiPanthi & Omaris als letzter Dance
+  des Jahres 2026. Einlass ab 18:30 Uhr. Tickets über rausgegangen.de.\n\n
+ Quelle: https://t.me/ecstaticdancerheinmain/986\nSharepic im Originalpost:
+  https://t.me/ecstaticdancerheinmain/986
+LOCATION:Haus der Volksarbeit\, Frankfurt
+URL:https://t.me/ecstaticdancerheinmain/986
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Shamanic Trance Dance mit rituellem Kakao
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T230000
