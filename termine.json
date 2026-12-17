@@ -11,6 +11,31 @@
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
   {
+   "id": "04fd3204d9b99bcdb371",
+   "uid": "04fd3204d9b99bcdb371@gi-kalender",
+   "titel": "Demo: Keine Geschenke an Revikon",
+   "beginn": "2026-12-17T17:00:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Rathaus Gießen (Berliner Platz)",
+   "beschreibung": "Demonstration gegen die geplante Grundsteuer-B-Erhöhung und die Unterstützung des Rechenzentrums von Revikon mit 30 Millionen Euro. Treffpunkt vor dem Rathaus.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/719"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#04fd3204d9b99bcdb371"
+  },
+  {
    "id": "7aa93099f697deec9166",
    "uid": "7aa93099f697deec9166@gi-kalender",
    "titel": "Offener feministischer Stammtisch: Schnacken und Kekse",

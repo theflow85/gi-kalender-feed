@@ -258,6 +258,21 @@ LOCATION:‚youga‘-Studio\, Darmstadt
 URL:https://t.me/ecstaticdancerheinmain/984
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Gießen
+DTSTART;TZID=Europe/Berlin:20261219T170000
+DTEND;TZID=Europe/Berlin:20261219T203000
+DTSTAMP:20261217T125928Z
+UID:e7b7b74de9322088b9e7@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit DJs Gamayom & Rio de la Luz\, der letzte Da
+ nce des Jahres. Eintritt auf Spendenbasis\, leichte und gemütliche Kleidu
+ ng mitbringen\, alle Levels willkommen. Einlass ab 16:30 Uhr\, Ende ca. 20
+ :30 Uhr.\n\nQuelle: https://t.me/ecstaticdancerheinmain/985\nSharepic im O
+ riginalpost: https://t.me/ecstaticdancerheinmain/985
+LOCATION:ZiBB Gießen\, Hannah-Arendt-Straße 10
+URL:https://t.me/ecstaticdancerheinmain/985
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Shamanic Trance Dance mit rituellem Kakao
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T230000

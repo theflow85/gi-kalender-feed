@@ -363,6 +363,19 @@ LOCATION:Anschlussverwendung\, Grünberger Str. 22\, 35390 Gießen
 URL:https://t.me/linkeslebengi/700
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Demo: Keine Geschenke an Revikon
+DTSTART;TZID=Europe/Berlin:20261217T170000
+DTSTAMP:20261217T125928Z
+UID:04fd3204d9b99bcdb371@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Demonstration gegen die geplante Grundsteuer-B-Erhöhung und d
+ ie Unterstützung des Rechenzentrums von Revikon mit 30 Millionen Euro. Tr
+ effpunkt vor dem Rathaus.\n\nQuelle: https://t.me/linkeslebengi/719\nShare
+ pic im Originalpost: https://t.me/linkeslebengi/719
+LOCATION:Rathaus Gießen (Berliner Platz)
+URL:https://t.me/linkeslebengi/719
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Offener feministischer Stammtisch: Schnacken und Kekse
 DTSTART;TZID=Europe/Berlin:20261217T193000
 DTSTAMP:20261211T232638Z
