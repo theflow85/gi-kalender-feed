@@ -1,65 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-17",
-  "bis": "2027-02-15"
+  "von": "2026-12-18",
+  "bis": "2027-02-16"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "04fd3204d9b99bcdb371",
-   "uid": "04fd3204d9b99bcdb371@gi-kalender",
-   "titel": "Demo: Keine Geschenke an Revikon",
-   "beginn": "2026-12-17T17:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Rathaus Gießen (Berliner Platz)",
-   "beschreibung": "Demonstration gegen die geplante Grundsteuer-B-Erhöhung und die Unterstützung des Rechenzentrums von Revikon mit 30 Millionen Euro. Treffpunkt vor dem Rathaus.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/719"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#04fd3204d9b99bcdb371"
-  },
-  {
-   "id": "7aa93099f697deec9166",
-   "uid": "7aa93099f697deec9166@gi-kalender",
-   "titel": "Offener feministischer Stammtisch: Schnacken und Kekse",
-   "beginn": "2026-12-17T19:30:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Anschlussverwendung, Grünberger Straße 22",
-   "beschreibung": "Offener feministischer Stammtisch mit Kekse essen, Basteln und Austausch. Der Stammtisch ist offen für alle. Der Raum ist nicht barrierefrei.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/705"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#7aa93099f697deec9166"
-  },
   {
    "id": "aae72621532927a90aa0-20261218",
    "uid": "aae72621532927a90aa0@gi-kalender",

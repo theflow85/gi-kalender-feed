@@ -26,20 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Trance Tanz – Tanze Dich frei
-DTSTART;TZID=Europe/Berlin:20261117T183000
-DTEND;TZID=Europe/Berlin:20261117T210000
-DTSTAMP:20261203T171358Z
-UID:913fcc8d6eddbafe0897@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:Trance Tanz zum Loslassen: Musik\, Bewegung und freies Tanzen 
- ohne Choreografie. Anmeldung erforderlich\, weitere Informationen folgen n
- ach der Anmeldung.\n\nQuelle: https://t.me/ecstaticdancerheinmain/959\nSha
- repic im Originalpost: https://t.me/ecstaticdancerheinmain/959
-LOCATION:Praxis Berger Straße\, Bornheim
-URL:https://t.me/ecstaticdancerheinmain/959
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:WEILBURG ECSTATIC - Tanz
 DTSTART;TZID=Europe/Berlin:20261122T183000
 DTEND;TZID=Europe/Berlin:20261122T210000
