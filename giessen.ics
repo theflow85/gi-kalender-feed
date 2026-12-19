@@ -26,45 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Mahnwache: Solidarität mit der jüdischen Gemeinde Gießen
-DTSTART;TZID=Europe/Berlin:20261118T170000
-DTEND;TZID=Europe/Berlin:20261118T180000
-DTSTAMP:20261203T145412Z
-UID:2ba9010a34f8dabd39b5@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Mahnwache gegen Antisemitismus als Solidarität mit der jüdis
- chen Gemeinde Gießen.\n\nQuelle: https://t.me/linkeslebengi/671\nSharepic
-  im Originalpost: https://t.me/linkeslebengi/671
-LOCATION:Gießen\, Kirchenplatz
-URL:https://t.me/linkeslebengi/671
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Demoschilder malen und vernetzen
-DTSTART;TZID=Europe/Berlin:20261118T173000
-DTSTAMP:20261203T145412Z
-UID:85079c6476f2703db986@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Gemeinsames Malen von Demoschildern\, Plakaten und Bannern fü
- r den Schulstreik und die GenZ Demo am Freitag. Veranstaltet von der Offen
- en Anarchistischen Vernetzung und der Kunstklasse.\n\nQuelle: https://t.me
- /linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi/6
- 74
-LOCATION:Anschlussverwendung\, Grünbergerstr. 22
-URL:https://t.me/linkeslebengi/674
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chaostreff Gießen
-DTSTART;TZID=Europe/Berlin:20261118T190000
-DTSTAMP:20261203T145854Z
-UID:b3a78e3e8992dd073bea@gi-kalender
-CATEGORIES:CCC Gießen,Kultur
-DESCRIPTION:Treffen des Chaostreffs Gießen im Jhrings. Themen laut Bild: 
- Technik\, Netzwerke\, Security\, KI\, Open Source.\n\nQuelle: https://t.me
- /ccc_giessen/64\nSharepic im Originalpost: https://t.me/ccc_giessen/64
-LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
-URL:https://t.me/ccc_giessen/64
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Computer Sprechstunde
 DTSTART;TZID=Europe/Berlin:20261119T150000
 DTEND;TZID=Europe/Berlin:20261119T170000
