@@ -27,48 +27,6 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:Computer Sprechstunde
-DTSTART;TZID=Europe/Berlin:20261119T150000
-DTEND;TZID=Europe/Berlin:20261119T170000
-DTSTAMP:20261203T145412Z
-UID:c0b812d827ec103d7380@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
- en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
- .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
- en/1142
-LOCATION:Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1142
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aktionsworkshop (Kreative und Direkte Aktionen)
-DTSTART;TZID=Europe/Berlin:20261119T180000
-DTSTAMP:20261203T145412Z
-UID:3b3fc75637a16d734da0@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Workshop zu kreativen Formen von Protest und Direkter Aktion i
- m Rahmen der Aktionswoche Gießen Regelt. Es geht um Aktionsplanung\, Erfo
- lgsfaktoren und Rechte gegenüber Staat und Polizei.\n\nQuelle: https://t.
- me/linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi
- /674
-LOCATION:Pits Pinte\, Grünberger Straße 31
-URL:https://t.me/linkeslebengi/674
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vortrag und Diskussion: Volksgemeinschaft der Unfreien und Ungleic
- hen (Thorsten Mense)
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTSTAMP:20261203T145412Z
-UID:e539c3acf2133cb41b47@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Einführender Vortrag der Gastprofessur für Kritische Gesells
- chaftstheorie zu Funktion und Wesen von Nation und Nationalismus\, mit Tho
- rsten Mense.\n\nQuellen:\nhttps://t.me/linkeslebengi/672\nhttps://t.me/lin
- keslebengi/673\nSharepic im Originalpost: https://t.me/linkeslebengi/672
-LOCATION:AK44 Gießen
-URL:https://t.me/linkeslebengi/672
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Computer Sprechstunde
 DTSTART;TZID=Europe/Berlin:20261120T140000
 DTEND;TZID=Europe/Berlin:20261120T160000
 DTSTAMP:20261203T145412Z

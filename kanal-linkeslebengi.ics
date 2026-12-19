@@ -26,34 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Aktionsworkshop (Kreative und Direkte Aktionen)
-DTSTART;TZID=Europe/Berlin:20261119T180000
-DTSTAMP:20261203T145412Z
-UID:3b3fc75637a16d734da0@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Workshop zu kreativen Formen von Protest und Direkter Aktion i
- m Rahmen der Aktionswoche Gießen Regelt. Es geht um Aktionsplanung\, Erfo
- lgsfaktoren und Rechte gegenüber Staat und Polizei.\n\nQuelle: https://t.
- me/linkeslebengi/674\nSharepic im Originalpost: https://t.me/linkeslebengi
- /674
-LOCATION:Pits Pinte\, Grünberger Straße 31
-URL:https://t.me/linkeslebengi/674
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vortrag und Diskussion: Volksgemeinschaft der Unfreien und Ungleic
- hen (Thorsten Mense)
-DTSTART;TZID=Europe/Berlin:20261119T190000
-DTSTAMP:20261203T145412Z
-UID:e539c3acf2133cb41b47@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Einführender Vortrag der Gastprofessur für Kritische Gesells
- chaftstheorie zu Funktion und Wesen von Nation und Nationalismus\, mit Tho
- rsten Mense.\n\nQuellen:\nhttps://t.me/linkeslebengi/672\nhttps://t.me/lin
- keslebengi/673\nSharepic im Originalpost: https://t.me/linkeslebengi/672
-LOCATION:AK44 Gießen
-URL:https://t.me/linkeslebengi/672
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lesekreis: Faschismus in Geschichte und Gegenwart
 DTSTART;TZID=Europe/Berlin:20261125T160000
 DTEND;TZID=Europe/Berlin:20261125T180000

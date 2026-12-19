@@ -27,20 +27,6 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:Computer Sprechstunde
-DTSTART;TZID=Europe/Berlin:20261119T150000
-DTEND;TZID=Europe/Berlin:20261119T170000
-DTSTAMP:20261203T145412Z
-UID:c0b812d827ec103d7380@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
- en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuelle: https://t
- .me/kuechegiessen/1142\nSharepic im Originalpost: https://t.me/kuechegiess
- en/1142
-LOCATION:Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1142
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Computer Sprechstunde
 DTSTART;TZID=Europe/Berlin:20261120T140000
 DTEND;TZID=Europe/Berlin:20261120T160000
 DTSTAMP:20261203T145412Z
