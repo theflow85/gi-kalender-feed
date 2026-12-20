@@ -334,6 +334,20 @@ LOCATION:Anschlussverwendung\, Grünberger Straße 22
 URL:https://t.me/linkeslebengi/705
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Winter-KüfA (Küche für Alle) mit Kinderpunsch
+DTSTART;TZID=Europe/Berlin:20261222T170000
+DTSTAMP:20261220T171933Z
+UID:d0ee01f015e6eb7bc02e@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Winter-Ausgabe der Küche für Alle: gemeinsames Kochen mit Ki
+ nderpunsch. Dabei werden Geldspenden für die Obdachlosenhilfe „Die Brü
+ cke“ in Gießen gesammelt. Laut Bild findet die KüfA jeden Dienstag sta
+ tt.\n\nQuelle: https://t.me/linkeslebengi/720\nSharepic im Originalpost: h
+ ttps://t.me/linkeslebengi/720
+LOCATION:AK44\, Alter Wetzlarer Weg 44\, Gießen
+URL:https://t.me/linkeslebengi/720
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
 DTSTART;TZID=Europe/Berlin:20270103T140000
 DTSTAMP:20261204T144907Z

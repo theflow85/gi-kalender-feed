@@ -5,11 +5,27 @@
  <id>https://theflow85.github.io/gi-kalender-feed/termine.xml</id>
  <link rel="self" type="application/atom+xml" href="https://theflow85.github.io/gi-kalender-feed/termine.xml" />
  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/" />
- <updated>2026-12-05T15:35:42Z</updated>
+ <updated>2026-12-20T17:19:33Z</updated>
  <author>
   <name>gi-kalender</name>
  </author>
  <generator>gi-kalender</generator>
+ <entry>
+  <title>Di 22.12., 17:00 Uhr: Winter-KüfA (Küche für Alle) mit Kinderpunsch</title>
+  <id>https://theflow85.github.io/gi-kalender-feed/#d0ee01f015e6eb7bc02e</id>
+  <published>2026-12-20T16:29:24Z</published>
+  <updated>2026-12-20T17:19:33Z</updated>
+  <link rel="alternate" type="text/html" href="https://theflow85.github.io/gi-kalender-feed/#d0ee01f015e6eb7bc02e" />
+  <link rel="related" href="https://t.me/linkeslebengi/720" />
+  <category term="linkeslebengi" label="Linkes Leben Gießen" />
+  <content type="text">Di 22.12., 17:00 Uhr
+Ort: AK44, Alter Wetzlarer Weg 44, Gießen
+Kanal: Linkes Leben Gießen
+
+Winter-Ausgabe der Küche für Alle: gemeinsames Kochen mit Kinderpunsch. Dabei werden Geldspenden für die Obdachlosenhilfe „Die Brücke“ in Gießen gesammelt. Laut Bild findet die KüfA jeden Dienstag statt.
+
+Original-Post: https://t.me/linkeslebengi/720</content>
+ </entry>
  <entry>
   <title>Mi 30.12., 17:30 Uhr: Offene Anarchistische Vernetzung (OAV) Gießen</title>
   <id>https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a</id>
