@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "stand": "2026-12-20",
+ "stand": "2026-12-21",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-20",
-  "bis": "2027-02-18"
+  "von": "2026-12-21",
+  "bis": "2027-02-19"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
@@ -488,6 +488,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270217"
+  },
+  {
+   "id": "aae72621532927a90aa0-20270219",
+   "uid": "aae72621532927a90aa0@gi-kalender",
+   "titel": "Frauencafé für geflüchtete Frauen",
+   "beginn": "2027-02-19T15:00:00+01:00",
+   "ende": "2027-02-19T17:00:00+01:00",
+   "ganztaegig": false,
+   "ort": "Zentrum von Gießen",
+   "beschreibung": "Café für geflüchtete Frauen und Kinder, getragen von Ehrenamtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=WEEKLY;BYDAY=FR",
+   "quellen": [
+    "https://t.me/linkeslebengi/680"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#aae72621532927a90aa0-20270219"
   }
  ]
 }
