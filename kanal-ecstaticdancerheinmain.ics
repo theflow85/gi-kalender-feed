@@ -391,4 +391,19 @@ DESCRIPTION:Freier Tanz\, Embodiment-Praxis und Meditation. Je Termin 20 E
 LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
 URL:https://t.me/ecstaticdancerheinmain/957
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sensual Medicine Dance
+DTSTART;TZID=Europe/Berlin:20270110T150000
+DTEND;TZID=Europe/Berlin:20270110T190000
+DTSTAMP:20261222T202536Z
+UID:536f3f57a35d96e09e57@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Tanzabend zu Berührbarkeit\, Wahrnehmung und Selbstverantwort
+ ung mit angeleiteten Teilen und Freeflow-Tanz in zwei Waves. Tickets im Vo
+ rverkauf bei eventfrog oder an der Abendkasse.\n\nQuellen:\nhttps://t.me/e
+ cstaticdancerheinmain/993\nhttps://t.me/ecstaticdancerheinmain/992\nSharep
+ ic im Originalpost: https://t.me/ecstaticdancerheinmain/992
+LOCATION:ASHTANGA YOGA RAUM\, Frankfurt
+URL:https://t.me/ecstaticdancerheinmain/993
+END:VEVENT
 END:VCALENDAR
