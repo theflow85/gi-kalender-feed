@@ -26,19 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:WEILBURG ECSTATIC - Tanz
-DTSTART;TZID=Europe/Berlin:20261122T183000
-DTEND;TZID=Europe/Berlin:20261122T210000
-DTSTAMP:20261203T171358Z
-UID:3599fe6ddf552e573a0e@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:Offenes Tanzangebot\, spontan und ohne Anmeldung. Auch neue Te
- ilnehmende sind willkommen.\n\nQuelle: https://t.me/ecstaticdancerheinmain
- /965
-LOCATION:Tanzhalle in Weilburg
-URL:https://t.me/ecstaticdancerheinmain/965
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Villa Ecstatic Dance - 24-Stunden-Retreat
 DTSTART;TZID=Europe/Berlin:20261128T140000
 DTEND;TZID=Europe/Berlin:20261129T140000
