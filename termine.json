@@ -1,41 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-23",
-  "bis": "2027-02-21"
+  "von": "2026-12-24",
+  "bis": "2027-02-22"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "4c8adfcc8282ab69dbab-20261223",
-   "uid": "4c8adfcc8282ab69dbab@gi-kalender",
-   "titel": "Lesekreis: Faschismus in Geschichte und Gegenwart",
-   "beginn": "2026-12-23T16:00:00+01:00",
-   "ende": "2026-12-23T18:00:00+01:00",
-   "ganztaegig": false,
-   "ort": "QFFR (queer feministisches Frauen-Referat), Goethestraße 55, hinter dem Unihauptgebäude",
-   "beschreibung": "Lesekreis des Referats für Politische Bildung zu faschistischen Bewegungen und autoritären Regierungen, im Wintersemester jeden zweiten und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschismus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehrenschild.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": true,
-   "rrule": "FREQ=MONTHLY;BYDAY=2WE,4WE",
-   "quellen": [
-    "https://t.me/linkeslebengi/677",
-    "https://t.me/linkeslebengi/676"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#4c8adfcc8282ab69dbab-20261223"
-  },
   {
    "id": "aae72621532927a90aa0-20261225",
    "uid": "aae72621532927a90aa0@gi-kalender",
