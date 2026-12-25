@@ -26,52 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Lesekreis: Faschismus in Geschichte und Gegenwart
-DTSTART;TZID=Europe/Berlin:20261125T160000
-DTEND;TZID=Europe/Berlin:20261125T180000
-DTSTAMP:20261203T145854Z
-UID:4c8adfcc8282ab69dbab@gi-kalender
-RRULE:FREQ=MONTHLY;BYDAY=2WE,4WE
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Lesekreis des Referats für Politische Bildung zu faschistisch
- en Bewegungen und autoritären Regierungen\, im Wintersemester jeden zweit
- en und vierten Mittwoch. Der Auftakt liest einen Ausschnitt aus „Faschis
- mus in Geschichte und Gegenwart“ von Alexander Häusler und Michael Fehr
- enschild.\n\nQuellen:\nhttps://t.me/linkeslebengi/677\nhttps://t.me/linkes
- lebengi/676\nSharepic im Originalpost: https://t.me/linkeslebengi/676
-LOCATION:QFFR (queer feministisches Frauen-Referat)\, Goethestraße 55\, h
- inter dem Unihauptgebäude
-URL:https://t.me/linkeslebengi/677
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Offenes Plenum Kü-Ché
-DTSTART;TZID=Europe/Berlin:20261125T173000
-DTSTAMP:20261203T145412Z
-UID:2256bab34b1e0eb54c95@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Offenes Plenum des Cafés auf Spendenbasis. Neue Interessierte
-  können das Team kennenlernen\, Projektideen einbringen\, Café-Schichten
-  übernehmen und Veranstaltungen planen.\n\nQuellen:\nhttps://t.me/kuecheg
- iessen/1140\nhttps://t.me/kuechegiessen/1150\nSharepic im Originalpost: ht
- tps://t.me/kuechegiessen/1140\nSharepic im Originalpost: https://t.me/kuec
- hegiessen/1150
-LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1140
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chaostreff Gießen
-DTSTART;TZID=Europe/Berlin:20261125T190000
-DTSTAMP:20261203T145854Z
-UID:7d00d9098f4f0e047775@gi-kalender
-CATEGORIES:CCC Gießen,Kultur
-DESCRIPTION:Treffen des Chaostreffs Gießen (giessen.ccc.de) zu Themen wie
-  Technik\, Netzwerke\, Security\, KI\, Datenschutz und Open Source.\n\nQue
- lle: https://t.me/ccc_giessen/66\nSharepic im Originalpost: https://t.me/c
- cc_giessen/66
-LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
-URL:https://t.me/ccc_giessen/66
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Betroffenenvernetzung (offener feministischer Stammtisch)
 DTSTART;TZID=Europe/Berlin:20261126T193000
 DTSTAMP:20261203T145854Z

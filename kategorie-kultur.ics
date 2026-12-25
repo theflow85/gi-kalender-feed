@@ -27,19 +27,6 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:Chaostreff Gießen
-DTSTART;TZID=Europe/Berlin:20261125T190000
-DTSTAMP:20261203T145854Z
-UID:7d00d9098f4f0e047775@gi-kalender
-CATEGORIES:CCC Gießen,Kultur
-DESCRIPTION:Treffen des Chaostreffs Gießen (giessen.ccc.de) zu Themen wie
-  Technik\, Netzwerke\, Security\, KI\, Datenschutz und Open Source.\n\nQue
- lle: https://t.me/ccc_giessen/66\nSharepic im Originalpost: https://t.me/c
- cc_giessen/66
-LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
-URL:https://t.me/ccc_giessen/66
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chaostreff Gießen
 DTSTART;TZID=Europe/Berlin:20261202T190000
 DTSTAMP:20261203T145854Z
 UID:0c00f8b5b44ff27fae67@gi-kalender
