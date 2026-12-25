@@ -26,22 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Forró Tanzparty
-DTSTART;TZID=Europe/Berlin:20261124T190000
-DTEND;TZID=Europe/Berlin:20261124T220000
-DTSTAMP:20261203T145412Z
-UID:ac5ebdbb84525520c210@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Forró-Tanzabend (brasilianischer Paartanz) mit einstündigem 
- Einstiegsworkshop um 19 Uhr und anschließendem freien Tanzen. Ohne festen
-  Tanzpartner möglich\, Eintritt auf Spendenbasis.\n\nQuellen:\nhttps://t.
- me/kuechegiessen/1143\nhttps://t.me/kuechegiessen/1148\nSharepic im Origin
- alpost: https://t.me/kuechegiessen/1143\nSharepic im Originalpost: https:/
- /t.me/kuechegiessen/1148
-LOCATION:Kü-Ché\, Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1143
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Offenes Plenum Kü-Ché
 DTSTART;TZID=Europe/Berlin:20261125T173000
 DTSTAMP:20261203T145412Z

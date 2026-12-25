@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-24",
-  "bis": "2027-02-22"
+  "von": "2026-12-25",
+  "bis": "2027-02-23"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
