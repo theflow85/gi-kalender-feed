@@ -474,6 +474,20 @@ LOCATION:AK44\, Alter Wetzlarer Weg 44\, Gießen
 URL:https://t.me/linkeslebengi/720
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:40C3 Chaos Communication Congress (Habitat HDGDL)
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261226T125845Z
+UID:96fdf366469a38657ce3@gi-kalender
+CATEGORIES:CCC Gießen,Kultur
+DESCRIPTION:MudByte e.V. und Chaostreff Gießen sind auf dem Chaos Communi
+ cation Congress im Habitat HDGDL zusammen mit anderen hessischen Hackspace
+ s vertreten.\n\nQuelle: https://t.me/ccc_giessen/70\nSharepic im Originalp
+ ost: https://t.me/ccc_giessen/70
+LOCATION:Hamburg Messe · Habitat HDGDL
+URL:https://t.me/ccc_giessen/70
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
 DTSTART;TZID=Europe/Berlin:20270103T140000
 DTSTAMP:20261204T144907Z

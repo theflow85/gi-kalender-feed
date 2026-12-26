@@ -11,6 +11,31 @@
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
   {
+   "id": "96fdf366469a38657ce3",
+   "uid": "96fdf366469a38657ce3@gi-kalender",
+   "titel": "40C3 Chaos Communication Congress (Habitat HDGDL)",
+   "beginn": "2026-12-27",
+   "ende": "2026-12-30",
+   "ganztaegig": true,
+   "ort": "Hamburg Messe · Habitat HDGDL",
+   "beschreibung": "MudByte e.V. und Chaostreff Gießen sind auf dem Chaos Communication Congress im Habitat HDGDL zusammen mit anderen hessischen Hackspaces vertreten.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/ccc_giessen/70"
+   ],
+   "kanaele": [
+    {
+     "id": "ccc_giessen",
+     "name": "CCC Gießen",
+     "kategorie": "Kultur"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#96fdf366469a38657ce3"
+  },
+  {
    "id": "131b899491526349b59a-20261230",
    "uid": "131b899491526349b59a@gi-kalender",
    "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
