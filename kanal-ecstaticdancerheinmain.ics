@@ -379,6 +379,20 @@ LOCATION:Kiez Kosmos\, Scharnhorststr. 9\, Wiesbaden
 URL:https://t.me/ecstaticdancerheinmain/957
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Frankfurt
+DTSTART;TZID=Europe/Berlin:20270109T190000
+DTSTAMP:20261226T180449Z
+UID:94c7284eb994f44c10fd@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Erster Ecstatic Dance des Jahres 2027\, veranstaltet vom Ecsta
+ tic 069 Tanzkollektiv. Einlass ist um 18:30 Uhr\, Tickets gibt es über ra
+ usgegangen.de.\n\nQuelle: https://t.me/ecstaticdancerheinmain/994\nSharepi
+ c im Originalpost: https://t.me/ecstaticdancerheinmain/994
+LOCATION:Haus der Volksarbeit (Haus B)\, Eschersheimer Anlage 21\, 60318 F
+ rankfurt/Main
+URL:https://t.me/ecstaticdancerheinmain/994
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sensual Medicine Dance
 DTSTART;TZID=Europe/Berlin:20270110T150000
 DTEND;TZID=Europe/Berlin:20270110T190000
