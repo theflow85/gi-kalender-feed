@@ -26,21 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Betroffenenvernetzung (offener feministischer Stammtisch)
-DTSTART;TZID=Europe/Berlin:20261126T193000
-DTSTAMP:20261203T145854Z
-UID:37c443a4795065fc0253@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Offener feministischer Stammtisch zur Betroffenenvernetzung\, 
- FLINTA* only\, für Menschen\, die patriarchale Gewalt und Diskriminierung
-  in linken Räumen erfahren. Thema: Vernetzung und Austausch über Erfahru
- ngen und Empowerment.\n\nQuellen:\nhttps://t.me/linkeslebengi/678\nhttps:/
- /t.me/linkeslebengi/679\nSharepic im Originalpost: https://t.me/linkeslebe
- ngi/678
-LOCATION:Anschlussverwendung\, Grünbergerstr. 22\, Gießen
-URL:https://t.me/linkeslebengi/678
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Frauencafé für geflüchtete Frauen
 DTSTART;TZID=Europe/Berlin:20261127T150000
 DTEND;TZID=Europe/Berlin:20261127T170000
