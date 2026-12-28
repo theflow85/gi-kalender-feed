@@ -26,47 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Computer Sprechstunde
-DTSTART;TZID=Europe/Berlin:20261127T140000
-DTEND;TZID=Europe/Berlin:20261127T160000
-DTSTAMP:20261203T145412Z
-UID:f22ff92981d5cd4911e3@gi-kalender
-CATEGORIES:Kü-Ché,Soziales
-DESCRIPTION:Computersprechstunde für Hilfe bei einfachen bis mittelschwer
- en Problemen\, zu Linux\, Datenschutz und Sicherheit.\n\nQuellen:\nhttps:/
- /t.me/kuechegiessen/1142\nhttps://t.me/kuechegiessen/1146\nSharepic im Ori
- ginalpost: https://t.me/kuechegiessen/1142\nSharepic im Originalpost: http
- s://t.me/kuechegiessen/1146
-LOCATION:Grünberger Str. 22\, 35390 Gießen
-URL:https://t.me/kuechegiessen/1142
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Frauencafé für geflüchtete Frauen
-DTSTART;TZID=Europe/Berlin:20261127T150000
-DTEND;TZID=Europe/Berlin:20261127T170000
-DTSTAMP:20261203T145854Z
-UID:aae72621532927a90aa0@gi-kalender
-RRULE:FREQ=WEEKLY;BYDAY=FR
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Café für geflüchtete Frauen und Kinder\, getragen von Ehren
- amtlichen. Interessierte Ehrenamtliche können einfach vorbeikommen.\n\nQu
- elle: https://t.me/linkeslebengi/680
-LOCATION:Zentrum von Gießen
-URL:https://t.me/linkeslebengi/680
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Girls will be girls - ein feministischer Liederabend
-DTSTART;TZID=Europe/Berlin:20261127T200000
-DTSTAMP:20261203T145854Z
-UID:46de8894ceebb3b3011d@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Feministischer Liederabend im Stadttheater Gießen. Weitere In
- formationen auf der Website des Stadttheaters.\n\nQuelle: https://t.me/lin
- keslebengi/681
-LOCATION:Kleines Haus (neben dem Kino) des Stadttheaters Gießen
-URL:https://t.me/linkeslebengi/681
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Offene Anarchistische Vernetzung (OAV)
 DTSTART;TZID=Europe/Berlin:20261202T173000
 DTSTAMP:20261203T145854Z
@@ -471,6 +430,20 @@ DESCRIPTION:MudByte e.V. und Chaostreff Gießen sind auf dem Chaos Communi
  ost: https://t.me/ccc_giessen/70
 LOCATION:Hamburg Messe · Habitat HDGDL
 URL:https://t.me/ccc_giessen/70
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eil-Kundgebung: Solidarität mit Kuba
+DTSTART;TZID=Europe/Berlin:20261228T170000
+DTSTAMP:20261228T163429Z
+UID:95353eca37b98afa52ae@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Kundgebung des Internationalistischen Bündnisses Gießen zur 
+ Solidarität mit Kuba nach dem Angriff der USA. Gefordert werden ein Ende 
+ der Angriffe und der Blockade sowie Frieden.\n\nQuellen:\nhttps://t.me/lin
+ keslebengi/724\nhttps://t.me/linkeslebengi/727\nSharepic im Originalpost: 
+ https://t.me/linkeslebengi/724
+LOCATION:Gießen\, Kugelbrunnen
+URL:https://t.me/linkeslebengi/724
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
