@@ -61,6 +61,31 @@
    "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261230"
   },
   {
+   "id": "f488d6049e80b02ab2de",
+   "uid": "f488d6049e80b02ab2de@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (Jahresabschluss)",
+   "beginn": "2026-12-30T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung, Grünberg Str. 22",
+   "beschreibung": "Jahresabschluss-Treffen der offenen anarchistischen Vernetzung mit veganem Mitbringbuffet, Tee und Kaffee. Gemeinsame Entscheidung über Zusammensitzen oder Filmabend.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": false,
+   "rrule": null,
+   "quellen": [
+    "https://t.me/linkeslebengi/731"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#f488d6049e80b02ab2de"
+  },
+  {
    "id": "02fab7679ccadf9360f1",
    "uid": "02fab7679ccadf9360f1@gi-kalender",
    "titel": "Info-Spaziergang Reiskirchen Süden (Nonn, B49-Trasse)",

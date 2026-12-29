@@ -446,6 +446,19 @@ LOCATION:Gießen\, Kugelbrunnen
 URL:https://t.me/linkeslebengi/724
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Offene Anarchistische Vernetzung (Jahresabschluss)
+DTSTART;TZID=Europe/Berlin:20261230T173000
+DTSTAMP:20261229T145836Z
+UID:f488d6049e80b02ab2de@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:Jahresabschluss-Treffen der offenen anarchistischen Vernetzung
+  mit veganem Mitbringbuffet\, Tee und Kaffee. Gemeinsame Entscheidung übe
+ r Zusammensitzen oder Filmabend.\n\nQuelle: https://t.me/linkeslebengi/731
+ \nSharepic im Originalpost: https://t.me/linkeslebengi/731
+LOCATION:Anschlussverwendung\, Grünberg Str. 22
+URL:https://t.me/linkeslebengi/731
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Info-Spaziergang Reiskirchen Süden (Nonn\, B49-Trasse)
 DTSTART;TZID=Europe/Berlin:20270103T140000
 DTSTAMP:20261204T144907Z
