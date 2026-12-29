@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-28",
-  "bis": "2027-02-26"
+  "von": "2026-12-29",
+  "bis": "2027-02-27"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
@@ -34,32 +34,6 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#96fdf366469a38657ce3"
-  },
-  {
-   "id": "95353eca37b98afa52ae",
-   "uid": "95353eca37b98afa52ae@gi-kalender",
-   "titel": "Eil-Kundgebung: Solidarität mit Kuba",
-   "beginn": "2026-12-28T17:00:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Gießen, Kugelbrunnen",
-   "beschreibung": "Kundgebung des Internationalistischen Bündnisses Gießen zur Solidarität mit Kuba nach dem Angriff der USA. Gefordert werden ein Ende der Angriffe und der Blockade sowie Frieden.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/724",
-    "https://t.me/linkeslebengi/727"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#95353eca37b98afa52ae"
   },
   {
    "id": "131b899491526349b59a-20261230",
