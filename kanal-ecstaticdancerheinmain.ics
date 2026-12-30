@@ -26,23 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Villa Ecstatic Dance - 24-Stunden-Retreat
-DTSTART;TZID=Europe/Berlin:20261128T140000
-DTEND;TZID=Europe/Berlin:20261129T140000
-DTSTAMP:20261203T171358Z
-UID:5aff5f700918ed42bf4b@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:24-Stunden-Retreat mit Ecstatic Dance\, Kakao-Zeremonie\, Klan
- greise mit Hypnose und Vagus Flow Massagekurs\, optional Rapé-Zeremonie. 
- Gemeinsames Abendessen\, Übernachtung möglich. Anmeldung über einen Lin
- k im Post.\n\nQuellen:\nhttps://t.me/ecstaticdancerheinmain/967\nhttps://t
- .me/ecstaticdancerheinmain/962\nSharepic im Originalpost: https://t.me/ecs
- taticdancerheinmain/967\nSharepic im Originalpost: https://t.me/ecstaticda
- ncerheinmain/962
-LOCATION:Villa bei Bingen (Laubenheim/Nahe)
-URL:https://t.me/ecstaticdancerheinmain/967
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ecstatic Dance mit Mijay Dee (youga)
 DTSTART;TZID=Europe/Berlin:20261204T180000
 DTEND;TZID=Europe/Berlin:20261204T220000
