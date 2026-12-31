@@ -65,4 +65,19 @@ DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
 LOCATION:Marburg nach Magdeburg
 URL:https://t.me/widersetzengiessen/241
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gen-Z regelt Protest in Frankfurt
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T212331Z
+UID:c0a3cf4017ff2ca0fe07@gi-kalender
+CATEGORIES:Linkes Leben Gießen,Politik
+DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
+ aetigt.\n\nProtest für Grundbedürfnisse wie Therapieplätze\, bezahlbare
+  Lebensmittel und eine Zukunft ohne Krieg. Aufruf\, am 31.12. nach Frankfu
+ rt zu fahren.\n\nQuelle: https://t.me/linkeslebengi/732\nSharepic im Origi
+ nalpost: https://t.me/linkeslebengi/732
+LOCATION:Frankfurt
+URL:https://t.me/linkeslebengi/732
+END:VEVENT
 END:VCALENDAR
