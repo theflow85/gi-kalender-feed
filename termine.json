@@ -1,90 +1,15 @@
 {
  "schema": 1,
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2026-12-30",
-  "bis": "2027-02-28"
+  "von": "2026-12-31",
+  "bis": "2027-03-01"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
  "kontakt": "https://github.com/theflow85/gi-kalender-feed/issues",
  "termine": [
-  {
-   "id": "96fdf366469a38657ce3",
-   "uid": "96fdf366469a38657ce3@gi-kalender",
-   "titel": "40C3 Chaos Communication Congress (Habitat HDGDL)",
-   "beginn": "2026-12-27",
-   "ende": "2026-12-30",
-   "ganztaegig": true,
-   "ort": "Hamburg Messe · Habitat HDGDL",
-   "beschreibung": "MudByte e.V. und Chaostreff Gießen sind auf dem Chaos Communication Congress im Habitat HDGDL zusammen mit anderen hessischen Hackspaces vertreten.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/ccc_giessen/70"
-   ],
-   "kanaele": [
-    {
-     "id": "ccc_giessen",
-     "name": "CCC Gießen",
-     "kategorie": "Kultur"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#96fdf366469a38657ce3"
-  },
-  {
-   "id": "131b899491526349b59a-20261230",
-   "uid": "131b899491526349b59a@gi-kalender",
-   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
-   "beginn": "2026-12-30T17:30:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Anschlussverwendung",
-   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": true,
-   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
-   "quellen": [
-    "https://t.me/linkeslebengi/695"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20261230"
-  },
-  {
-   "id": "f488d6049e80b02ab2de",
-   "uid": "f488d6049e80b02ab2de@gi-kalender",
-   "titel": "Offene Anarchistische Vernetzung (Jahresabschluss)",
-   "beginn": "2026-12-30T17:30:00+01:00",
-   "ende": null,
-   "ganztaegig": false,
-   "ort": "Anschlussverwendung, Grünberg Str. 22",
-   "beschreibung": "Jahresabschluss-Treffen der offenen anarchistischen Vernetzung mit veganem Mitbringbuffet, Tee und Kaffee. Gemeinsame Entscheidung über Zusammensitzen oder Filmabend.",
-   "status": "findet_statt",
-   "absage_quelle": null,
-   "wiederkehrend": false,
-   "rrule": null,
-   "quellen": [
-    "https://t.me/linkeslebengi/731"
-   ],
-   "kanaele": [
-    {
-     "id": "linkeslebengi",
-     "name": "Linkes Leben Gießen",
-     "kategorie": "Politik"
-    }
-   ],
-   "url": "https://theflow85.github.io/gi-kalender-feed/#f488d6049e80b02ab2de"
-  },
   {
    "id": "02fab7679ccadf9360f1",
    "uid": "02fab7679ccadf9360f1@gi-kalender",
