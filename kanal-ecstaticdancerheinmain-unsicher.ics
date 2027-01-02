@@ -40,17 +40,4 @@ DESCRIPTION:[unsicher] Gründe: niedrige_konfidenz\, eskalation_nicht_best
 LOCATION:ECSTATIC Mainz
 URL:https://t.me/ecstaticdancerheinmain/981
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ecstatic Dance Darmstadt: Dawn of the New Year mit Spacedeer
-DTSTART;TZID=Europe/Berlin:20270102T183000
-DTSTAMP:20261226T214804Z
-UID:b7445b487d993cb0b7c8@gi-kalender
-CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
-DESCRIPTION:[unsicher] Gründe: beleg_ohne_datum\, eskalation_nicht_bestae
- tigt.\n\nEcstatic Dance in Darmstadt mit Spacedeer. Tickets 17 bis 25 Euro
-  auf Sliding Scale.\n\nQuelle: https://t.me/ecstaticdancerheinmain/995\nSh
- arepic im Originalpost: https://t.me/ecstaticdancerheinmain/995
-LOCATION:Tanzsportzentrum Blau-Gold\, Alsfelder Str. 45A\, Darmstadt
-URL:https://t.me/ecstaticdancerheinmain/995
-END:VEVENT
 END:VCALENDAR

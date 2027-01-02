@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "zeitzone": "Europe/Berlin",
  "zeitraum": {
-  "von": "2027-01-01",
-  "bis": "2027-03-02"
+  "von": "2027-01-02",
+  "bis": "2027-03-03"
  },
  "quelle": "https://theflow85.github.io/gi-kalender-feed/",
  "lizenz_hinweis": "Maschinell aus öffentlichen Telegram-Kanälen erstellt, ohne Gewähr.",
@@ -134,6 +134,31 @@
     }
    ],
    "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270217"
+  },
+  {
+   "id": "131b899491526349b59a-20270303",
+   "uid": "131b899491526349b59a@gi-kalender",
+   "titel": "Offene Anarchistische Vernetzung (OAV) Gießen",
+   "beginn": "2027-03-03T17:30:00+01:00",
+   "ende": null,
+   "ganztaegig": false,
+   "ort": "Anschlussverwendung",
+   "beschreibung": "Offenes Treffen zum Austauschen und Diskutieren über Aktionen, politische Themen und Alltag, ohne feste Agenda.",
+   "status": "findet_statt",
+   "absage_quelle": null,
+   "wiederkehrend": true,
+   "rrule": "FREQ=MONTHLY;BYDAY=1WE,3WE,5WE",
+   "quellen": [
+    "https://t.me/linkeslebengi/695"
+   ],
+   "kanaele": [
+    {
+     "id": "linkeslebengi",
+     "name": "Linkes Leben Gießen",
+     "kategorie": "Politik"
+    }
+   ],
+   "url": "https://theflow85.github.io/gi-kalender-feed/#131b899491526349b59a-20270303"
   }
  ]
 }

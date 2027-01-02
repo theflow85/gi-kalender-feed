@@ -278,6 +278,20 @@ LOCATION:TanzClub-Halle Blau-Orange Weilburg e.V.\, Am Erbstollen 4\, 3578
 URL:https://t.me/ecstaticdancerheinmain/973
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ecstatic Dance Darmstadt
+DTSTART;TZID=Europe/Berlin:20270102T183000
+DTSTAMP:20270102T133943Z
+UID:b7445b487d993cb0b7c8@gi-kalender
+CATEGORIES:Ecstatic Dance Rhein-Main,Kultur
+DESCRIPTION:Ecstatic Dance mit Eröffnungskreis und DJ Spacedeer\, danach 
+ freies Tanzen. Tickets online bis 16:00 Uhr\, danach Abendkasse.\n\nQuelle
+ n:\nhttps://t.me/ecstaticdancerheinmain/1001\nhttps://t.me/ecstaticdancerh
+ einmain/995\nSharepic im Originalpost: https://t.me/ecstaticdancerheinmain
+ /1001\nSharepic im Originalpost: https://t.me/ecstaticdancerheinmain/995
+LOCATION:Tanzsportzentrum Blau-Gold\, Alsfelder Str. 45A\, Darmstadt
+URL:https://t.me/ecstaticdancerheinmain/1001
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mainz Ecstatic Wave-Dance
 DTSTART;TZID=Europe/Berlin:20270102T200000
 DTEND;TZID=Europe/Berlin:20270102T224500

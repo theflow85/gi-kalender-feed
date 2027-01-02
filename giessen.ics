@@ -26,33 +26,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Offene Anarchistische Vernetzung (OAV)
-DTSTART;TZID=Europe/Berlin:20261202T173000
-DTSTAMP:20261203T145854Z
-UID:e7884c6ad55b29bd020f@gi-kalender
-CATEGORIES:Linkes Leben Gießen,Politik
-DESCRIPTION:Treffen der Offenen Anarchistischen Vernetzung zu revolutionä
- ren Protestbewegungen und den 'Gen Z regelt'-Protesten. Tee\, Kaffee und v
- egane Snacks gibt es vor Ort.\n\nQuelle: https://t.me/linkeslebengi/682\nS
- harepic im Originalpost: https://t.me/linkeslebengi/682
-LOCATION:Anschlussverwendung\, Grünberger Straße 22
-URL:https://t.me/linkeslebengi/682
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chaostreff Gießen
-DTSTART;TZID=Europe/Berlin:20261202T190000
-DTSTAMP:20261203T145854Z
-UID:0c00f8b5b44ff27fae67@gi-kalender
-CATEGORIES:CCC Gießen,Kultur
-DESCRIPTION:Monatlicher Austausch der Chaostreff-Gruppe zu Technik\, Kultu
- r und Nerdthemen. Themen sind unter anderem die neuen Räume des MudByte e
- .V.\, die neue Community Platform und die ersten spielbaren Versionen von 
- GTA 6 auf dem PC.\n\nQuelle: https://t.me/ccc_giessen/67\nSharepic im Orig
- inalpost: https://t.me/ccc_giessen/67
-LOCATION:Jhrings\, Ludwigstraße 10\, Gießen
-URL:https://t.me/ccc_giessen/67
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Kü-Ché: Veganer Gemüsereis und indisches Kichererbsencurry
 DTSTART;TZID=Europe/Berlin:20261203T150000
 DTEND;TZID=Europe/Berlin:20261203T190000
